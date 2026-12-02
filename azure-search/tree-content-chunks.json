@@ -1,0 +1,36 @@
+{
+  "name": "tree-content-chunks",
+  "fields": [
+    { "name": "chunkId", "type": "Edm.String", "key": true, "searchable": true, "analyzer": "keyword", "filterable": true, "sortable": true },
+    { "name": "parentId", "type": "Edm.String", "filterable": true },
+    { "name": "sourceDocumentId", "type": "Edm.String", "filterable": true },
+    { "name": "sourceType", "type": "Edm.String", "filterable": true },
+    { "name": "appIdentifier", "type": "Edm.String", "filterable": true },
+    { "name": "treeId", "type": "Edm.String", "filterable": true },
+    { "name": "nodeId", "type": "Edm.String", "filterable": true },
+    { "name": "title", "type": "Edm.String", "searchable": true },
+    { "name": "breadcrumb", "type": "Edm.String", "searchable": true },
+    { "name": "content", "type": "Edm.String", "searchable": true },
+    { "name": "embedding", "type": "Collection(Edm.Single)", "searchable": true, "retrievable": false, "stored": false, "dimensions": 3072, "vectorSearchProfile": "tree-hybrid" }
+  ],
+  "vectorSearch": {
+    "algorithms": [
+      { "name": "tree-hnsw", "kind": "hnsw", "hnswParameters": { "metric": "cosine" } }
+    ],
+    "profiles": [
+      { "name": "tree-hybrid", "algorithm": "tree-hnsw", "vectorizer": "tree-embedding" }
+    ],
+    "vectorizers": [
+      {
+        "name": "tree-embedding",
+        "kind": "azureOpenAI",
+        "azureOpenAIParameters": {
+          "resourceUri": "<azure-openai-endpoint>",
+          "deploymentId": "<embedding-deployment-name>",
+          "modelName": "text-embedding-3-large",
+          "apiKey": "<embedding-api-key>"
+        }
+      }
+    ]
+  }
+}

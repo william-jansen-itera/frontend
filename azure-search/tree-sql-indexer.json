@@ -2,6 +2,7 @@
   "name": "tree-sql-indexer",
   "dataSourceName": "tree-sql-datasource",
   "targetIndexName": "tree-content-index",
+  "skillsetName": "tree-sql-embedding-skillset",
   "schedule": {
     "interval": "P1D"
   },
@@ -33,7 +34,7 @@
     { "sourceFieldName": "createdAt", "targetFieldName": "createdAt" }
   ],
   "parameters": {
-    "maxFailedItems": 10,
-    "maxFailedItemsPerBatch": 5
+    "maxFailedItems": 0,
+    "maxFailedItemsPerBatch": 0
   }
 }

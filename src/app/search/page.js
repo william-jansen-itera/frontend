@@ -7,6 +7,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { Search } from "lucide-react";
 import styles from "./page.module.css";
+import { getDistinctVectorContext, splitVectorContext } from "./vectorContext";
 import {
   ALL_VISIBILITY_VALUES,
   buildVisibilityHref,
@@ -47,6 +48,29 @@ function renderHighlightedText(text, keyPrefix) {
 
     return nodes;
   });
+}
+
+function VectorContext({ text, keywordPreview, query }) {
+  const t = useTranslations("Pages.Search");
+  const context = getDistinctVectorContext(text, keywordPreview);
+  if (!context) {
+    return null;
+  }
+
+  return (
+    <section className={styles.resultInlineSection}>
+      <span className={`${styles.resultType} ${styles.vectorContextLabel}`} title={t("VectorContextHint")}>
+        {t("VectorContext")}
+      </span>
+      <p className={`${styles.resultSnippet} ${styles.resultSnippetCode}`}>
+        {splitVectorContext(context, query).map((part, index) => part.highlighted ? (
+          <mark key={index} className={styles.vectorContextHighlight}>{part.text}</mark>
+        ) : (
+          <span key={index}>{part.text}</span>
+        ))}
+      </p>
+    </section>
+  );
 }
 
 function formatUpdatedAt(value, locale) {
@@ -177,16 +201,6 @@ function formatJson(value) {
   }
 }
 
-function formatCoveragePercent(value) {
-  const numericValue = Number(value);
-
-  if (!Number.isFinite(numericValue)) {
-    return "n/a";
-  }
-
-  return `${Math.round(numericValue * 100)}%`;
-}
-
 function SearchPageContent() {
   const t = useTranslations("Pages.Search");
   const locale = useLocale();
@@ -211,7 +225,6 @@ function SearchPageContent() {
   const [results, setResults] = useState([]);
   const [resultCount, setResultCount] = useState(0);
   const [executedSearches, setExecutedSearches] = useState([]);
-  const [tokenCoverageFilter, setTokenCoverageFilter] = useState(null);
   const [treeError, setTreeError] = useState(null);
   const [searchError, setSearchError] = useState(null);
 
@@ -324,7 +337,6 @@ function SearchPageContent() {
         setResults(Array.isArray(data.results) ? data.results : []);
         setResultCount(Number(data.count ?? 0));
         setExecutedSearches(Array.isArray(data.executedSearches) ? data.executedSearches : []);
-        setTokenCoverageFilter(data.tokenCoverageFilter && typeof data.tokenCoverageFilter === "object" ? data.tokenCoverageFilter : null);
         setSearchError(null);
       })
       .catch((searchError) => {
@@ -336,7 +348,6 @@ function SearchPageContent() {
         setResults([]);
         setResultCount(0);
         setExecutedSearches([]);
-        setTokenCoverageFilter(null);
         setSearchError(searchError.message);
       })
       .finally(() => {
@@ -493,42 +504,12 @@ function SearchPageContent() {
             </div>
           </div>
 
-          {executedSearches.length > 0 || tokenCoverageFilter ? (
+          {executedSearches.length > 0 ? (
             <section className={styles.debugSection}>
               <div className={styles.debugHeader}>
                 <p className={styles.resultsEyebrow}>{t("ExecutedQueries")}</p>
                 <p className={styles.debugSummary}>{t("RecordedSearches", { count: executedSearches.length })}</p>
               </div>
-              {tokenCoverageFilter ? (
-                <details className={styles.debugCard} open>
-                  <summary className={styles.debugCardSummary}>
-                    <span className={styles.debugKind}>{t("TokenCoverage")}</span>
-                    <span className={styles.debugMeta}>
-                      {t(tokenCoverageFilter.enabled ? "Enabled" : "Disabled")} · {t("Threshold", { value: formatCoveragePercent(tokenCoverageFilter.threshold) })}
-                    </span>
-                  </summary>
-                  <div className={styles.debugCardBody}>
-                    <dl className={styles.debugFacts}>
-                      <div className={styles.debugFactRow}>
-                        <dt>{t("ResultsKept")}</dt>
-                        <dd>{t("Of", { count: Number(tokenCoverageFilter.resultCountAfter ?? 0), total: Number(tokenCoverageFilter.resultCountBefore ?? 0) })}</dd>
-                      </div>
-                      <div className={styles.debugFactRow}>
-                        <dt>{t("MinimumTokenCount")}</dt>
-                        <dd>{Number(tokenCoverageFilter.minimumMatchedTokenCount ?? 0)}</dd>
-                      </div>
-                      <div className={styles.debugFactRow}>
-                        <dt>{t("QueryTokens")}</dt>
-                        <dd>{Array.isArray(tokenCoverageFilter.queryTokens) && tokenCoverageFilter.queryTokens.length > 0 ? tokenCoverageFilter.queryTokens.join(", ") : "n/a"}</dd>
-                      </div>
-                    </dl>
-                    <details className={styles.debugJsonToggle}>
-                      <summary className={styles.debugJsonSummary}>{t("ShowPayload")}</summary>
-                      <pre className={styles.debugJson}>{formatJson(tokenCoverageFilter)}</pre>
-                    </details>
-                  </div>
-                </details>
-              ) : null}
               <div className={styles.debugList}>
                 {executedSearches.map((search, index) => (
                   <details key={`${search.kind}-${index}`} className={styles.debugCard}>
@@ -604,6 +585,7 @@ function SearchPageContent() {
                       <p className={`${styles.resultSnippet} ${styles.resultSnippetCode}`}>{renderHighlightedText(result.nodeHighlight, `${result.id}-node-highlight`)}</p>
                     </section>
                   ) : null}
+                  <VectorContext text={result.vectorContext} keywordPreview={result.nodeHighlight} query={queryParam} />
                   {Array.isArray(result.attachmentSummaries) && result.attachmentSummaries.length > 0 ? (
                     <section className={styles.resultSection}>
                       <div className={styles.attachmentSummaryList}>
@@ -621,6 +603,7 @@ function SearchPageContent() {
                               </span>
                             </div>
                             <p className={`${styles.attachmentSummaryText} ${styles.resultSnippetCode}`}>{renderHighlightedText(attachmentSummary.summary, `${attachmentSummary.id}-attachment-summary`)}</p>
+                            <VectorContext text={attachmentSummary.vectorContext} keywordPreview={attachmentSummary.summary} query={queryParam} />
                             {buildAuditLabel(attachmentSummary.updatedByUserDetails, attachmentSummary.updatedAt ?? attachmentSummary.createdAt, (time) => t("Updated", { time }), locale) ? (
                               <p className={styles.resultAuditText}>
                                 {buildAuditLabel(attachmentSummary.updatedByUserDetails, attachmentSummary.updatedAt ?? attachmentSummary.createdAt, (time) => t("Updated", { time }), locale)}

@@ -254,6 +254,7 @@
       "ResultsKept": "Beholdte resultater", "Of": "{count} af {total}", "MinimumTokenCount": "Mindste antal matchende ord", "QueryTokens": "Søgeord",
       "ShowPayload": "Vis alle data", "Mode": "Tilstand", "ModeSummary": "tilstand {mode} · {count, plural, one {# resultat} other {# resultater}}",
       "Query": "Forespørgsel", "Results": "Resultater", "NoMatches": "Ingen resultater", "NoMatchesHint": "Prøv et bredere søgeudtryk, eller fjern træfilteret.",
+      "VectorContext": "Vektorkontekst", "VectorContextHint": "Tekst fra det fundne tekststykke. Blå markeringer viser søgeord som delstrenge, ikke en forklaring på vektorligheden.",
       "NodePrefix": "Node: {name}", "Score": "Score {value}", "AttachmentPreview": "Forhåndsvisning af vedhæftet fil", "Open": "Åbn", "Updated": "Opdateret {time}"
     },
     "Notes": {

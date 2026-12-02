@@ -1,5 +1,6 @@
 const searchEndpoint = process.env.AZURE_SEARCH_ENDPOINT;
 const searchIndexName = process.env.AZURE_SEARCH_INDEX_NAME;
+const searchChunkIndexName = process.env.AZURE_SEARCH_CHUNK_INDEX_NAME;
 const searchQueryKey = process.env.AZURE_SEARCH_QUERY_KEY || process.env.AZURE_SEARCH_ADMIN_KEY;
 const searchAdminKey = process.env.AZURE_SEARCH_ADMIN_KEY;
 const searchSqlIndexerName = process.env.AZURE_SEARCH_SQL_INDEXER_NAME || 'tree-sql-indexer';
@@ -9,21 +10,11 @@ const SEARCH_API_VERSION = '2024-07-01';
 const DEFAULT_SEARCH_PAGE_TOP = 25;
 const DEFAULT_TOOL_TOP = 5;
 const MAX_TOP = 25;
-const ENABLE_SEARCH_TOKEN_COVERAGE_FILTER = true;
-const SEARCH_TOKEN_COVERAGE_THRESHOLD = 0.5;
+const SEARCH_CANDIDATE_TOP = 50;
+const VECTOR_RANK_WEIGHT = 2;
 const NODE_SCORING_PROFILE = 'node-content-priority';
 const NODE_SEARCH_FIELDS = ['content', 'title', 'breadcrumb'];
 const ATTACHMENT_SEARCH_FIELDS = ['content', 'ocrText', 'imageDescriptionFiltered', 'attachmentFileName'];
-const TOKEN_COVERAGE_FIELDS = [
-  'title',
-  'nodeText',
-  'notes',
-  'breadcrumb',
-  'content',
-  'ocrText',
-  'imageDescriptionFiltered',
-  'attachmentFileName',
-];
 const HIGHLIGHT_PRE_TAG = '[[H]]';
 const HIGHLIGHT_POST_TAG = '[[/H]]';
 const SEARCH_SELECT_FIELDS = [
@@ -179,6 +170,77 @@ export function buildAttachmentSearchDocumentId(blobUrl) {
   return encodeSearchKey(normalizedBlobUrl);
 }
 
+function getSourceDocumentId(documentId) {
+  if (documentId.startsWith('node-')) {
+    return documentId;
+  }
+  const decoded = Buffer.from(documentId.slice(0, -1).replace(/-/g, '+').replace(/_/g, '/'), 'base64').toString('utf8');
+  if (!decoded || encodeSearchKey(decoded) !== documentId) {
+    throw new Error('Invalid attachment search document ID during chunk purge');
+  }
+  return decoded;
+}
+
+async function deleteSearchChunks(config, documentIds) {
+  if (!searchChunkIndexName) {
+    throw new Error('Azure Search chunk index name env var is not configured');
+  }
+  let deletedChunkCount = 0;
+  for (const batch of chunkValues(documentIds.map(getSourceDocumentId), 25)) {
+    const sourceFilter = batch.map((id) => `sourceDocumentId eq '${escapeODataString(id)}'`).join(' or ');
+    let cursor = '';
+    while (true) {
+      const response = await fetch(
+        `${config.endpoint}/indexes/${encodeURIComponent(searchChunkIndexName)}/docs/search?api-version=${SEARCH_API_VERSION}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'api-key': config.adminKey },
+          body: JSON.stringify({
+            search: '*', top: 500, select: 'chunkId,sourceDocumentId', orderby: 'chunkId asc',
+            filter: `(${sourceFilter})${cursor ? ` and chunkId gt '${escapeODataString(cursor)}'` : ''}`,
+          }),
+          cache: 'no-store',
+        },
+      );
+      if (!response.ok) {
+        throw new Error(`Azure Search chunk purge lookup failed (${response.status}): ${await response.text()}`);
+      }
+      const payload = await response.json();
+      if (!Array.isArray(payload.value)) {
+        throw new Error('Azure Search chunk purge lookup returned an invalid response');
+      }
+      if (payload.value.length === 0) break;
+      for (const chunk of payload.value) {
+        if (!chunk.chunkId || (cursor && chunk.chunkId <= cursor) || !batch.includes(chunk.sourceDocumentId)) {
+          throw new Error('Azure Search chunk purge returned an unexpected source identity');
+        }
+      }
+      const ids = payload.value.map((chunk) => chunk.chunkId);
+      const deletion = await fetch(
+        `${config.endpoint}/indexes/${encodeURIComponent(searchChunkIndexName)}/docs/index?api-version=${SEARCH_API_VERSION}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'api-key': config.adminKey },
+          body: JSON.stringify({ value: ids.map((chunkId) => ({ '@search.action': 'delete', chunkId })) }),
+          cache: 'no-store',
+        },
+      );
+      if (!deletion.ok) {
+        throw new Error(`Azure Search chunk delete failed (${deletion.status}): ${await deletion.text()}`);
+      }
+      const result = await deletion.json();
+      if (!Array.isArray(result.value) || result.value.length !== ids.length
+        || new Set(result.value.map((entry) => entry.key)).size !== ids.length
+        || result.value.some((entry) => entry.status !== true || !ids.includes(entry.key))) {
+        throw new Error('Azure Search rejected chunk purge operations');
+      }
+      deletedChunkCount += ids.length;
+      cursor = ids.at(-1);
+    }
+  }
+  return deletedChunkCount;
+}
+
 export async function deleteSearchDocumentsById(documentIds) {
   const normalizedIds = Array.from(new Set(
     (Array.isArray(documentIds) ? documentIds : [])
@@ -194,6 +256,7 @@ export async function deleteSearchDocumentsById(documentIds) {
   }
 
   const config = getRequiredSearchWriteConfig();
+  const deletedChunkCount = await deleteSearchChunks(config, normalizedIds);
   const batches = chunkValues(normalizedIds, 500);
   const failures = [];
 
@@ -222,10 +285,15 @@ export async function deleteSearchDocumentsById(documentIds) {
     }
 
     const payload = await response.json();
-    const results = Array.isArray(payload.value) ? payload.value : [];
+    if (!Array.isArray(payload.value) || payload.value.length !== batch.length
+      || new Set(payload.value.map((result) => result.key)).size !== batch.length
+      || payload.value.some((result) => !batch.includes(result.key))) {
+      throw new Error('Azure Search document delete returned an invalid response');
+    }
+    const results = payload.value;
 
     results.forEach((result) => {
-      const succeeded = result?.status !== false && Number(result?.statusCode ?? 200) < 400;
+      const succeeded = result?.status === true && Number(result?.statusCode ?? 200) < 400;
 
       if (!succeeded) {
         failures.push({
@@ -248,6 +316,7 @@ export async function deleteSearchDocumentsById(documentIds) {
   return {
     deletedDocumentCount: normalizedIds.length,
     batchCount: batches.length,
+    deletedChunkCount,
   };
 }
 
@@ -347,6 +416,9 @@ function assertItemsWithinAllowedTrees({ items, allowedTreeIdSet, queryKind, ite
         itemId: item?.id ?? null,
         itemType,
       });
+    }
+    if (applicationIdentifier && String(item?.appIdentifier ?? '') !== applicationIdentifier) {
+      throw new Error(`Authorization invariant failed for ${queryKind}: unexpected application`);
     }
   }
 }
@@ -452,151 +524,9 @@ function buildHighlightSnippet(highlights, fieldNames, fallbackText) {
 
 function getSearchTokens(value) {
   return String(value ?? '')
-    .split(/[^a-zA-Z0-9]+/)
-    .map((token) => token.trim())
-    .filter(Boolean);
-}
-
-function getDistinctSearchTokens(value) {
-  return Array.from(new Set(getSearchTokens(value).map((token) => token.toLowerCase())));
-}
-
-function addDocumentFieldTokens(tokenSet, fieldValue) {
-  if (Array.isArray(fieldValue)) {
-    fieldValue.forEach((value) => addDocumentFieldTokens(tokenSet, value));
-    return;
-  }
-
-  getSearchTokens(fieldValue).forEach((token) => {
-    tokenSet.add(token.toLowerCase());
-  });
-}
-
-function buildGroupDocumentTokenSet(group) {
-  const tokenSet = new Set();
-  const seenDocuments = new Set();
-  const documents = [
-    group?.nodeDocument,
-    group?.primaryDocument,
-    ...(Array.isArray(group?.documents) ? group.documents : []),
-    ...(Array.isArray(group?.attachmentDocuments) ? group.attachmentDocuments : []),
-  ].filter(Boolean);
-
-  documents.forEach((document) => {
-    if (seenDocuments.has(document)) {
-      return;
-    }
-
-    seenDocuments.add(document);
-
-    TOKEN_COVERAGE_FIELDS.forEach((fieldName) => {
-      addDocumentFieldTokens(tokenSet, document?.[fieldName]);
-    });
-  });
-
-  return tokenSet;
-}
-
-function getMinimumMatchedTokenCount(queryTokenCount) {
-  if (queryTokenCount <= 1) {
-    return 1;
-  }
-
-  if (queryTokenCount === 2) {
-    return 2;
-  }
-
-  return Math.min(3, Math.max(1, Math.ceil(queryTokenCount * SEARCH_TOKEN_COVERAGE_THRESHOLD)));
-}
-
-function buildResultTokenCoverage(result, queryTokens) {
-  const documentTokens = buildGroupDocumentTokenSet(result);
-  const matchedTokens = queryTokens.filter((token) => documentTokens.has(token));
-  const minimumMatchedTokenCount = getMinimumMatchedTokenCount(queryTokens.length);
-
-  return {
-    matchedTokens,
-    matchedTokenCount: matchedTokens.length,
-    totalTokenCount: queryTokens.length,
-    minimumMatchedTokenCount,
-    ratio: queryTokens.length > 0 ? matchedTokens.length / queryTokens.length : 1,
-    passes: matchedTokens.length >= minimumMatchedTokenCount,
-  };
-}
-
-function getBestTokenCoverageResult(results) {
-  if (!Array.isArray(results) || results.length === 0) {
-    return null;
-  }
-
-  return results.reduce((bestResult, currentResult) => {
-    if (!bestResult) {
-      return currentResult;
-    }
-
-    const bestCoverage = bestResult?.queryTokenCoverage;
-    const currentCoverage = currentResult?.queryTokenCoverage;
-    const bestMatchedTokenCount = Number(bestCoverage?.matchedTokenCount ?? -1);
-    const currentMatchedTokenCount = Number(currentCoverage?.matchedTokenCount ?? -1);
-
-    if (currentMatchedTokenCount !== bestMatchedTokenCount) {
-      return currentMatchedTokenCount > bestMatchedTokenCount ? currentResult : bestResult;
-    }
-
-    const bestRatio = Number(bestCoverage?.ratio ?? -1);
-    const currentRatio = Number(currentCoverage?.ratio ?? -1);
-
-    if (currentRatio !== bestRatio) {
-      return currentRatio > bestRatio ? currentResult : bestResult;
-    }
-
-    const bestScore = Number(bestResult?.score ?? -Infinity);
-    const currentScore = Number(currentResult?.score ?? -Infinity);
-
-    return currentScore > bestScore ? currentResult : bestResult;
-  }, null);
-}
-
-function applyTokenCoverageFilter(results, searchText) {
-  const queryTokens = getDistinctSearchTokens(searchText);
-
-  if (!ENABLE_SEARCH_TOKEN_COVERAGE_FILTER || queryTokens.length === 0) {
-    return {
-      results,
-      tokenCoverageFilter: {
-        enabled: ENABLE_SEARCH_TOKEN_COVERAGE_FILTER,
-        threshold: SEARCH_TOKEN_COVERAGE_THRESHOLD,
-        policy: '1-of-1, 2-of-2, otherwise min(3, ceil(50% of query tokens))',
-        queryTokens,
-        tokenCoverage: null,
-        resultCountBefore: Array.isArray(results) ? results.length : 0,
-        resultCountAfter: Array.isArray(results) ? results.length : 0,
-      },
-    };
-  }
-
-  const evaluatedResults = results.map((result) => {
-    return {
-      ...result,
-      queryTokenCoverage: buildResultTokenCoverage(result, queryTokens),
-    };
-  });
-  const bestTokenCoverageResult = getBestTokenCoverageResult(evaluatedResults);
-  const filteredResults = evaluatedResults.filter((result) => result.queryTokenCoverage?.passes);
-
-  return {
-    results: filteredResults,
-    tokenCoverageFilter: {
-      enabled: true,
-      threshold: SEARCH_TOKEN_COVERAGE_THRESHOLD,
-      policy: '1-of-1, 2-of-2, otherwise min(3, ceil(50% of query tokens))',
-      queryTokens,
-      tokenCoverage: bestTokenCoverageResult?.queryTokenCoverage ?? null,
-      minimumMatchedTokenCount: getMinimumMatchedTokenCount(queryTokens.length),
-      resultCountBefore: evaluatedResults.length,
-      resultCountAfter: filteredResults.length,
-    },
-  };
+    .normalize('NFC')
+    .toLowerCase()
+    .match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
 }
 
 function escapeLuceneRegexValue(value) {
@@ -618,17 +548,34 @@ function buildAttachmentFileNameRegexQuery(searchText) {
 function mergeSearchDocuments(...documentGroups) {
   const documentsById = new Map();
 
-  documentGroups.forEach((documents) => {
+  documentGroups.forEach(({ documents, weight = 1 }) => {
+    const seenIds = new Set();
+    let rank = 0;
     documents.forEach((document) => {
-      if (!document?.id || documentsById.has(document.id)) {
+      if (!document?.id || seenIds.has(document.id)) {
         return;
       }
 
-      documentsById.set(document.id, document);
+      seenIds.add(document.id);
+      rank += 1;
+      const existing = documentsById.get(document.id);
+      // Fuse result positions, never independent Azure scores.
+      documentsById.set(document.id, {
+        ...document,
+        ...existing,
+        score: (existing?.score ?? 0) + weight / (60 + rank),
+        searchScore: existing?.searchScore ?? document.score,
+        highlights: { ...document.highlights, ...existing?.highlights },
+      });
     });
   });
 
-  return Array.from(documentsById.values());
+  return Array.from(documentsById.values()).sort(compareSearchResults);
+}
+
+function compareSearchResults(left, right) {
+  return (right.score ?? -Infinity) - (left.score ?? -Infinity)
+    || String(left.id).localeCompare(String(right.id));
 }
 
 function buildNodeHighlightInfo(document) {
@@ -650,7 +597,8 @@ function buildNodeHighlightInfo(document) {
     }
   }
 
-  return { text: null, source: null };
+  const notes = buildSummaryText(document.notes);
+  return { text: notes, source: notes ? 'notes' : null };
 }
 
 function buildAttachmentHighlightInfo(document) {
@@ -701,6 +649,8 @@ function buildDebugSearchExecution({
   scoringProfile = null,
   queryType = null,
   searchMode = null,
+  vectorQueries = null,
+  rankWeight = 1,
   results,
 }) {
   return {
@@ -712,6 +662,8 @@ function buildDebugSearchExecution({
     scoringProfile,
     queryType,
     searchMode,
+    rankWeight,
+    ...(vectorQueries ? { vectorQueries, vectorFilterMode: 'preFilter' } : {}),
     resultCount: Array.isArray(results) ? results.length : 0,
     results: Array.isArray(results)
       ? results.map((document) => buildDebugSearchHitSnapshot(document)).filter(Boolean)
@@ -730,6 +682,8 @@ async function executeSearchQuery({
   scoringProfile = null,
   queryType = null,
   searchMode = 'all',
+  vectorQueries = null,
+  selectFields = SEARCH_SELECT_FIELDS,
 }) {
   const response = await fetch(
     `${endpoint}/indexes/${encodeURIComponent(indexName)}/docs/search?api-version=${SEARCH_API_VERSION}`,
@@ -740,17 +694,20 @@ async function executeSearchQuery({
         'api-key': queryKey,
       },
       body: JSON.stringify({
-        search: searchText,
         top,
-        searchMode,
         filter,
-        searchFields: searchFields.join(','),
+        ...(searchText !== undefined ? {
+          search: searchText,
+          searchMode,
+          searchFields: searchFields.join(','),
+          highlight: searchFields.join(','),
+          highlightPreTag: HIGHLIGHT_PRE_TAG,
+          highlightPostTag: HIGHLIGHT_POST_TAG,
+        } : {}),
         ...(queryType ? { queryType } : {}),
         ...(scoringProfile ? { scoringProfile } : {}),
-        highlight: searchFields.join(','),
-        highlightPreTag: HIGHLIGHT_PRE_TAG,
-        highlightPostTag: HIGHLIGHT_POST_TAG,
-        select: SEARCH_SELECT_FIELDS.join(','),
+        ...(vectorQueries ? { vectorQueries, vectorFilterMode: 'preFilter' } : {}),
+        select: selectFields.join(','),
       }),
       cache: 'no-store',
     },
@@ -762,10 +719,52 @@ async function executeSearchQuery({
   }
 
   const payload = await response.json();
+  if (!Array.isArray(payload.value)) {
+    throw new Error('Azure Search query returned an invalid response');
+  }
+  return payload.value.map(normalizeSearchDocument);
+}
 
-  return Array.isArray(payload.value)
-    ? payload.value.map(normalizeSearchDocument)
-    : [];
+async function hydrateChunkResults({ chunks, config, baseFilter, allowedTreeIdSet, includeVectorContext }) {
+  const sourceIds = new Map();
+  for (const chunk of chunks) {
+    const sourceId = String(chunk.sourceDocumentId ?? '').trim();
+    if (!sourceId || !chunk.nodeId || !['node', 'attachment'].includes(chunk.sourceType)) {
+      throw new Error('Azure Search returned a chunk without a valid source identity');
+    }
+    sourceIds.set(chunk, chunk.sourceType === 'attachment'
+      ? buildAttachmentSearchDocumentId(sourceId)
+      : sourceId);
+  }
+  const ids = Array.from(new Set(sourceIds.values()));
+  if (ids.length === 0) {
+    return [];
+  }
+  const documents = await executeSearchQuery({
+    ...config,
+    searchText: '*',
+    top: ids.length,
+    filter: `${baseFilter} and (${ids.map((id) => `id eq '${escapeODataString(id)}'`).join(' or ')})`,
+    searchFields: NODE_SEARCH_FIELDS,
+  });
+  assertItemsWithinAllowedTrees({
+    items: documents, allowedTreeIdSet, queryKind: 'chunk_source_lookup',
+  });
+  const documentsById = new Map(documents.map((document) => [document.id, document]));
+  return chunks.map((chunk) => {
+    const document = documentsById.get(sourceIds.get(chunk));
+    if (!document) {
+      throw new Error('Azure Search hybrid source document is missing; check indexer status');
+    }
+    if (String(document.treeId) !== String(chunk.treeId)
+      || String(document.nodeId) !== String(chunk.nodeId)
+      || document.sourceType !== chunk.sourceType) {
+      throw new Error('Authorization invariant failed: hybrid chunk and source identities differ');
+    }
+    return includeVectorContext
+      ? { ...document, vectorContext: String(chunk.content ?? '').trim() }
+      : document;
+  });
 }
 
 function filterDeepestResults(results) {
@@ -789,7 +788,8 @@ function filterDeepestResults(results) {
         return false;
       }
 
-      return String(candidate.sortPath).startsWith(resultSortPathPrefix);
+      return String(candidate.sortPath).startsWith(resultSortPathPrefix)
+        && (candidate.score ?? -Infinity) > (result.score ?? -Infinity);
     });
   });
 }
@@ -806,6 +806,7 @@ function groupResultsByNode(results) {
 
       groupedResults.set(groupKey, {
         id: groupKey,
+        appIdentifier: result.appIdentifier,
         treeId: result.treeId,
         nodeId: result.nodeId,
         parentNodeId: result.parentNodeId ?? null,
@@ -837,9 +838,7 @@ function groupResultsByNode(results) {
     }
   });
 
-  return Array.from(groupedResults.values()).sort((left, right) => {
-    return (right.score ?? -Infinity) - (left.score ?? -Infinity);
-  });
+  return Array.from(groupedResults.values()).sort(compareSearchResults);
 }
 
 async function fetchNodeDocumentsForGroups({ endpoint, indexName, queryKey, groups, allowedTreeIdSet }) {
@@ -894,9 +893,10 @@ async function fetchNodeDocumentsForGroups({ endpoint, indexName, queryKey, grou
   }
 
   const payload = await response.json();
-  const nodeDocuments = Array.isArray(payload.value)
-    ? payload.value.map(normalizeSearchDocument)
-    : [];
+  if (!Array.isArray(payload.value)) {
+    throw new Error('Azure Search node lookup returned an invalid response');
+  }
+  const nodeDocuments = payload.value.map(normalizeSearchDocument);
 
   assertItemsWithinAllowedTrees({
     items: nodeDocuments,
@@ -913,7 +913,7 @@ function finalizeGroupedResults(groups) {
   return groups.map((group) => {
     const attachmentDocuments = group.attachmentDocuments
       .slice()
-      .sort((left, right) => (right.score ?? -Infinity) - (left.score ?? -Infinity));
+      .sort(compareSearchResults);
     const nodeDocument = group.nodeDocument ?? null;
     const matchedNodeDocument = group.documents.find((document) => document.sourceType === 'node') ?? null;
     const preferredDocument = nodeDocument ?? group.primaryDocument;
@@ -933,6 +933,7 @@ function finalizeGroupedResults(groups) {
           createdAt: attachmentDocument.createdAt || null,
           matchSource: attachmentHighlight.source || 'content',
           score: attachmentDocument.score ?? null,
+          vectorContext: attachmentDocument.vectorContext ?? null,
           summary: attachmentHighlight.text
             || buildSummaryText(
               attachmentDocument.content
@@ -964,12 +965,11 @@ function finalizeGroupedResults(groups) {
       nodeDocument,
       nodeHighlight: nodeHighlight.text,
       nodeHighlightSource: nodeHighlight.source,
+      vectorContext: matchedNodeDocument?.vectorContext ?? null,
       attachmentDocuments,
       attachmentSummaries,
     };
-  }).sort((left, right) => {
-    return (right.score ?? -Infinity) - (left.score ?? -Infinity);
-  });
+  }).sort(compareSearchResults);
 }
 
 export async function searchTreeContent({
@@ -990,19 +990,34 @@ export async function searchTreeContent({
     };
   }
 
-  const { endpoint, indexName, queryKey } = getRequiredSearchConfig();
-  const normalizedTopValue = normalizeTop(top, defaultTop);
   const normalizedAllowedTreeIds = normalizeAllowedTreeIds(allowedTreeIds);
-  const allowedTreeIdSet = buildAllowedTreeIdSet(normalizedAllowedTreeIds);
+  if (normalizedAllowedTreeIds.length === 0
+    || (treeId && !normalizedAllowedTreeIds.includes(String(treeId)))) {
+    return { count: 0, results: [] };
+  }
+  const config = getRequiredSearchConfig();
+  const { endpoint, indexName, queryKey } = config;
+  if (!searchChunkIndexName) {
+    throw new Error('Azure Search chunk index name env var is not configured');
+  }
+  const normalizedTopValue = normalizeTop(top, defaultTop);
+  const allowedTreeIdSet = buildAllowedTreeIdSet(treeId ? [String(treeId)] : normalizedAllowedTreeIds);
   const baseFilter = buildFilter({ treeId, allowedTreeIds: normalizedAllowedTreeIds });
   const attachmentFileNameRegexQuery = buildAttachmentFileNameRegexQuery(trimmedSearchText);
-  const [nodeResults, attachmentResults, attachmentFileNameResults] = await Promise.all([
+  const hasExplicitSyntax = /["()+|\\*]|(^|\s)-\S/u.test(trimmedSearchText);
+  const vectorQueries = hasExplicitSyntax ? null : [{
+    kind: 'text',
+    text: trimmedSearchText,
+    fields: 'embedding',
+    k: SEARCH_CANDIDATE_TOP,
+  }];
+  const [nodeResults, attachmentResults, attachmentFileNameResults, chunkResults] = await Promise.all([
     executeSearchQuery({
       endpoint,
       indexName,
       queryKey,
       searchText: trimmedSearchText,
-      top: normalizedTopValue,
+      top: SEARCH_CANDIDATE_TOP,
       filter: `${baseFilter} and sourceType eq 'node'`,
       searchFields: NODE_SEARCH_FIELDS,
       scoringProfile: NODE_SCORING_PROFILE,
@@ -1013,7 +1028,7 @@ export async function searchTreeContent({
       indexName,
       queryKey,
       searchText: trimmedSearchText,
-      top: normalizedTopValue,
+      top: SEARCH_CANDIDATE_TOP,
       filter: `${baseFilter} and sourceType eq 'attachment'`,
       searchFields: ATTACHMENT_SEARCH_FIELDS,
       searchMode,
@@ -1024,12 +1039,24 @@ export async function searchTreeContent({
         indexName,
         queryKey,
         searchText: attachmentFileNameRegexQuery,
-        top: normalizedTopValue,
+        top: SEARCH_CANDIDATE_TOP,
         filter: `${baseFilter} and sourceType eq 'attachment'`,
         searchFields: ['attachmentFileName'],
         queryType: 'full',
       })
       : Promise.resolve([]),
+    executeSearchQuery({
+      endpoint,
+      indexName: searchChunkIndexName,
+      queryKey,
+      searchText: vectorQueries ? undefined : trimmedSearchText,
+      top: SEARCH_CANDIDATE_TOP,
+      filter: `${baseFilter} and (sourceType eq 'node' or sourceType eq 'attachment')`,
+      searchFields: NODE_SEARCH_FIELDS,
+      searchMode,
+      vectorQueries,
+      selectFields: ['chunkId', 'sourceDocumentId', 'sourceType', 'appIdentifier', 'treeId', 'nodeId', 'content'],
+    }),
   ]);
   assertItemsWithinAllowedTrees({
     items: nodeResults,
@@ -1046,11 +1073,19 @@ export async function searchTreeContent({
     allowedTreeIdSet,
     queryKind: 'attachment_file_name',
   });
-  const normalizedAttachmentResults = mergeSearchDocuments(
-    attachmentResults,
-    addAttachmentMatchSource(attachmentFileNameResults, 'fileName'),
+  assertItemsWithinAllowedTrees({
+    items: chunkResults, allowedTreeIdSet, queryKind: vectorQueries ? 'vector_chunks' : 'chunk_content',
+  });
+  const chunkDocuments = await hydrateChunkResults({
+    chunks: chunkResults, config, baseFilter, allowedTreeIdSet,
+    includeVectorContext: Boolean(vectorQueries),
+  });
+  const normalizedResults = mergeSearchDocuments(
+    { documents: nodeResults },
+    { documents: attachmentResults },
+    { documents: chunkDocuments, weight: vectorQueries ? VECTOR_RANK_WEIGHT : 1 },
+    { documents: addAttachmentMatchSource(attachmentFileNameResults, 'fileName') },
   );
-  const normalizedResults = [...nodeResults, ...normalizedAttachmentResults];
   const filteredResults = filterDeepestResults(normalizedResults);
   const groupedResults = groupResultsByNode(filteredResults);
   const nodeDocumentsByGroupKey = await fetchNodeDocumentsForGroups({
@@ -1074,18 +1109,14 @@ export async function searchTreeContent({
     };
   });
   const finalizedGroups = finalizeGroupedResults(enrichedGroups);
-  const {
-    results: tokenCoverageFilteredResults,
-    tokenCoverageFilter,
-  } = applyTokenCoverageFilter(finalizedGroups, trimmedSearchText);
-  const finalizedResults = tokenCoverageFilteredResults.slice(0, normalizedTopValue);
+  const finalizedResults = finalizedGroups.slice(0, normalizedTopValue);
 
   const executedSearches = includeExecutedSearches
     ? [
       buildDebugSearchExecution({
         kind: 'node_content',
         query: trimmedSearchText,
-        top: normalizedTopValue,
+        top: SEARCH_CANDIDATE_TOP,
         filter: `${baseFilter} and sourceType eq 'node'`,
         searchFields: NODE_SEARCH_FIELDS,
         scoringProfile: NODE_SCORING_PROFILE,
@@ -1095,7 +1126,7 @@ export async function searchTreeContent({
       buildDebugSearchExecution({
         kind: 'attachment_content',
         query: trimmedSearchText,
-        top: normalizedTopValue,
+        top: SEARCH_CANDIDATE_TOP,
         filter: `${baseFilter} and sourceType eq 'attachment'`,
         searchFields: ATTACHMENT_SEARCH_FIELDS,
         searchMode,
@@ -1105,7 +1136,7 @@ export async function searchTreeContent({
         ? [buildDebugSearchExecution({
           kind: 'attachment_file_name',
           query: attachmentFileNameRegexQuery,
-          top: normalizedTopValue,
+          top: SEARCH_CANDIDATE_TOP,
           filter: `${baseFilter} and sourceType eq 'attachment'`,
           searchFields: ['attachmentFileName'],
           queryType: 'full',
@@ -1113,13 +1144,23 @@ export async function searchTreeContent({
           results: addAttachmentMatchSource(attachmentFileNameResults, 'fileName'),
         })]
         : []),
-    ].filter((search) => Number(search?.resultCount ?? 0) > 0)
+      buildDebugSearchExecution({
+        kind: vectorQueries ? 'vector_chunks' : 'chunk_content',
+        query: trimmedSearchText,
+        top: SEARCH_CANDIDATE_TOP,
+        filter: `${baseFilter} and (sourceType eq 'node' or sourceType eq 'attachment')`,
+        searchFields: vectorQueries ? [] : NODE_SEARCH_FIELDS,
+        searchMode: vectorQueries ? null : searchMode,
+        rankWeight: vectorQueries ? VECTOR_RANK_WEIGHT : 1,
+        vectorQueries,
+        results: chunkResults,
+      }),
+    ]
     : undefined;
 
   return {
     count: finalizedResults.length,
     results: finalizedResults,
-    tokenCoverageFilter,
     ...(executedSearches ? { executedSearches } : {}),
   };
 }

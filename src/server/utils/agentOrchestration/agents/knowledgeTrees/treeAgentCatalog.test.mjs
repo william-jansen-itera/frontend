@@ -130,6 +130,9 @@ test('one published agent scopes its numbered leaf lanes and exposes the transit
   assert.equal(quiz.parameters.properties.questions, undefined);
   assert.equal(quiz.parameters.properties.verdict, undefined);
   assert.match(instructions, /Start collect_structured_input with that specification/);
+  assert.match(instructions, /multilingual vector retrieval for Danish and English/);
+  assert.match(instructions, /semantic similarity alone does not establish a fact/);
+  assert.match(instructions, /sandart is not sand/);
   assert.doesNotMatch(instructions, /Every step response returns to you before advancement/);
 });
 

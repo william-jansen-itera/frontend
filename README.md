@@ -51,10 +51,15 @@ Optional Azure AI Search settings:
 
 - `AZURE_SEARCH_ENDPOINT`
 - `AZURE_SEARCH_INDEX_NAME`
+- `AZURE_SEARCH_CHUNK_INDEX_NAME` (required for tree search; `tree-content-chunks` in the checked-in definitions)
 - `AZURE_SEARCH_QUERY_KEY` for search/query requests
 - `AZURE_SEARCH_ADMIN_KEY` for server-side indexer run requests
 - `AZURE_SEARCH_SQL_INDEXER_NAME` defaults to `tree-sql-indexer`
 - `AZURE_SEARCH_BLOB_INDEXER_NAME` defaults to `tree-blob-indexer`
+
+Tree retrieval uses keyword search plus multilingual vector-only chunk retrieval for Danish and English, fused once in the app with vector rank weight 2 and keyword/filename rank weight 1. The embedding model is `text-embedding-3-large` at 3,072 dimensions, configured on the Search index vectorizer and indexing skillsets, not on the chat model. Both the Search page and agent tools use the same search implementation. The Search page shows matched vector context alongside keyword previews; blue query-substring marks are display aids, not relevance filters or an explanation of vector similarity. Exact-word coverage no longer rejects semantic matches; ranked candidates still require evidence relevance checks by the agent. Explicit quoted/operator queries omit the vector alternative. Existing attachment-filename matching remains available.
+
+This requires a **clean recreation** of the affected search resources and full initial indexing; there is no legacy-index fallback or migration. Follow [Azure Search setup](azure-search/README.md#hybrid-search-clean-rebuild) before enabling the updated frontend. Set `AZURE_SEARCH_CHUNK_INDEX_NAME` on both the frontend and purge Function App, deploy the updated purge code, and republish the retrieval instructions through the usual agent publication workflow. No resources are provisioned by this repository automatically.
 
 Optional maintenance settings:
 

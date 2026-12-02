@@ -96,7 +96,6 @@ export function buildAgentSearchResult(rawResult) {
 export function buildDebugSearchResultSnapshot(rawResult) {
   return {
     searches: Array.isArray(rawResult?.executedSearches) ? rawResult.executedSearches : [],
-    tokenCoverageFilter: rawResult?.tokenCoverageFilter ?? null,
   };
 }
 

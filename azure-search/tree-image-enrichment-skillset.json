@@ -1,6 +1,6 @@
 {
   "name": "tree-image-enrichment-skillset",
-  "description": "Extract OCR text and image descriptions from image attachments and embedded document images.",
+  "description": "Extract OCR and filtered image captions, then generate multilingual attachment search chunks.",
   "cognitiveServices": {
     "@odata.type": "#Microsoft.Azure.Search.AIServicesByKey",
     "description": "Foundry resource for Azure AI Search enrichment billing.",
@@ -75,6 +75,157 @@
           "targetName": "filteredDescriptions"
         }
       ]
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.MergeSkill",
+      "name": "merge-attachment-ocr",
+      "context": "/document",
+      "inputs": [
+        {
+          "name": "text",
+          "source": "/document/content"
+        },
+        {
+          "name": "itemsToInsert",
+          "source": "/document/normalized_images/*/ocrText"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mergedText",
+          "targetName": "contentWithOcr"
+        }
+      ]
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.MergeSkill",
+      "name": "merge-filtered-captions",
+      "context": "/document",
+      "inputs": [
+        {
+          "name": "text",
+          "source": "/document/contentWithOcr"
+        },
+        {
+          "name": "itemsToInsert",
+          "source": "/document/normalized_images/*/filteredDescriptions/*"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mergedText",
+          "targetName": "contentWithCaptions"
+        }
+      ]
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.MergeSkill",
+      "name": "prepare-attachment-text",
+      "context": "/document",
+      "inputs": [
+        {
+          "name": "text",
+          "source": "/document/contentWithCaptions"
+        },
+        {
+          "name": "itemsToInsert",
+          "source": "=[$(/document/originalfilename)]"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "mergedText",
+          "targetName": "embeddingText"
+        }
+      ]
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.SplitSkill",
+      "name": "split-attachment-text",
+      "context": "/document",
+      "textSplitMode": "pages",
+      "maximumPageLength": 2000,
+      "pageOverlapLength": 500,
+      "inputs": [
+        {
+          "name": "text",
+          "source": "/document/embeddingText"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "textItems",
+          "targetName": "chunks"
+        }
+      ]
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.AzureOpenAIEmbeddingSkill",
+      "name": "embed-attachment-chunks",
+      "context": "/document/chunks/*",
+      "resourceUri": "<azure-openai-endpoint>",
+      "deploymentId": "<embedding-deployment-name>",
+      "modelName": "text-embedding-3-large",
+      "dimensions": 3072,
+      "apiKey": "<embedding-api-key>",
+      "inputs": [
+        {
+          "name": "text",
+          "source": "/document/chunks/*"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "embedding",
+          "targetName": "embedding"
+        }
+      ]
     }
-  ]
+  ],
+  "indexProjections": {
+    "selectors": [
+      {
+        "targetIndexName": "tree-content-chunks",
+        "parentKeyFieldName": "parentId",
+        "sourceContext": "/document/chunks/*",
+        "mappings": [
+          {
+            "name": "sourceDocumentId",
+            "source": "/document/metadata_storage_path"
+          },
+          {
+            "name": "sourceType",
+            "source": "/document/sourcetype"
+          },
+          {
+            "name": "appIdentifier",
+            "source": "/document/applicationidentifier"
+          },
+          {
+            "name": "treeId",
+            "source": "/document/treeid"
+          },
+          {
+            "name": "nodeId",
+            "source": "/document/nodeid"
+          },
+          {
+            "name": "title",
+            "source": "/document/originalfilename"
+          },
+          {
+            "name": "content",
+            "source": "/document/chunks/*"
+          },
+          {
+            "name": "embedding",
+            "source": "/document/chunks/*/embedding"
+          }
+        ]
+      }
+    ],
+    "parameters": {
+      "projectionMode": "includeIndexingParentDocuments"
+    }
+  }
 }

@@ -254,6 +254,7 @@
       "ResultsKept": "Results kept", "Of": "{count} of {total}", "MinimumTokenCount": "Minimum token count", "QueryTokens": "Query tokens",
       "ShowPayload": "Show full payload", "Mode": "Mode", "ModeSummary": "mode {mode} · {count, plural, one {# result} other {# results}}",
       "Query": "Query", "Results": "Results", "NoMatches": "No matches", "NoMatchesHint": "Try a broader phrase or remove the tree filter.",
+      "VectorContext": "Vector context", "VectorContextHint": "Matched chunk text. Blue marks show query-term substrings, not an explanation of vector similarity.",
       "NodePrefix": "Node: {name}", "Score": "Score {value}", "AttachmentPreview": "Attachment preview", "Open": "Open", "Updated": "Updated {time}"
     },
     "Notes": {

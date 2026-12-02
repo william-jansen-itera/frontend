@@ -67,7 +67,7 @@ export async function GET(request) {
     });
 
     if (!includeDebug) {
-      const { executedSearches: _executedSearches, tokenCoverageFilter: _tokenCoverageFilter, ...publicResult } = result;
+      const { executedSearches: _executedSearches, ...publicResult } = result;
 
       return NextResponse.json(publicResult);
     }

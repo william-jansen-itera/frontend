@@ -1,0 +1,59 @@
+{
+  "name": "tree-sql-embedding-skillset",
+  "description": "Create multilingual search chunks while retaining complete SQL notes in the document index.",
+  "skills": [
+    {
+      "@odata.type": "#Microsoft.Skills.Text.MergeSkill",
+      "name": "prepare-node-text",
+      "context": "/document",
+      "inputs": [
+        { "name": "text", "source": "/document/content" },
+        { "name": "itemsToInsert", "source": "=[$(/document/title), $(/document/breadcrumb)]" }
+      ],
+      "outputs": [{ "name": "mergedText", "targetName": "embeddingText" }]
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.SplitSkill",
+      "name": "split-node-text",
+      "context": "/document",
+      "textSplitMode": "pages",
+      "maximumPageLength": 2000,
+      "pageOverlapLength": 500,
+      "inputs": [{ "name": "text", "source": "/document/embeddingText" }],
+      "outputs": [{ "name": "textItems", "targetName": "chunks" }]
+    },
+    {
+      "@odata.type": "#Microsoft.Skills.Text.AzureOpenAIEmbeddingSkill",
+      "name": "embed-node-chunks",
+      "context": "/document/chunks/*",
+      "resourceUri": "<azure-openai-endpoint>",
+      "deploymentId": "<embedding-deployment-name>",
+      "modelName": "text-embedding-3-large",
+      "dimensions": 3072,
+      "apiKey": "<embedding-api-key>",
+      "inputs": [{ "name": "text", "source": "/document/chunks/*" }],
+      "outputs": [{ "name": "embedding", "targetName": "embedding" }]
+    }
+  ],
+  "indexProjections": {
+    "selectors": [
+      {
+        "targetIndexName": "tree-content-chunks",
+        "parentKeyFieldName": "parentId",
+        "sourceContext": "/document/chunks/*",
+        "mappings": [
+          { "name": "sourceDocumentId", "source": "/document/id" },
+          { "name": "sourceType", "source": "/document/sourceType" },
+          { "name": "appIdentifier", "source": "/document/appIdentifier" },
+          { "name": "treeId", "source": "/document/treeId" },
+          { "name": "nodeId", "source": "/document/nodeId" },
+          { "name": "title", "source": "/document/title" },
+          { "name": "breadcrumb", "source": "/document/breadcrumb" },
+          { "name": "content", "source": "/document/chunks/*" },
+          { "name": "embedding", "source": "/document/chunks/*/embedding" }
+        ]
+      }
+    ],
+    "parameters": { "projectionMode": "includeIndexingParentDocuments" }
+  }
+}

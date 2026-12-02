@@ -371,13 +371,23 @@
   white-space: pre-wrap;
 }
 
-.resultHighlight {
+.resultHighlight,
+.vectorContextHighlight {
   padding: 0 0.12em;
   border-radius: 0.2em;
   background: rgba(251, 191, 36, 0.3);
   color: inherit;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
+}
+
+.vectorContextHighlight {
+  background: #dbeafe;
+}
+
+.vectorContextLabel {
+  background: #dbeafe;
+  color: #1e3a8a;
 }
 
 .resultInlineSection {

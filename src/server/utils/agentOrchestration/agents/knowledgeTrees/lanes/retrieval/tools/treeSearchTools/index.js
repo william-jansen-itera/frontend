@@ -41,7 +41,7 @@ export function buildTreeSearchToolDefinition(tree) {
       properties: {
         query: {
           type: 'string',
-          description: `Search phrase for the ${tree.name} tree.`,
+          description: `Focused ordinary search words or a natural-language question for the ${tree.name} tree. Searches Danish and English using keyword and multilingual vector retrieval. Do not supply wildcard or regex syntax.`,
         },
       },
       required: ['query'],

@@ -74,8 +74,8 @@
     }
   ],
   "parameters": {
-    "maxFailedItems": 10,
-    "maxFailedItemsPerBatch": 5,
+    "maxFailedItems": 0,
+    "maxFailedItemsPerBatch": 0,
     "configuration": {
       "dataToExtract": "contentAndMetadata",
       "imageAction": "generateNormalizedImages",
