@@ -49,13 +49,44 @@ This repository contains definitions, not an automatic cloud deployment. Do not 
 
 ### Query behavior and local verification
 
+#### How the indexes are joined
+
+Both SQL nodes and blob attachments share **both** indexes; they are not split into a SQL index and a blob index:
+
+| Index | Role | Identity |
+| --- | --- | --- |
+| `tree-content-index` | Complete node notes and extracted/enriched attachment records; keyword search, filename matching and source lookup. | `id` identifies one source document. `sourceType` is `node` or `attachment`. |
+| `tree-content-chunks` | Smaller text passages and their embeddings; passage-level vector retrieval. | `chunkId` identifies a chunk; `sourceDocumentId` identifies its original source. Both source types share this index too. |
+
+These are application-side joins, not a cross-index join performed by Azure Search:
+
+1. A chunk hit carries `sourceDocumentId`, `sourceType`, `treeId`, `nodeId` and `appIdentifier`.
+2. The app looks up the complete source in `tree-content-index`. For nodes, `sourceDocumentId` is the source `id`, for example `node-34-8500`. For attachments it is the original blob URL, which the app encodes into the source index's document-key format using `buildAttachmentSearchDocumentId`; do not guess the key from `chunkId` or use plain Base64.
+3. Source lookup uses the authorized tree/application filter again and checks that the returned source's tree, node and source type agree with the chunk. A missing or mismatched source is an error, not an accepted partial result.
+4. Keyword hits and hydrated vector hits are merged by source document `id`. A note found through both paths becomes one source result, not separate NOTES and PATH results.
+5. After rank fusion and ancestor filtering, source results are grouped by `(treeId, nodeId)`, so a node and its matching attachments appear together. The group's rank score is its highest-scoring source, not a sum over all its attachments. Final sorting and the 5-result agent / 25-result page limits happen after grouping.
+
+The Search page's NOTES, TITLE and PATH badges identify the field used for its keyword preview, not different `sourceType` values or independent rankings.
+
+#### How vectors affect ranking
+
 The shared search layer runs ordinary keyword node/attachment searches, the existing filename query, and one vector-only chunk query in parallel, each with a 50-candidate budget. The chunk request supplies a `kind: text` vector query without `search`; it does not first fuse keyword and vector ranks in Azure. Tree/application filters are applied with `vectorFilterMode: preFilter` before vector candidate selection. Retrieved sources and node enrichment are checked against the authorized scope again.
 
 The app deduplicates chunks per source, hydrates original source documents, and combines result-list **positions** once with weighted reciprocal rank fusion: `weight / (60 + rank)`, with vector weight **2** and each keyword/filename list weight **1**. Multiple chunks from one source do not multiply its rank contribution; its highest-ranked chunk supplies the vector context. Vector weight 2 is an initial relevance setting, not a guarantee of higher placement for every vector candidate. Groups retain the final tool/page limits (5/25); weak descendants do not erase stronger ancestors. There is no exact-token post-filter or universal semantic-score cutoff: similarity is a candidate signal, not proof of an answer. Missing source documents or vectorizer failures surface as errors, not successful lexical-only fallbacks.
 
+For example, a source at keyword rank 20 and vector rank 1 receives `1 / (60 + 20) + 2 / (60 + 1)`, approximately `0.04529`. Ranks are one-based within each source-deduplicated list. Raw Azure keyword and vector scores are not added or compared, and weights are not confidence percentages. The vector query itself has no extra weight multiplier: weight 2 is applied once by the app. A source may receive contributions from every list in which it appears; the vector list is not fused with keywords in Azure and then fused with them again.
+
 Quoted/operator/wildcard queries keep lexical chunk search and omit the vector alternative so semantic similarity cannot bypass explicit lexical constraints; the existing filename query retains its prior behavior. Debug output records empty as well as successful query executions and their rank weights (`vector_chunks` or `chunk_content` for the chunk branch), without exposing embeddings or vectorizer credentials. Normal agent output remains curated, source-labeled, untrusted evidence.
 
+#### Page previews and agent evidence
+
 The Search page keeps Azure's keyword-highlight preview and separately displays the matched chunk as **Vector context** for its owning node or attachment. A context passage already fully shown in the keyword preview is not repeated. Context can include notes, title/path, or extracted attachment evidence; it does not identify which field caused vector similarity. Blue marks show case-insensitive substring matches for each whitespace-separated query term, distinct from Azure's keyword highlights. They are safely rendered text, never an inclusion filter or ranking signal. Context with no matching query terms is still displayed. Full original source evidence remains available independently; chunks do not replace agent evidence.
+
+The vector preview is the whole highest-ranked chunk for that source, with no additional display truncation. Chunking is configured for up to 2,000 characters with 500-character overlap; short sources produce smaller chunks. Both keyword and blue vector-context marks retain the surrounding font color. A keyword highlight explains a lexical match; neither those highlights nor the blue substring marks explain the embedding's field-level similarity.
+
+Agent tree-search tools call the same search implementation, with the same vector weight and access checks, scoped to their selected tree. They return up to 5 grouped results rather than the page's 25. Their curated payload includes complete original node notes and source-labeled attachment content/OCR/filtered captions; it does not substitute chunk previews for that evidence or apply the page's blue substring styling. A short agent `matchSummary` can still come from a path highlight while the complete note is present separately in `evidenceItems`.
+
+#### Local verification
 
 Run focused local checks from `frontend`:
 
