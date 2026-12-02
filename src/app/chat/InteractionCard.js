@@ -20,10 +20,6 @@ export function InteractionControl({
     <section className={styles.interactionCard} aria-label={title}
       onClick={(event) => event.stopPropagation()} onKeyDown={(event) => event.stopPropagation()}>
       <h3>{title}</h3>
-      {progress ? <p>{translate("Interaction.Step", progress)}</p> : null}
-      <p>{prompt}</p>
-      {identity ? <p className={styles.interactionIdentity}>{translate("Interaction.Identity")}: <code>{identity}</code></p> : null}
-      {summary ? <p className={styles.interactionSummary}>{summary}</p> : null}
       {review ? (
         <details>
           <summary>{review.title}</summary>
@@ -31,6 +27,10 @@ export function InteractionControl({
           <ul>{review.items.map((item) => <li key={item.id}>{item.text}</li>)}</ul>
         </details>
       ) : null}
+      {progress ? <p>{translate("Interaction.Step", progress)}</p> : null}
+      <p>{prompt}</p>
+      {identity ? <p className={styles.interactionIdentity}>{translate("Interaction.Identity")}: <code>{identity}</code></p> : null}
+      {summary ? <p className={styles.interactionSummary}>{summary}</p> : null}
       <form onSubmit={(event) => { event.preventDefault(); if (forward && !inactive) act(forward); }}>
         {fields.map((field) => (
           <fieldset key={field.id} disabled={inactive} className={styles.interactionField}>

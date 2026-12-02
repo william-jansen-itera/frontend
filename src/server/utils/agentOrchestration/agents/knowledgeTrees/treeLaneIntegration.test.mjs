@@ -1020,6 +1020,10 @@ test('quiz reveal skips exactly once, presents the next question and cannot fabr
       })));
     },
     final('Fish live in water. The question was skipped.'),
+    () => {
+      assert.match(JSON.stringify(modelRequests.at(-1).request.input), /Remove the revealed answer from chat prose/);
+      return final('The question was skipped. See the revealed answer in the card.');
+    },
   ], quizSubmission(started.interaction, 'reveal'));
   assert.equal(result.interaction.stepId, 'question-2');
   assert.equal(result.quiz.skipped, 1);
@@ -1029,6 +1033,54 @@ test('quiz reveal skips exactly once, presents the next question and cannot fabr
   const state = await savedQuiz();
   assert.equal(state.questions[0].resolution.outcome, 'skipped');
   assert.equal(state.questions[1].resolution, null);
+  assert.deepEqual(result.interaction.review, {
+    title: 'Answer explanations',
+    details: [state.questions[0].prompt, state.questions[0].resolution.feedback, state.questions[0].referenceAnswer],
+    items: [],
+  });
+  assert.doesNotMatch(result.answer, /Fish live in water/);
+  const revealOutput = modelRequests.flatMap(({ request }) => request.input)
+    .filter((item) => item.type === 'function_call_output')
+    .map((item) => item.output).find((text) => text.includes('"revealedQuestionId"'));
+  assert.ok(revealOutput);
+  assert.doesNotMatch(revealOutput, /referenceAnswer|Fish live in water/);
+  const { result: repeated } = await submit('Show the current question again.', [
+    tools(tool('quiz', quizArgs('question', { quizId: state.id }))), final('Continue in the card.'),
+  ]);
+  assert.equal(repeated.interaction.review, undefined);
+  const { result: resumed } = await submit('Resume this quiz.', [
+    tools(tool('quiz', quizArgs('resume', { quizId: state.id }))), final('Continue in the card.'),
+  ]);
+  assert.equal(resumed.interaction.review, undefined);
+  const { result: completed } = await submit('Submit', assessQuizAnswer('correct'),
+    quizSubmission(resumed.interaction, 'submit', { answer: 'Feathers.' }));
+  assert.equal(completed.interaction.review, undefined);
+});
+
+test('a final reveal is card-only and failed-response recovery does not repeat it in later turns', async () => {
+  for (const language of ['en', 'da']) {
+    setup();
+    globalThis.__laneQuizLanguage = language;
+    const started = await createRealQuiz(1);
+    let failure;
+    await assert.rejects(submit('Show answer and skip', [
+      currentQuizOperation('reveal'),
+      () => { throw new Error('Failure after reveal committed'); },
+    ], quizSubmission(started.interaction, 'reveal')), (error) => {
+      failure = error;
+      assert.match(error.message, /Failure after reveal committed/);
+      assert.equal(error.interaction.status, 'completed');
+      assert.equal(error.interaction.review.title, language === 'da' ? 'Svarforklaringer' : 'Answer explanations');
+      assert.equal(error.interaction.review.details.at(-1), (started.interaction.prompt === quizBank[0].question
+        ? quizBank[0] : quizBank[1]).referenceAnswer);
+      return true;
+    });
+    context = failure.laneContext;
+    const { result } = await submit('Show my results.', [
+      tools(tool('quiz', quizArgs('results', { quizId: started.quiz.quizId }))), final('The quiz is complete.'),
+    ]);
+    assert.equal(result.interaction, undefined);
+  }
 });
 
 test('ordinary chat cannot supply quiz answers and revoked source access blocks capture before grading', async () => {
