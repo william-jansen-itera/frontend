@@ -43,7 +43,7 @@ function buildAnswerStateValidationError(message, retryInstruction) {
   return new Error(`${message} ${retryInstruction}`.trim());
 }
 
-function buildStructuredResponseRetryInstruction({ allowBroadMode, allowPersistence, requirePersistenceOfferForBroad, requirePersistenceAction = false, requireWaitingForContinuation = false }) {
+function buildStructuredResponseRetryInstruction({ allowBroadMode, allowPersistence, requirePersistenceOfferForBroad, requirePersistenceAction = false, requireWaitingForContinuation = false, requireUsedSources = false }) {
   const validStates = !allowBroadMode
     ? [
       `- grounded answer: knowledgeMode="${KNOWLEDGE_MODE_GROUNDED}", isPermissionToBroadenRequest=false, isPersistenceOffer=false`,
@@ -67,10 +67,11 @@ function buildStructuredResponseRetryInstruction({ allowBroadMode, allowPersiste
         ];
 
   return [
-    `Return a JSON object with exactly these fields: answer, knowledgeMode, isPermissionToBroadenRequest, isPersistenceOffer, explanation, responseLanguage, languageReason${requirePersistenceAction ? ', persistenceAction' : ''}${requireWaitingForContinuation ? ', isWaitingForContinuation' : ''}.`,
+    `Return a JSON object with exactly these fields: answer, knowledgeMode, isPermissionToBroadenRequest, isPersistenceOffer, explanation, responseLanguage, languageReason${requirePersistenceAction ? ', persistenceAction' : ''}${requireWaitingForContinuation ? ', isWaitingForContinuation' : ''}${requireUsedSources ? ', usedSources' : ''}.`,
     'Use a non-empty string for answer and explanation.',
     ...(requirePersistenceAction ? ['Set persistenceAction to none, previewed, revised, or saved to match the successful persistence tool used in this turn.'] : []),
     ...(requireWaitingForContinuation ? ['Set isWaitingForContinuation to true only when this reply should show the waiting UI until another turn starts; otherwise set it to false.'] : []),
+    ...(requireUsedSources ? ['Set usedSources to an array of exact {treeId,nodeId} string pairs from this turn\'s search_tree_* results that actually support your answer. Use [] when none were used. Never include a source merely because it was retrieved.'] : []),
     ...validStates,
   ].join(' ');
 }
@@ -86,6 +87,7 @@ export function buildStructuredAnswerStateResponseFormat({
   requirePersistenceAction = false,
   requireWaitingForContinuation = false,
   allowInteractions = false,
+  requireUsedSources = false,
 } = {}) {
   const stateDescription = !allowBroadMode
     ? 'Only grounded answers are valid for this family.'
@@ -104,6 +106,20 @@ export function buildStructuredAnswerStateResponseFormat({
       schema: {
         type: 'object',
         properties: {
+          ...(requireUsedSources ? {
+            usedSources: {
+              type: 'array',
+              items: {
+                type: 'object',
+                properties: {
+                  treeId: { type: 'string', minLength: 1 },
+                  nodeId: { type: 'string', minLength: 1 },
+                },
+                required: ['treeId', 'nodeId'], additionalProperties: false,
+              },
+              description: 'Shortlist only exact treeId/nodeId pairs from this turn\'s search_tree_* results whose evidence actually supports the final answer, in desired display order. Do not include merely related or unused results. Return [] when no retrieved sources were used, including quiz and other tool-status replies. Never invent IDs or reuse sources only present in conversation history.',
+            },
+          } : {}),
           ...(allowInteractions ? {
             interaction: {
               type: ['object', 'null'],
@@ -155,7 +171,7 @@ export function buildStructuredAnswerStateResponseFormat({
             },
           } : {}),
         },
-        required: ['answer', 'knowledgeMode', 'isPermissionToBroadenRequest', 'isPersistenceOffer', 'explanation', 'responseLanguage', 'languageReason', ...(requirePersistenceAction ? ['persistenceAction'] : []), ...(requireWaitingForContinuation ? ['isWaitingForContinuation'] : []), ...(allowInteractions ? ['interaction'] : [])],
+        required: ['answer', 'knowledgeMode', 'isPermissionToBroadenRequest', 'isPersistenceOffer', 'explanation', 'responseLanguage', 'languageReason', ...(requirePersistenceAction ? ['persistenceAction'] : []), ...(requireWaitingForContinuation ? ['isWaitingForContinuation'] : []), ...(allowInteractions ? ['interaction'] : []), ...(requireUsedSources ? ['usedSources'] : [])],
         additionalProperties: false,
       },
     },
@@ -170,6 +186,7 @@ export function validateReportedAnswerState(
     requirePersistenceOfferForBroad = false,
     requirePersistenceAction = false,
     requireWaitingForContinuation = false,
+    requireUsedSources = false,
   } = {},
 ) {
   const knowledgeMode = normalizeKnowledgeMode(state?.knowledgeMode);
@@ -187,6 +204,8 @@ export function validateReportedAnswerState(
     allowPersistence,
     requirePersistenceOfferForBroad,
     requirePersistenceAction,
+    requireWaitingForContinuation,
+    requireUsedSources,
   });
 
   if (!knowledgeMode) {
@@ -252,6 +271,13 @@ export function validateReportedAnswerState(
   if (requireWaitingForContinuation && typeof state?.isWaitingForContinuation !== 'boolean') {
     throw buildAnswerStateValidationError('Invalid isWaitingForContinuation: report true or false.', retryInstruction);
   }
+  if (requireUsedSources && (!Array.isArray(state?.usedSources) || state.usedSources.some((source) =>
+    !source || typeof source !== 'object' || Array.isArray(source) ||
+    Object.keys(source).length !== 2 ||
+    typeof source.treeId !== 'string' || !source.treeId.trim() ||
+    typeof source.nodeId !== 'string' || !source.nodeId.trim()))) {
+    throw buildAnswerStateValidationError('Invalid usedSources: report an array of {treeId,nodeId} string pairs, or [] when no retrieved sources were used.', retryInstruction);
+  }
 
   return {
     knowledgeMode,
@@ -260,6 +286,7 @@ export function validateReportedAnswerState(
     explanation,
     ...(requirePersistenceAction ? { persistenceAction: state.persistenceAction } : {}),
     ...(requireWaitingForContinuation ? { isWaitingForContinuation: state.isWaitingForContinuation } : {}),
+    ...(requireUsedSources ? { usedSources: state.usedSources } : {}),
   };
 }
 
@@ -271,6 +298,7 @@ export function parseStructuredAnswerStateResponse(
     requirePersistenceOfferForBroad = false,
     requirePersistenceAction = false,
     requireWaitingForContinuation = false,
+    requireUsedSources = false,
   } = {},
 ) {
   const rawText = String(response?.output_text ?? '').trim();
@@ -307,6 +335,7 @@ export function parseStructuredAnswerStateResponse(
     requirePersistenceOfferForBroad,
     requirePersistenceAction,
     requireWaitingForContinuation,
+    requireUsedSources,
   });
 
   return {
@@ -324,6 +353,7 @@ export function buildStructuredAnswerStateFinalResponseValidator({
   requirePersistenceOfferForBroad = false,
   requirePersistenceAction = false,
   requireWaitingForContinuation = false,
+  requireUsedSources = false,
 } = {}) {
   const retryInstruction = buildStructuredResponseRetryInstruction({
     allowBroadMode,
@@ -331,6 +361,7 @@ export function buildStructuredAnswerStateFinalResponseValidator({
     requirePersistenceOfferForBroad,
     requirePersistenceAction,
     requireWaitingForContinuation,
+    requireUsedSources,
   });
 
   return async ({ response, debug }) => {
@@ -343,6 +374,7 @@ export function buildStructuredAnswerStateFinalResponseValidator({
         requirePersistenceOfferForBroad,
         requirePersistenceAction,
         requireWaitingForContinuation,
+        requireUsedSources,
       });
       return null;
     } catch (error) {

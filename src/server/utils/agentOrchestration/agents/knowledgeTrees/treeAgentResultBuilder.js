@@ -11,41 +11,9 @@ import {
 import {
   buildAgentFamilyResult,
 } from '@/server/utils/agentOrchestration/agentFamilyResult';
-import { getAgentToolResultData } from '@/server/utils/agentOrchestration/agentToolResult';
 import { KNOWLEDGE_TREES_FAMILY } from '@/server/utils/agentOrchestration/agents/knowledgeTrees/treeAgentCatalog';
 import { getTreeList } from '@/server/utils/tree/treeCatalog';
-
-function buildCitationEntries(result, toolName) {
-  if (toolName === 'quiz') return [];
-  const normalizedResult = getAgentToolResultData(result);
-
-  return (normalizedResult?.results ?? []).map((entry) => ({
-    toolName,
-    treeId: entry.treeId,
-    nodeId: entry.nodeId,
-    title: entry.title,
-    breadcrumb: entry.breadcrumb,
-    nodeIdPath: entry.nodeIdPath,
-    visibility: entry.visibility ?? null,
-    treeDisplayName: entry.treeDisplayName,
-    matchSummary: entry.matchSummary ?? null,
-    attachmentFileNames: entry.attachmentFileNames ?? [],
-  }));
-}
-
-function dedupeCitations(citations) {
-  const citationsByKey = new Map();
-
-  citations.forEach((citation) => {
-    const key = `${citation.treeId}::${citation.nodeId}::${citation.toolName}`;
-
-    if (!citationsByKey.has(key)) {
-      citationsByKey.set(key, citation);
-    }
-  });
-
-  return Array.from(citationsByKey.values());
-}
+import { selectKnowledgeTreesCitations } from './treeAgentCitations.js';
 
 function parseToolTreeId(toolName) {
   const match = String(toolName ?? '').trim().match(/_(\d+)$/);
@@ -130,6 +98,7 @@ export async function buildKnowledgeTreesFamilyResult({
         requirePersistenceOfferForBroad: true,
         requirePersistenceAction: true,
         requireWaitingForContinuation: true,
+        requireUsedSources: true,
       },
       debug,
     }),
@@ -142,20 +111,23 @@ export async function buildKnowledgeTreesFamilyResult({
     isPermissionToBroadenRequest,
     isWaitingForContinuation,
     responseToolInvocations,
+    usedSources,
   } = turnClassification;
   const enrichedResponseToolInvocations = await enrichToolInvocationsWithTreeAccess(responseToolInvocations, principal);
 
-  const citations = await captureTimingEntry(
+  const { citations, retrievedCitations, invalidSources } = await captureTimingEntry(
     debug?.timings?.phases?.citationAssembly ?? null,
-    async () => dedupeCitations(
-      finalToolInvocations.flatMap((invocation) => buildCitationEntries(invocation.output, invocation.toolName)),
-    ),
+    async () => selectKnowledgeTreesCitations(finalToolInvocations, usedSources),
   );
+  if (invalidSources.length) {
+    throw new Error('Invalid usedSources: select only exact treeId/nodeId pairs returned by search_tree_* in this turn.');
+  }
 
   if (debug) {
     setCuratedToolMessages(debug);
     debug.family = {
       citations: serializeDebugValue(citations),
+      retrievedCitations: serializeDebugValue(retrievedCitations),
       knowledgeMode,
       isPersistenceOffer,
       isPermissionToBroadenRequest,

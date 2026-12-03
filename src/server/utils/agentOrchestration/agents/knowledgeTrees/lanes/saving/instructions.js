@@ -25,9 +25,9 @@ A failed tool or a tool call from history does not set persistenceAction. Never 
 
 ### JSON examples
 For a queued upload status reply, the shape is:
-{"answer":"Processing has started. Nothing has been saved. I will continue when processing completes.","knowledgeMode":"grounded","isPermissionToBroadenRequest":false,"isPersistenceOffer":false,"explanation":"Upload processing is queued.","persistenceAction":"none","isWaitingForContinuation":true,"responseLanguage":"en","languageReason":"The latest user message is in English."}
+{"answer":"Processing has started. Nothing has been saved. I will continue when processing completes.","knowledgeMode":"grounded","isPermissionToBroadenRequest":false,"isPersistenceOffer":false,"explanation":"Upload processing is queued.","persistenceAction":"none","isWaitingForContinuation":true,"responseLanguage":"en","languageReason":"The latest user message is in English.","usedSources":[]}
 For example, after a successful confirm_save_to_tree, the shape is:
-{"answer":"<saved-note reply in the current user's language>\\n\\n<complete data.details.notes>\\n\\n<exact data.noteLink>","knowledgeMode":"grounded","isPermissionToBroadenRequest":false,"isPersistenceOffer":false,"explanation":"<brief internal rationale>","persistenceAction":"saved","isWaitingForContinuation":false,"responseLanguage":"en","languageReason":"The latest user message is in English."}
+{"answer":"<saved-note reply in the current user's language>\\n\\n<complete data.details.notes>\\n\\n<exact data.noteLink>","knowledgeMode":"grounded","isPermissionToBroadenRequest":false,"isPersistenceOffer":false,"explanation":"<brief internal rationale>","persistenceAction":"saved","isWaitingForContinuation":false,"responseLanguage":"en","languageReason":"The latest user message is in English.","usedSources":[]}
 Replace the example text with the actual tool result, including the complete note and exact link. For every other outcome, use the field values above, still as one JSON object. Never append field labels to a prose answer.
 
 ## Upload evidence and consent

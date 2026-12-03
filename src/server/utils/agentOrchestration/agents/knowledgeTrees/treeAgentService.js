@@ -1,7 +1,6 @@
 import { getProjectClient } from '@/server/utils/foundryAgentClient';
 import {
   buildStructuredAnswerStateFinalResponseValidator,
-  buildStructuredAnswerStateResponseFormat,
   parseStructuredAnswerStateResponse,
 } from '@/server/utils/agentOrchestration/agentAnswerState';
 import { buildInitialAgentInput, buildReplyLanguageInstruction } from '@/server/utils/agentOrchestration/agentConversationInput';
@@ -27,6 +26,7 @@ import { createTreeLaneRuntime } from './treeLaneRuntime.js';
 import { QUIZ_LANE } from './treeLaneState.js';
 import { createTreeInteractionRuntime } from './treeInteractionRuntime.js';
 import { validateInteractionDescriptor } from '@/shared/interactions';
+import { selectKnowledgeTreesCitations } from './treeAgentCitations.js';
 
 const DEFAULT_HISTORY_LIMIT = 8;
 
@@ -235,6 +235,7 @@ async function executeKnowledgeTreesTurn({ message, history = [], principal = nu
     requirePersistenceOfferForBroad: true,
     requirePersistenceAction: true,
     requireWaitingForContinuation: true,
+    requireUsedSources: true,
   });
   const validateFinalResponse = async ({ response, toolInvocations, debug: validationDebug }) => {
     if (uploadId && !toolInvocations.some(({ toolName, output }) =>
@@ -250,7 +251,11 @@ async function executeKnowledgeTreesTurn({ message, history = [], principal = nu
       requirePersistenceOfferForBroad: true,
       requirePersistenceAction: true,
       requireWaitingForContinuation: true,
+      requireUsedSources: true,
     });
+    if (selectKnowledgeTreesCitations(toolInvocations, answerState.usedSources).invalidSources.length) {
+      return 'Invalid usedSources: select only exact treeId/nodeId pairs returned by search_tree_* in this turn that support your answer. Remove invented, mismatched, non-search or history-only sources. Use [] if none were used. Correct the final JSON without making additional tool calls.';
+    }
     const { answer, persistenceAction, responseLanguage, languageReason } = answerState;
     const laneError = lane.validateAnswer(answerState);
     if (laneError) return laneError;
@@ -310,14 +315,6 @@ async function executeKnowledgeTreesTurn({ message, history = [], principal = nu
       responseConfig: {
         type: 'agent_reference',
         agentName: agent.name,
-        text: buildStructuredAnswerStateResponseFormat({
-          allowBroadMode: true,
-          allowPersistence: true,
-          requirePersistenceOfferForBroad: true,
-          requirePersistenceAction: true,
-          requireWaitingForContinuation: true,
-          allowInteractions: true,
-        }),
       },
       initialInput,
       handlerMap,

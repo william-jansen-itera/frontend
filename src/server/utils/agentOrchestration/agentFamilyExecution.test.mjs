@@ -89,6 +89,38 @@ function lookupRounds(count) {
   }));
 }
 
+test('only direct-model calls send response formats through tool and correction rounds', async () => {
+  for (const type of ['agent_reference', 'direct_model']) {
+    for (const text of [undefined, { format: { type: 'json_object' } }]) {
+      const requests = [];
+      const responses = [
+        ...lookupRounds(1),
+        { id: 'invalid', output: [], output_text: 'Invalid format' },
+        { id: 'final', output: [], output_text: 'Final answer' },
+      ];
+      await runAgentFamilyExecution({
+        openAIClient: { responses: { create: async (payload, options) => {
+          requests.push({ payload, options });
+          return responses.shift();
+        } } },
+        responseConfig: { type, agentName: 'mock', model: 'mock', instructions: 'mock', tools: [], ...(text ? { text } : {}) },
+        initialInput: [],
+        handlerMap: new Map([['lookup', async () => ({ count: 1 })]]),
+        toolPolicies: new Map([['lookup', { requiresUserApproval: false }]]),
+        finalResponseValidator: ({ response }) => response.output_text === 'Final answer' ? null : 'Correct the format.',
+      });
+      assert.equal(requests.length, 3);
+      for (const { payload, options } of requests) {
+        assert.equal(Object.hasOwn(payload, 'text'), type === 'direct_model' && Boolean(text));
+        assert.deepEqual(payload.text, type === 'direct_model' ? text : undefined);
+        assert.deepEqual(options, type === 'agent_reference'
+          ? { body: { agent: { name: 'mock', type: 'agent_reference' } } }
+          : undefined);
+      }
+    }
+  }
+});
+
 test('the fifth tool synthesis is returned and can still receive final-format corrections', async () => {
   for (const corrections of [0, 2]) {
     const client = clientWithResponses([

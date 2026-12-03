@@ -132,6 +132,9 @@ test('one published agent scopes its numbered leaf lanes and exposes the transit
   assert.match(instructions, /Start collect_structured_input with that specification/);
   assert.match(instructions, /multilingual vector retrieval for Danish and English/);
   assert.match(instructions, /semantic similarity alone does not establish a fact/);
+  assert.match(instructions, /usedSources.*only the exact treeId\/nodeId pairs/);
+  assert.match(instructions, /Do not select every retrieved result by default/);
+  assert.match(instructions, /return \[\] when none support the answer/);
   assert.match(instructions, /sandart is not sand/);
   assert.doesNotMatch(instructions, /Every step response returns to you before advancement/);
 });
@@ -195,7 +198,8 @@ test('published shared rules keep the common contract while workflow policies an
   assert.match(shared, /Field meanings and allowed values/);
   assert.match(shared, /Common clarification outcome/);
   assert.ok(shared.includes(buildReplyLanguagePolicy()));
-  assert.doesNotMatch(shared, /Upload evidence and consent|4,000|defaultSavePath|search_tree_\*|Successful confirm_save_to_tree|For a queued upload status reply/);
+  assert.match(shared, /usedSources: array.*this turn's search_tree_\* evidence/);
+  assert.doesNotMatch(shared, /Upload evidence and consent|4,000|defaultSavePath|Successful confirm_save_to_tree|For a queued upload status reply/);
   assert.doesNotMatch(shared, /isPermissionToBroadenRequest=true|isPersistenceOffer=true|persistenceAction="(?:previewed|revised|saved)"/);
   assert.match(routing, /The server already supplies the active lane/);
   assert.match(routing, /pendingUploadId alone does not make an unrelated message a saving request/);

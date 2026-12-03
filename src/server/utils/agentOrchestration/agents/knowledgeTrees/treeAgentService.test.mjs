@@ -136,11 +136,13 @@ test('email and investment answer envelopes expose language selection without ex
   }
 });
 
-test('only the Knowledge Trees response format requires persistence and waiting fields', () => {
-  const treeSchema = buildStructuredAnswerStateResponseFormat({ requirePersistenceAction: true, requireWaitingForContinuation: true }).format.schema;
+test('only the Knowledge Trees response format requires persistence, waiting and used-source fields', () => {
+  const treeSchema = buildStructuredAnswerStateResponseFormat({ requirePersistenceAction: true, requireWaitingForContinuation: true, requireUsedSources: true }).format.schema;
   const defaultSchema = buildStructuredAnswerStateResponseFormat().format.schema;
   assert.ok(treeSchema.required.includes('persistenceAction'));
   assert.ok(treeSchema.required.includes('isWaitingForContinuation'));
+  assert.ok(treeSchema.required.includes('usedSources'));
+  assert.deepEqual(treeSchema.properties.usedSources.items.required, ['treeId', 'nodeId']);
   assert.ok(treeSchema.required.includes('responseLanguage'));
   assert.ok(treeSchema.required.includes('languageReason'));
   assert.match(treeSchema.properties.languageReason.description, /latest user message \(including a browser-generated completion\)/);
@@ -148,6 +150,7 @@ test('only the Knowledge Trees response format requires persistence and waiting 
   assert.deepEqual(treeSchema.properties.persistenceAction.enum, ['none', 'previewed', 'revised', 'saved']);
   assert.ok(!defaultSchema.required.includes('persistenceAction'));
   assert.ok(!defaultSchema.required.includes('isWaitingForContinuation'));
+  assert.ok(!Object.hasOwn(defaultSchema.properties, 'usedSources'));
   assert.ok(!Object.hasOwn(treeSchema.properties, 'shouldPreviewUploadedNote'));
 });
 
@@ -206,6 +209,7 @@ async function getValidator(uploadId = null, previewUploadId = null, message = '
     completeTreeTurn: async (_, response) => response,
     failTreeTurn: async () => ({}),
     buildAgentToolResult: (value) => value,
+    getAgentToolResultData: (value) => value?.data ?? value,
     appendDebugStep: () => {},
     attachDebugToError: (error) => error,
     getProjectClient: () => ({ getOpenAIClient: () => ({}) }),
@@ -274,6 +278,7 @@ function savedResponse(answer, explanation = 'Reporting the note saved by confir
       languageReason: 'The latest human message is in English.',
       persistenceAction,
       isWaitingForContinuation,
+      usedSources: [],
     }),
   };
 }
@@ -301,6 +306,46 @@ test('persistence action appears beside the Knowledge Trees debug classification
   });
   assert.ok(!Object.hasOwn(defaultDebug.turnClassification, 'persistenceAction'));
   assert.ok(!Object.hasOwn(defaultDebug.turnClassification, 'isWaitingForContinuation'));
+});
+
+test('usedSources must be explicitly present and contain only exact string-ID pairs', async () => {
+  const validator = await getValidator();
+  const valid = JSON.parse(savedResponse('No retrieved evidence used.', 'No retrieval.', 'none').output_text);
+  for (const usedSources of [undefined, null, {}, [null], [[]], [{}],
+    [{ treeId: 1, nodeId: '2' }], [{ treeId: '1', nodeId: ' ' }],
+    [{ treeId: '1', nodeId: '2', title: 'Invented title' }]]) {
+    const error = await validator({
+      response: { output_text: JSON.stringify({ ...valid, usedSources }) }, toolInvocations: [],
+    });
+    assert.match(error, /usedSources/);
+  }
+  assert.equal(await validator({
+    response: { output_text: JSON.stringify(valid) }, toolInvocations: [],
+  }), null);
+});
+
+test('usedSources accepts current-turn search pairs but rejects invented, mismatched and non-search sources', async () => {
+  const validator = await getValidator();
+  const base = JSON.parse(savedResponse('Retrieved evidence.', 'Using retrieved evidence.', 'none').output_text);
+  const response = (usedSources) => ({ output_text: JSON.stringify({ ...base, usedSources }) });
+  const first = { treeId: '1', nodeId: '2' };
+  const second = { treeId: '3', nodeId: '4' };
+  const toolInvocations = [
+    { toolName: 'search_tree_first_1', output: { results: [first] } },
+    { toolName: 'search_tree_second_3', output: { results: [second] } },
+    { toolName: 'quiz', output: { results: [{ treeId: '5', nodeId: '6' }] } },
+    { toolName: 'preview_save_to_tree', output: { results: [{ treeId: '7', nodeId: '8' }] } },
+    { toolName: 'switch_tree_lane', output: { results: [{ treeId: '9', nodeId: '10' }] } },
+  ];
+  assert.equal(await validator({ response: response([second, first]), toolInvocations }), null);
+  for (const source of [
+    { treeId: '1', nodeId: '4' }, { treeId: '99', nodeId: '2' },
+    { treeId: '1', nodeId: '99' }, { treeId: '5', nodeId: '6' },
+    { treeId: '7', nodeId: '8' }, { treeId: '9', nodeId: '10' },
+  ]) {
+    assert.match(await validator({ response: response([source]), toolInvocations }), /Invalid usedSources/);
+  }
+  assert.match(await validator({ response: response([first]), toolInvocations: [] }), /Invalid usedSources/);
 });
 
 test('a preview result cannot be presented as a completed save', async () => {

@@ -11,6 +11,7 @@ Apply these conditions only after knowledge.retrieval is active. Evaluate them i
 Use ordinary, focused subject words or a natural-language question. The tool combines keyword and multilingual vector retrieval for Danish and English; do not generate wildcard/regex syntax or translate every query yourself.
 Prefer meaningful base forms where useful (for example softbait), but never mechanically shorten a term into a different concept (sandart is not sand).
 Results are ranked candidates, not proof that the question is answered. Inspect the returned evidence even when results are nonempty; semantic similarity alone does not establish a fact.
+In the final response, set usedSources to only the exact treeId/nodeId pairs whose returned evidence actually supports the answer's claims. Do not select every retrieved result by default. Omit unused or merely related candidates; return [] when none support the answer. Do not make a separate call to produce this shortlist.
 If the evidence does not answer the question, try a focused reformulation with fewer discriminative terms or another meaningful wording when the remaining tool budget permits. Do not retry indefinitely or exceed the existing execution limits. Then follow the permission-to-broaden rules if evidence is still insufficient.
 
 ## Grounding and broader answers
@@ -53,7 +54,7 @@ The permission and save-offer questions must appear in answer, not just in flags
 
 ### JSON example
 For a normal grounded reply, the shape is:
-{"answer":"<answer grounded in this turn's tree search>","knowledgeMode":"grounded","isPermissionToBroadenRequest":false,"isPersistenceOffer":false,"explanation":"Grounded in this turn's search results.","persistenceAction":"none","isWaitingForContinuation":false,"responseLanguage":"en","languageReason":"The latest user message is in English."}
+{"answer":"<answer grounded in this turn's tree search>","knowledgeMode":"grounded","isPermissionToBroadenRequest":false,"isPersistenceOffer":false,"explanation":"Grounded in this turn's search results.","persistenceAction":"none","isWaitingForContinuation":false,"responseLanguage":"en","languageReason":"The latest user message is in English.","usedSources":[{"treeId":"<actual returned tree ID>","nodeId":"<supporting returned node ID>"}]}
 Replace the example text with the actual answer, still as one JSON object. Never append field labels to a prose answer.
 `.trim();
 }

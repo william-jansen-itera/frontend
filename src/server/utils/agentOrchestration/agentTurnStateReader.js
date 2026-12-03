@@ -119,6 +119,7 @@ export function readAgentTurnState({
       isPersistenceOffer,
       ...(answerStateOptions?.requirePersistenceAction ? { persistenceAction: structuredAnswerState.persistenceAction } : {}),
       ...(answerStateOptions?.requireWaitingForContinuation ? { isWaitingForContinuation } : {}),
+      ...(answerStateOptions?.requireUsedSources ? { usedSources: structuredAnswerState.usedSources } : {}),
       explanation: answerStateExplanation,
       responseLanguage,
       languageReason,
@@ -136,5 +137,6 @@ export function readAgentTurnState({
     isPersistenceOffer,
     isWaitingForContinuation,
     responseToolInvocations,
+    ...(answerStateOptions?.requireUsedSources ? { usedSources: structuredAnswerState.usedSources } : {}),
   };
 }

@@ -487,15 +487,15 @@ This table is an operational record, not a complete audit trail: it records stat
 
 ### Citation behavior
 
-Citations are currently assembled by the server after the tool loop finishes. The model does not pick a single citation to display.
+Citations are assembled by each family's server-side result builder after the tool loop finishes.
 
-Instead, each family result builder examines the final tool invocations for the turn, derives any citation entries it knows how to map from those tool results, and then deduplicates the combined set before returning the final chat response.
+For Knowledge Trees, the model shortlists the sources it actually used in the same structured final reply: `usedSources: [{ "treeId": "34", "nodeId": "8428" }]`. Include only evidence supporting claims in the answer, not every related search result. This adds no separate selection/model call.
 
-In practice this means:
+The server requires this field and validates each exact tree/node pair against this turn's `search_tree_*` results. Invented IDs, mismatched pairs, history-only sources, and quiz/saving/lane outputs cannot become Grounding Notes. Missing or invalid selections use the existing final-response correction path; the server never falls back to displaying every candidate. An explicit `[]` displays no notes.
 
-- if several tool calls in the same turn map to distinct citable artifacts, the response can contain several citations
-- if multiple tool calls point to the same underlying tree/node/file, the server deduplicates those citations before returning them
-- citation-building logic lives in the family-specific result builders rather than in the model itself
+The result builder resolves selected pairs to server-held citation metadata, deduplicates repeated sources across search calls, and preserves the shortlist's display order. The browser renders the filtered citations normally. All retrieved citation candidates remain in `debug.family.retrievedCitations`, while `debug.family.citations` contains only the selection. Membership validation does not independently prove that the selected evidence supports the prose; that remains the agent's grounding responsibility.
+
+Other agent families keep their existing citation behavior. Republish the Knowledge Trees agent instructions through the usual publication workflow when deploying this response-contract change.
 
 The `supportsCitations` tool-result metadata flag should be treated as per-tool capability metadata, mainly for debug and UI inspection. It is not the primary source of truth for building citations. The source of truth remains the result-builder logic that knows how to translate particular tool outputs into citation entries.
 
@@ -508,14 +508,15 @@ Answer state is agent-reported but application-validated for the families that o
 - `isPersistenceOffer`
 - `explanation` (an internal rationale)
 - `persistenceAction` (`knowledgeTrees` only: `none`, `previewed`, `revised`, or `saved`)
+- `usedSources` (`knowledgeTrees` only: required shortlist of current-turn search tree/node pairs, or `[]`; see Citation behavior above)
 
-The application does not infer answer mode from tool results or prose. For agent-generated `knowledgeTrees` replies, it provides a structured final-response format and validates the returned JSON and allowed state combinations before accepting the turn. If validation fails, the shared execution loop asks the agent to correct its final response; the result builder reads the accepted state from that response. Server-handled structured-collector transitions and explicit quiz-card answer/reveal submissions are the exception: the server returns the saved card and explicit grounded, no-offer/no-continuation flags without invoking the conversational agent. Quiz free-text answers still require the internal grading model.
+The application does not infer answer mode from tool results or prose. For agent-generated `knowledgeTrees` replies, the published instructions request JSON; the server parses and validates that JSON and its allowed state combinations before accepting the turn. This is instruction-driven JSON with application validation, not provider-enforced structured output: agent-reference requests do not send a `text.format` schema override, which Foundry rejects when an agent is specified. Direct-model calls can still use their configured response formats. If validation fails, the shared execution loop asks the agent to correct its final response; the result builder reads the accepted state from that response. Server-handled structured-collector transitions and explicit quiz-card answer/reveal submissions are the exception: the server returns the saved card and explicit grounded, no-offer/no-continuation flags without invoking the conversational agent. Quiz free-text answers still require the internal grading model.
 
 Validation checks the response shape and state combinations, not whether every factual claim in the answer is grounded in evidence.
 
 ### Structural validation of reported actions
 
-For `knowledgeTrees`, structural validation compares what the final JSON reports with what the server observed during the current tool loop. The strict final-response schema requires `persistenceAction`; the server then compares it with the latest `preview_save_to_tree`, `revise_save_preview`, or `confirm_save_to_tree` result in the current turn. A successful preview requires `previewed`, a successful revision requires `revised`, and only a successful confirmation that created or updated a note permits `saved`. With no successful latest persistence action, the reported action must be `none`. A failed confirmation does not turn an earlier preview into a save.
+For `knowledgeTrees`, structural validation compares what the final JSON reports with what the server observed during the current tool loop. The server-side parser requires `persistenceAction`; the server then compares it with the latest `preview_save_to_tree`, `revise_save_preview`, or `confirm_save_to_tree` result in the current turn. A successful preview requires `previewed`, a successful revision requires `revised`, and only a successful confirmation that created or updated a note permits `saved`. With no successful latest persistence action, the reported action must be `none`. A failed confirmation does not turn an earlier preview into a save.
 
 The comparison also checks that a preview or revision answer contains the returned destination and exact preview ID marker, or that a saved-note answer contains the returned note text and link. A mismatch causes the final response validator to request a corrected answer instead of accepting the turn. These checks use server-recorded current-turn tool outputs, not chat history or the agent's prose as proof of a write. They do not verify every free-form factual claim or validate tool outputs against their passive output schemas; the individual tool contracts still control authorization and persistence.
 

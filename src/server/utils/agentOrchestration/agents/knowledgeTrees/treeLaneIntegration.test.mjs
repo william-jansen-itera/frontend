@@ -112,6 +112,7 @@ function final(answer, extra = {}) {
       answer, knowledgeMode: 'grounded', isPermissionToBroadenRequest: false,
       isPersistenceOffer: false, explanation: 'Reporting this turn.',
       persistenceAction: 'none', isWaitingForContinuation: false,
+      usedSources: [],
       responseLanguage: 'en', languageReason: 'The current message is English.', ...extra,
     }),
   };
@@ -320,6 +321,50 @@ async function submit(message, nextResponses, extra = {}) {
   assert.equal(responses.length, 0);
   return { request, result };
 }
+
+test('grounding shortlist filters and deduplicates results across searches without an extra model call', async () => {
+  setup();
+  let searchCalls = 0;
+  const buildTools = globalThis.__laneTools;
+  globalThis.__laneTools = (options) => {
+    const runtime = buildTools(options);
+    runtime.handlerMap.set('search_tree_topics_1', async () => {
+      searchCalls += 1;
+      return {
+        count: 2,
+        results: [
+          { treeId: 1, nodeId: 2, title: 'Supporting note A' },
+          { treeId: 1, nodeId: searchCalls === 1 ? 3 : 4, title: searchCalls === 1 ? 'Unused candidate' : 'Supporting note B' },
+        ],
+      };
+    });
+    return runtime;
+  };
+  const { result } = await submit('What do the relevant notes say?', [
+    tools(tool('search_tree_topics_1', { query: 'first formulation' })),
+    tools(tool('search_tree_topics_1', { query: 'second formulation' })),
+    final('An answer supported by notes A and B.', {
+      usedSources: [{ treeId: '1', nodeId: '4' }, { treeId: '1', nodeId: '2' }, { treeId: '1', nodeId: '4' }],
+    }),
+  ], { includeDebug: true });
+  assert.equal(searchCalls, 2);
+  for (const { request } of modelRequests) assert.equal(Object.hasOwn(request, 'text'), false);
+  assert.deepEqual(result.citations.map(({ nodeId }) => nodeId), [4, 2]);
+  assert.deepEqual(result.citations.map(({ title }) => title), ['Supporting note B', 'Supporting note A']);
+  assert.deepEqual(result.debug.family.retrievedCitations.map(({ nodeId }) => nodeId), [2, 3, 4]);
+  assert.equal(result.debug.timings.modelCalls.length, 3);
+});
+
+test('an empty grounding shortlist does not fall back to retrieved candidates', async () => {
+  const { familyResult } = await buildKnowledgeTreesFamilyResult({
+    finalResponse: final('The retrieved notes do not answer that question.'),
+    finalToolInvocations: [{
+      toolName: 'search_tree_topics_1', arguments: { query: 'unanswered question' },
+      output: { results: [{ treeId: 1, nodeId: 2, title: 'Related but unused' }] },
+    }],
+  });
+  assert.deepEqual(familyResult.citations, []);
+});
 
 test('quiz invocation summaries parse JSON arguments and retain safe metadata without human answers', async () => {
   for (const serialize of [JSON.stringify, (value) => value]) {
