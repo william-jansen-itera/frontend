@@ -1,11 +1,12 @@
 import { createInteractionRepository } from '@/server/utils/agentOrchestration/interactions/interactionRepository';
 import {
-  interactionError, validateInteractionContext, validateInteractionSubmission,
+  getAgentChatLanguage, interactionError, validateInteractionContext, validateInteractionSubmission,
 } from '@/shared/interactions';
 import { buildAgentToolResult, buildUntrustedContentMeta } from '@/server/utils/agentOrchestration/agentToolResult';
 export function createInteractionRuntime({
   principal, conversationId, turnId, language = 'en', isAllowed, definition, toolDefinition,
-  parseResponse, validateArguments, unavailableMessage = 'Structured collection is unavailable during upload workflows.',
+  parseResponse, validateArguments, getOwner = () => null,
+  unavailableMessage = 'Structured collection is unavailable during upload workflows.',
 }) {
   const repository = createInteractionRepository(definition);
   const binding = { conversationId, turnId };
@@ -113,7 +114,9 @@ export function createInteractionRuntime({
       if (args.operation === 'start') {
         if (resumeRequested && !completed) throw interactionError('Resume cannot start a replacement interaction. Ask the human before starting a new interaction.', 409);
         if (args.interactionId !== null || state && !completed) throw interactionError('Start requires no current interaction and a null interactionId.');
-        state = await repository.create(principal, language, args.specification);
+        state = await repository.create(principal, language, args.specification, {
+          owner: await getOwner(args.specification),
+        });
         completed = false;
         captured = false;
         explicitlyResumed = false;
@@ -191,12 +194,15 @@ export function createInteractionRuntime({
       }
       return null;
     },
-    async present() {
+    async present(responseLanguage) {
       if (!state || !isAllowed()) return null;
       if (!canPresent) return {
         ...definition.describe(state), allowedActions: state.status === 'active' ? ['resume'] : [],
       };
-      state = await repository.present(principal, state.id, { ...binding, expectedVersion: state.version });
+      state = await repository.present(principal, state.id, {
+        ...binding, expectedVersion: state.version,
+        language: getAgentChatLanguage(responseLanguage, state.language),
+      });
       return definition.describe(state);
     },
     async recovery() {

@@ -876,6 +876,7 @@ export default function ChatPageClient({ includeDebug }) {
     chatFamily, laneContextRef.current?.activeLane, false,
   );
   const interactionReplyTarget = isNormalChatSelected ? null : availableStructuredReplyTarget;
+  const interactionTranslator = getAgentChatTranslator(latestInteractionTurn?.responseLanguage, language, t);
 
   const handleVisibilityChange = (event) => {
     const nextVisibility = setVisibility(event.target.value);
@@ -1279,7 +1280,7 @@ export default function ChatPageClient({ includeDebug }) {
         latestInteractionTurn?.interaction, chatFamily, laneContextRef.current?.activeLane);
     } catch {
       setIsNormalChatSelected(true);
-      setRequestError(t("Interaction.ReplyChanged"));
+      setRequestError(interactionTranslator("Interaction.ReplyChanged"));
       return;
     }
     if (interactionContext?.workflow === "quiz") message = prompt;
@@ -1368,14 +1369,16 @@ export default function ChatPageClient({ includeDebug }) {
                 className={`appCompactActionButton appCompactActionButtonNeutral ${styles.promptToolbarButton}`}
                 disabled={isSubmitting || turns.some((turn) => turn.approvalRequired) || (!prompt.trim() && !(shouldShowVisibilityControl && selectedFile)) || !isVisibilityReady || !chatFamily}
               >
-                {t(isSubmitting ? "Thinking" : interactionReplyTarget ? "Interaction.SubmitResponse" : "Send")}
+                {interactionReplyTarget
+                  ? interactionTranslator(isSubmitting ? "Thinking" : "Interaction.SubmitResponse")
+                  : t(isSubmitting ? "Thinking" : "Send")}
               </button>
             </div>
             <form id="chat-prompt-form" onSubmit={handleSubmit} className={styles.composerForm}>
               {interactionReplyTarget || availableStructuredReplyTarget ? (
                 <div className={styles.interactionReplyMode} role="status">
                   {interactionReplyTarget ? (
-                    <span>{t("Interaction.ReplyingToPrompt",
+                    <span>{interactionTranslator("Interaction.ReplyingToPrompt",
                     { prompt: interactionReplyTarget.prompt })}</span>
                   ) : null}
                   <button type="button" className={`appCompactActionButton appCompactActionButtonNeutral ${styles.interactionReplyToggle}`}
@@ -1388,7 +1391,7 @@ export default function ChatPageClient({ includeDebug }) {
                         promptInputRef.current?.focus();
                       }
                     }}>
-                    {t(interactionReplyTarget ? "Interaction.IgnorePrompt" : "Interaction.ReplyToPrompt")}
+                    {interactionTranslator(interactionReplyTarget ? "Interaction.IgnorePrompt" : "Interaction.ReplyToPrompt")}
                   </button>
                 </div>
               ) : null}
@@ -1397,11 +1400,11 @@ export default function ChatPageClient({ includeDebug }) {
               <label className={styles.composerField}>
                 <textarea
                   ref={promptInputRef}
-                  aria-label={t(interactionReplyTarget ? "Interaction.SubmitResponse" : "Prompt")}
+                  aria-label={interactionReplyTarget ? interactionTranslator("Interaction.SubmitResponse") : t("Prompt")}
                   value={uploadStatus || prompt}
                   onChange={(event) => setPrompt(event.target.value)}
                   onKeyDown={handlePromptKeyDown}
-                  placeholder={interactionReplyTarget ? t("Interaction.ReplyPlaceholder") : buildChatPlaceholder(availableChatFamilies, chatFamily, {
+                  placeholder={interactionReplyTarget ? interactionTranslator("Interaction.ReplyPlaceholder") : buildChatPlaceholder(availableChatFamilies, chatFamily, {
                     empty: t("NoChatFamilies"),
                     single: (topic) => t("AskAbout", { topic }),
                     families: {
@@ -1479,7 +1482,7 @@ export default function ChatPageClient({ includeDebug }) {
                             <span key={`${turn.id}-${label}`} className={styles.toolChip}>{t("Modes.Tool", { name: label.slice(6) })}</span>
                           ))}
                           {toolBadgeState.statusLabel ? (
-                            <span className={turn.approvalRequired ? styles.authorizationChip : toolBadgeState.statusLabel === "GROUNDED MODE" ? styles.modeChip : styles.noToolChip}>{turn.approvalRequired ? t("Modes.Authorization") : t(`Modes.${({ "GROUNDED MODE": "Grounded", "BROAD MODE": "Broad", "NO TOOL RESULT": "NoResult", "NO TOOL USED": "NoTool" })[toolBadgeState.statusLabel]}`)}</span>
+                            <span className={turn.approvalRequired ? styles.authorizationChip : toolBadgeState.statusLabel === "GROUNDED MODE" ? styles.modeChip : toolBadgeState.statusLabel === "NO TOOL USED" ? styles.unusedToolChip : styles.noToolChip}>{turn.approvalRequired ? t("Modes.Authorization") : t(`Modes.${({ "GROUNDED MODE": "Grounded", "BROAD MODE": "Broad", "NO TOOL RESULT": "NoResult", "NO TOOL USED": "NoTool" })[toolBadgeState.statusLabel]}`)}</span>
                           ) : null}
                         </div>
                       ) : null}

@@ -136,6 +136,7 @@
     "Chat": {
       "Interaction": {
         "Step": "Step {current} of {total}",
+        "Question": "Question {current} of {total}",
         "Identity": "Interaction ID",
         "ReadOnly": "This step is read-only.",
         "ReplyToPrompt": "Reply to prompt",

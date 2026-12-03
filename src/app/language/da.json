@@ -136,6 +136,7 @@
     "Chat": {
       "Interaction": {
         "Step": "Trin {current} af {total}",
+        "Question": "Spørgsmål {current} af {total}",
         "Identity": "Interaktions-ID",
         "ReadOnly": "Dette trin kan kun læses.",
         "ReplyToPrompt": "Svar på spørgsmålet",

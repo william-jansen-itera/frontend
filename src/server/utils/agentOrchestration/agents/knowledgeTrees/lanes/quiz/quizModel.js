@@ -81,6 +81,9 @@ one assessment per leaf explaining that language selection is needed; question w
 If input language is en or da, it is an already selected quiz language: preserve it exactly.
 Write title, assessment reasons and learning objectives in the selected language. For und, a brief
 English explanation is sufficient for the facilitator to ask the human which supported language to use.
+The title is the user-facing quiz heading, not the title of this internal plan.
+For Danish, use "Quiz i <emne>", replacing <emne> with the subject; never "Quizplan for ...".
+For English, use "Quiz on <subject>", replacing <subject> with the subject; never "Quiz plan for ...".
 
 ## 1. Assess every leaf
 Return one assessment with its exact leafId and a concise reason describing what is assessable.
@@ -172,6 +175,9 @@ or incorrect given the claim and evidence. Do not confuse a false claim with "no
 Do not prefix these explanations with correctness labels either; the card supplies them.
 text: omit options, correctOptionId, correctOptionIds and optionExplanations. Ask for a focused explanation with concise referenceAnswer
 and explicit essential gradingCriteria that accept equivalent wording and examples.
+For text questions, identify the core understanding and relevant supporting ideas, not an exhaustive
+checklist of every detail in the note. An answer covering most key ideas with no material factual error
+should be accepted; do not require every supporting point or example.
 For all types, referenceAnswer explains the evidence-supported answer; criteria specify what is essential.
 Hard character limits, including whitespace: question 2000, each option label 160, each option
 explanation 1000, referenceAnswer 8000, gradingCriteria 4000. Keep wording comfortably within these limits.
@@ -199,12 +205,21 @@ classifies the subject. Judge the requested category against that path, even if 
 knowledge suggests a different real-world classification. Explain placement, not universal truth.
 For all other questions, titles and ancestor names are context only, not additional factual evidence.
 Do not require the human to recite the entire path or supply subject-matter facts inferred only from ancestors.
-correct: the answer satisfies all essential criteria without a material contradiction.
-incorrect: a clear attempt is wrong, omits essential facts, says "I don't know", or is irrelevant.
+Judge only the key ideas relevant to the question, not every point in the source note or reference answer.
+Use qualitative judgment, not a numerical coverage threshold. Treat saved gradingCriteria as a guide
+to relevant ideas, not an all-or-nothing checklist, even if an older rubric demands exhaustive coverage.
+correct: the answer demonstrates the core understanding, covers most relevant key ideas and has no
+material factual error. Missing some supporting points or examples does not by itself make it incorrect.
+incorrect: a clear attempt misses the central answer, covers too few relevant key ideas, contains a
+material factual error, says "I don't know", or is irrelevant.
+A focused single-fact or category question must still get that central answer right.
 clarify: ONLY if the attempt is genuinely uninterpretable or has competing interpretations that change the verdict.
 Do not use clarify merely to coach an incomplete or wrong answer into being correct.
 For clarify, ask for a complete restated answer WITHOUT disclosing key facts or the solution.
-For correct/incorrect give concise constructive evidence-grounded feedback, explaining any material error.
+For correct/incorrect give concise constructive evidence-grounded feedback. Identify any missing
+question-relevant key points, even when the verdict is correct, and explain any material error.
+Do not invent omissions: if no relevant key points are missing, do not claim otherwise.
+Do not repeat the entire note or reference answer.
 Write feedback in the requested language. Return only verdict and feedback as structured JSON.
 `.trim();
 

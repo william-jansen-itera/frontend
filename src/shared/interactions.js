@@ -1,6 +1,17 @@
 const ID = /^[a-z0-9][a-z0-9-]{0,99}$/i;
 const ACTIONS = new Set(['back', 'continue', 'submit', 'cancel', 'resume', 'reveal']);
 
+export function getAgentChatLanguage(responseLanguage, appLanguage) {
+  const reportedLanguage = String(responseLanguage ?? "").trim().toLowerCase();
+  if (reportedLanguage === "danish" || reportedLanguage === "dansk" || reportedLanguage === "danish (da)" || /^da(?:-|$)/.test(reportedLanguage)) {
+    return "da";
+  }
+  if (reportedLanguage === "english" || reportedLanguage === "english (en)" || /^en(?:-|$)/.test(reportedLanguage)) {
+    return "en";
+  }
+  return appLanguage;
+}
+
 export function interactionError(message, status = 400) {
   return Object.assign(new Error(message), { status });
 }
@@ -73,6 +84,7 @@ export function validateInteractionDescriptor(value) {
   }
   if (value.review !== undefined && (!value.review || typeof value.review.title !== 'string' ||
       !Array.isArray(value.review.details) || value.review.details.some((detail) => typeof detail !== 'string') ||
+      (value.review.footer !== undefined && typeof value.review.footer !== 'string') ||
       !Array.isArray(value.review.items) || value.review.items.some((item) =>
         !item || typeof item.id !== 'string' || !ID.test(item.id) || typeof item.text !== 'string') ||
       new Set(value.review.items.map((item) => item.id)).size !== value.review.items.length)) {

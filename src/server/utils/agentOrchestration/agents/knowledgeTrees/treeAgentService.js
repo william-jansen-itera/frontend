@@ -65,7 +65,7 @@ export async function invokeKnowledgeTreesAgent(options) {
     ...options,
     lane,
     isQuizAllowed: () => lane.state.activeLane === QUIZ_LANE &&
-      !options.uploadId && !options.previewUploadId,
+      !options.uploadId && !options.previewUploadId && !options.pendingUploadId,
   });
   try {
     const response = await executeKnowledgeTreesTurn({ ...options, lane, interactionRuntime });
@@ -121,21 +121,24 @@ async function executeKnowledgeTreesTurn({ message, history = [], principal = nu
   }
   await interactionRuntime.prepare(input);
   const processedSubmission = await interactionRuntime.processSubmission();
-  if (processedSubmission && !processedSubmission.completed) {
-    await lane.finishResponse({ answer: processedSubmission.interaction.prompt });
-    const interaction = validateInteractionDescriptor(await interactionRuntime.present());
+  if (processedSubmission && (!processedSubmission.completed || processedSubmission.serverOnly)) {
+    const answer = processedSubmission.answer ?? processedSubmission.interaction.prompt;
+    await lane.finishResponse({ answer });
+    const interaction = validateInteractionDescriptor(await interactionRuntime.present(processedSubmission.language));
+    const quiz = interactionRuntime.quizProgress();
     const debug = includeDebug ? createAgentDebugState({
       sourceToolFamily: 'knowledgeTrees', normalizedMessage, initialInput: [],
       loggingEnabled: includeDebug,
     }) : undefined;
     if (debug) {
-      debug.executionMode = 'server-interaction';
+      debug.executionMode = processedSubmission.serverOnly ? 'server-quiz' : 'server-interaction';
+      if (processedSubmission.assessmentMode) debug.quizAssessmentMode = processedSubmission.assessmentMode;
       debug.timings.requestStartedAt = new Date(requestStartedAtMs).toISOString();
       debug.timings.requestCompletedAt = new Date().toISOString();
       debug.timings.totalDurationMs = Date.now() - requestStartedAtMs;
     }
     return buildKnowledgeTreesInteractionResponse({
-      interaction, language: processedSubmission.language, principal, debug,
+      interaction, answer, language: processedSubmission.language, principal, debug, quiz,
     });
   }
   const project = getProjectClient();
@@ -343,7 +346,7 @@ async function executeKnowledgeTreesTurn({ message, history = [], principal = nu
 
     const result = buildKnowledgeTreesResponse({ familyResult, agent, principal, debug });
     await lane.finishResponse({ answer: result.answer });
-    const interaction = await interactionRuntime.present();
+    const interaction = await interactionRuntime.present(result.responseLanguage);
     if (interaction) {
       result.interaction = validateInteractionDescriptor(interaction);
       result.familyPayload = { ...result.familyPayload, interaction: result.interaction };

@@ -59,7 +59,8 @@ registerHooks({
         export const getPersonalCacheContext = async () => ({ personalCacheTreeId: 1, updatedBy: {} });
         export const findPersonalCacheLeafPathNode = () => globalThis.__laneFind();
         export const mutatePersonalCacheNotes = (options) => globalThis.__laneMutate(options);
-        export const readPersonalCacheNotes = (options) => globalThis.__laneRead(options);`,
+        export const readPersonalCacheNotes = (options) => globalThis.__laneRead(options);
+        export const deletePersonalCachePath = (options) => globalThis.__laneDelete(options);`,
       treeCatalog: 'export const getTreeList = async () => [{ id: 1, currentUserCanWrite: true }]; export const assertTreeAccess = async () => { throw new Error("Unexpected access check in a tool-result builder"); }; export const getAuditMetadata = () => ({ updatedByObjectId: "owner" });',
       sql: `export const getRequiredApplicationIdentifier = () => 'app'; export const withSqlConnection = async (action) => action();
         export const sql = { Int: 'int', NVarChar: () => 'nvarchar', Request: class {
@@ -211,6 +212,7 @@ function setup() {
     assertNotExpired(options);
     return documents.get(key(options)) ?? null;
   };
+  globalThis.__laneDelete = async (options) => documents.delete(key(options));
   globalThis.__laneFind = () => documents.size ? { id: 1 } : null;
   context = { conversationId: 'integration-conversation', version: 0 };
   history = [];
@@ -945,6 +947,17 @@ test('source changes during the internal generation call cannot activate the gen
 
 test('quiz setup uses bound sequential collector submissions and automatically continues to generation', async () => {
   setup();
+  const remove = globalThis.__laneDelete;
+  globalThis.__laneDelete = async (options) => {
+    const completedSetup = JSON.parse(await globalThis.__laneRead(options));
+    const conversation = JSON.parse(await globalThis.__laneRead({
+      pathSegments: ['Knowledge Trees', 'Conversations', 'State', context.conversationId],
+    }));
+    assert.equal(completedSetup.phase, 'prepared');
+    assert.equal(conversation.quizId, completedSetup.quizId, 'Quiz must be bound before cleanup');
+    assert.equal((await savedQuiz(completedSetup.quizId)).status, 'preparing', 'Quiz must be durable before cleanup');
+    return remove(options);
+  };
   const currentSetup = async () => {
     const conversation = JSON.parse(await globalThis.__laneRead({
       pathSegments: ['Knowledge Trees', 'Conversations', 'State', context.conversationId],
@@ -970,7 +983,14 @@ test('quiz setup uses bound sequential collector submissions and automatically c
   const setupId = trees.laneContext.quizSetupId;
   const treeCard = trees.interaction;
   const { result: roots } = await submit('Animals', [
-    tools(tool('quiz', quizArgs('sources', { setupId }))),
+    () => {
+      const handoff = modelRequests.at(-1).request.input
+        .filter((item) => item.role === 'system').map((item) => item.content).join('\n');
+      assert.ok(handoff.includes(`"setupId":"${setupId}"`));
+      assert.match(handoff, /"phase":"tree","collectionStatus":"completed","treeId":"1","rootIds":\[\]/);
+      assert.match(handoff, /Do not call prepare or create yet/);
+      return tools(tool('quiz', quizArgs('sources', { setupId })));
+    },
     collectSelection,
     final('Choose roots.'),
   ], { interactionSubmission: {
@@ -982,9 +1002,18 @@ test('quiz setup uses bound sequential collector submissions and automatically c
   assert.equal(roots.laneContext.quizSetupId, setupId);
   const rootCard = roots.interaction;
   const { result: question } = await submit('Animals roots', [
-    tools(tool('quiz', quizArgs('prepare', { setupId }))),
+    () => {
+      const handoff = modelRequests.at(-1).request.input
+        .filter((item) => item.role === 'system').map((item) => item.content).join('\n');
+      assert.match(handoff, /"phase":"roots","collectionStatus":"completed","treeId":"1","rootIds":\["10"\]/);
+      assert.match(handoff, /Both source selections are complete/);
+      return tools(tool('quiz', quizArgs('prepare', { setupId })));
+    },
     async () => {
       const state = await savedQuiz();
+      assert.equal(await globalThis.__laneRead({
+        pathSegments: ['Knowledge Trees', 'Quiz Setups', 'By Setup ID', setupId],
+      }), null, 'Setup is removed after preparation, before generation');
       return tools(tool('quiz', quizArgs('create', {
         quizId: state.id, version: state.version,
       })));
@@ -998,6 +1027,49 @@ test('quiz setup uses bound sequential collector submissions and automatically c
   assert.equal(question.quiz.remaining, 2);
   assert.equal(question.laneContext.quizSetupId, undefined);
   assert.equal(question.laneContext.quizId, question.quiz.quizId);
+});
+
+test('failed quiz preparation retains its setup and never attempts cleanup', async () => {
+  setup();
+  const mutate = globalThis.__laneMutate;
+  let setupId;
+  globalThis.__laneMutate = async (options) => {
+    if (options.pathSegments[1] === 'Quizzes' && options.createIfMissing) {
+      throw new Error('Prepared quiz could not be saved');
+    }
+    const result = await mutate(options);
+    if (options.pathSegments[1] === 'Quiz Setups') setupId = result.id;
+    return result;
+  };
+  globalThis.__laneDelete = async () => assert.fail('Incomplete preparation must not delete its setup');
+  await submit('Make a quiz from tree 1, root 10.', [
+    tools(quizSwitch(), tool('quiz', quizArgs('prepare', { treeId: '1', rootIds: ['10'] }))),
+    final('The quiz preparation could not be saved. Please retry.'),
+  ]);
+  assert.ok(JSON.stringify(modelRequests.at(-1).request.input).includes('Prepared quiz could not be saved'));
+  const retained = JSON.parse(await globalThis.__laneRead({
+    pathSegments: ['Knowledge Trees', 'Quiz Setups', 'By Setup ID', setupId],
+  }));
+  assert.equal(retained.phase, 'ready');
+  assert.equal(retained.quizId, null);
+});
+
+test('setup cleanup errors are explicit and leave a bound durable quiz that can be resumed', async () => {
+  setup();
+  globalThis.__laneDelete = async () => { throw new Error('Quiz setup cleanup failed'); };
+  const { result } = await submit('Make a quiz from tree 1, root 10.', [
+    tools(quizSwitch(), tool('quiz', quizArgs('prepare', { treeId: '1', rootIds: ['10'] }))),
+    final('Setup cleanup failed; the saved quiz preparation can be resumed.'),
+  ]);
+  assert.ok(JSON.stringify(modelRequests.at(-1).request.input).includes('Quiz setup cleanup failed'));
+  const saved = await savedQuiz(result.laneContext.quizId);
+  assert.equal(saved.status, 'preparing');
+  const { result: resumed } = await submit('Resume that saved quiz preparation.', [
+    tools(tool('quiz', quizArgs('resume', { quizId: saved.id }))),
+    final('The saved quiz preparation is available.'),
+  ]);
+  assert.equal(resumed.laneContext.quizId, saved.id);
+  assert.equal((await savedQuiz(saved.id)).source.fingerprint, saved.source.fingerprint);
 });
 
 test('quiz reveal skips exactly once, presents the next question and cannot fabricate a future answer', async () => {

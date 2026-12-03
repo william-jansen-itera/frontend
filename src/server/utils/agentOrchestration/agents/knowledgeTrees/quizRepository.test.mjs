@@ -500,10 +500,55 @@ test('answer and reveal reviews expose only resolved choices, never explanations
     assert.equal(card.stepId, 'question-2');
     assert.equal(card.review.details[0], questions[0].question);
     assert.equal(card.review.items.length, 3);
+    if (action === 'reveal') {
+      const revealedCard = describeQuiz(state, { revealedQuestionId: state.questions[0].id });
+      assert.deepEqual(revealedCard.review.details, [questions[0].question, questions[0].referenceAnswer]);
+      assert.equal(revealedCard.review.footer, state.questions[0].resolution.feedback);
+    } else {
+      assert.deepEqual(card.review.details, [questions[0].question, state.questions[0].resolution.feedback]);
+      assert.equal(card.review.footer, undefined);
+    }
     assert.match(JSON.stringify([card, quizResults(state)]), /PRIVATE_REASON_1/);
     assert.doesNotMatch(JSON.stringify([card, quizResults(state)]), /PRIVATE_REASON_2/);
     state = await repository.resume(owner, state.id, { ...human, conversationId: 'review-recovery' });
     assert.deepEqual(describeQuiz(state).review, card.review);
+  }
+});
+
+test('resolved free-text feedback is reviewed verbatim on advancement, resume and completion without revealing answer keys', async () => {
+  for (const language of ['en', 'da']) {
+    for (const outcome of ['correct', 'incorrect']) {
+      setup();
+      let state = await presented(await active(2, language));
+      const question = currentQuizQuestion(state);
+      const feedback = language === 'da'
+        ? 'Du nævnte hovedidéen, men mangler forklaringen på årstidens betydning.'
+        : 'You mentioned the main idea but missed why the season matters.';
+      assert.equal(describeQuiz(state).review, undefined);
+      state = await repository.capture(owner, submission(state), human);
+      assert.equal(describeQuiz(state).review, undefined);
+      state = await repository.resolve(owner, state.id, grade(state, outcome, { feedback }), human);
+      state = await repository.read(owner, state.id);
+      const card = describeQuiz(state);
+      assert.notEqual(card.stepId, question.id);
+      assert.equal(card.review.title, language === 'da' ? 'Svarforklaringer' : 'Answer explanations');
+      assert.deepEqual(card.review.details, [question.prompt, feedback]);
+      assert.deepEqual(card.review.items, []);
+      assert.equal(card.review.footer, undefined);
+      assert.doesNotMatch(JSON.stringify(card), /SECRET reference|SECRET criteria/);
+      const resumedAt = { conversationId: 'text-review-resume', turnId: 'text-review-shown' };
+      state = await repository.resume(owner, state.id, resumedAt);
+      assert.deepEqual(describeQuiz(state).review, card.review);
+      state = await presented(state, resumedAt);
+      const lastQuestion = currentQuizQuestion(state);
+      const lastTurn = { ...resumedAt, turnId: 'text-review-last-answer' };
+      state = await repository.capture(owner, submission(state, 'submit', 'last-answer'), lastTurn);
+      state = await repository.resolve(owner, state.id, grade(state, outcome, { feedback }), lastTurn);
+      const completed = describeQuiz(state);
+      assert.equal(completed.status, 'completed');
+      assert.deepEqual(completed.review.details, [lastQuestion.prompt, feedback]);
+      assert.doesNotMatch(JSON.stringify(completed), /SECRET reference|SECRET criteria/);
+    }
   }
 });
 

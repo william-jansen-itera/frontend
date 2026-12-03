@@ -10,6 +10,7 @@ export function createTreeInteractionRuntime(options) {
       runtime: createStructuredInputRuntime({
         ...options,
         isAllowed: () => !options.uploadId && !options.previewUploadId && !options.pendingUploadId,
+        getOwner: (specification) => quizRuntime.collectionOwner(specification),
       }),
       toolName: collectStructuredInputToolDefinition.name,
     }],
@@ -35,10 +36,12 @@ export function createTreeInteractionRuntime(options) {
       !(input.submission ?? input.context) && quizRuntime.hasBoundQuiz,
     configure: (context) => quizRuntime.configure(context),
     async processSubmission() {
+      if (current?.toolName === 'quiz') return current.runtime.processSubmission();
       if (current?.toolName !== collectStructuredInputToolDefinition.name) return null;
       const processed = await current.runtime.processSubmission();
       if (processed?.resumed) await quizRuntime.onCollectionResult('resume', { data: { interaction: processed.interaction } });
-      return processed;
+      const localized = processed && await quizRuntime.selectionPresentation(processed.interaction);
+      return localized ? { ...processed, ...localized } : processed;
     },
     async collect(args) {
       const output = await select('structured-input').handle(args);
@@ -47,12 +50,23 @@ export function createTreeInteractionRuntime(options) {
     },
     quiz: (args) => select('quiz').handle(args),
     quizProgress: () => quizRuntime.progress(),
-    instruction: () => current?.runtime.instruction() ?? '',
+    instruction: () => [
+      current?.runtime.instruction(),
+      current?.toolName === collectStructuredInputToolDefinition.name ? quizRuntime.selectionInstruction() : '',
+    ].filter(Boolean).join('\n'),
     validateAnswer(answerState) {
       if (!current && answerState.interaction) return 'Reference only the actual saved interaction from this turn, or omit interaction. Never invent an interactionId.';
       return current?.runtime.validateAnswer(answerState) ?? null;
     },
-    present: () => current?.runtime.present() ?? null,
-    recovery: () => current?.runtime.recovery() ?? null,
+    async present(language) {
+      const card = await current?.runtime.present(language) ?? null;
+      const localized = card && await quizRuntime.selectionPresentation(card, language);
+      return localized?.interaction ?? card;
+    },
+    async recovery() {
+      const card = await current?.runtime.recovery() ?? null;
+      const localized = card && await quizRuntime.selectionPresentation(card);
+      return localized?.interaction ?? card;
+    },
   };
 }

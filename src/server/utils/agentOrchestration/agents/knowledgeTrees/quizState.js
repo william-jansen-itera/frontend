@@ -80,7 +80,8 @@ export function describeQuiz(state, { revealedQuestionId = null } = {}) {
   const current = currentQuizQuestion(state);
   const question = current ?? state.questions.at(-1);
   const previous = state.questions.findLast((item) => item.resolution);
-  const revealed = previous?.id === revealedQuestionId && previous.resolution.outcome === 'skipped' ? previous : null;
+  const skipped = previous?.resolution.outcome === 'skipped';
+  const revealed = previous?.id === revealedQuestionId && skipped ? previous : null;
   const explanations = previous ? quizOptionExplanations(previous, state.language) : [];
   const summary = state.language === 'da'
     ? `${progress.correct} korrekte, ${progress.incorrect} forkerte, ${progress.skipped} sprunget over. ${progress.remaining} tilbage.`
@@ -97,9 +98,10 @@ export function describeQuiz(state, { revealedQuestionId = null } = {}) {
     progress: { current: Math.min(progress.total, progress.total - progress.remaining + 1), total: progress.total },
     allowedActions: state.pending ? ['resume'] : state.status === 'active' ? ['submit', 'reveal'] : [],
     quizProgress: progress,
-    ...(explanations.length || revealed ? { review: {
+    ...(explanations.length || revealed || (previous?.type === 'text' && !skipped) ? { review: {
       title: state.language === 'da' ? 'Svarforklaringer' : 'Answer explanations',
-      details: [previous.prompt, previous.resolution.feedback, ...(revealed ? [revealed.referenceAnswer] : [])],
+      details: [previous.prompt, ...(skipped ? [] : [previous.resolution.feedback]), ...(revealed ? [revealed.referenceAnswer] : [])],
+      ...(skipped ? { footer: previous.resolution.feedback } : {}),
       items: explanations.map((item) => {
         const verdict = state.language === 'da'
           ? item.isCorrect ? 'Korrekt' : 'Forkert'

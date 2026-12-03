@@ -10,6 +10,15 @@ import {
   validateInteractionSubmission, validateInteractionValues,
 } from '@/shared/interactions';
 
+function validateOwner(owner) {
+  if (!owner || typeof owner !== 'object' || Array.isArray(owner) ||
+      Object.keys(owner).some((key) => !['type', 'id'].includes(key)) ||
+      typeof owner.type !== 'string' || !/^[a-z][a-z0-9-]{0,63}$/.test(owner.type)) {
+    throw interactionError('Invalid interaction owner.', 409);
+  }
+  assertInteractionId(owner.id);
+}
+
 function validateRecord(state, definition) {
   if (!state || state.schemaVersion !== 1 || state.workflow !== definition.id ||
       state.workflowVersion !== definition.version ||
@@ -19,6 +28,7 @@ function validateRecord(state, definition) {
       !['active', 'completed', 'cancelled'].includes(state.status) ||
       !['en', 'da'].includes(state.language)) throw interactionError('Invalid saved interaction.', 409);
   assertInteractionId(state.id);
+  if (state.owner !== undefined && state.owner !== null) validateOwner(state.owner);
   if (state.pending) {
     const { conversationId, turnId, ...submission } = state.pending;
     assertInteractionId(conversationId);
@@ -69,13 +79,15 @@ export function createInteractionRepository(definition) {
       if (state.id !== id) throw interactionError('Saved interaction identity mismatch.', 409);
       return state;
     },
-    async create(principal, language, input) {
+    async create(principal, language, input, { owner = null } = {}) {
       const initial = definition.initialize?.(input) ?? {};
+      if (owner !== null) validateOwner(owner);
       const id = randomUUID();
       return mutate(principal, id, (state) => {
         if (state) throw interactionError('Interaction already exists.', 409);
         return {
           ...initial,
+          ...(owner ? { owner: structuredClone(owner) } : {}),
           schemaVersion: 1, id, workflow: definition.id, workflowVersion: definition.version,
           version: 0, status: 'active', stepIndex: 0, values: {}, pending: null,
           lastSubmissionId: null, presentation: null, language,
@@ -115,10 +127,11 @@ export function createInteractionRepository(definition) {
         return state;
       });
     },
-    async present(principal, id, { conversationId, turnId, expectedVersion }) {
+    async present(principal, id, { conversationId, turnId, expectedVersion, language }) {
       return mutate(principal, id, (state) => {
         if (!state) throw interactionError('Interaction was not found.', 404);
         if (state.version !== expectedVersion) throw interactionError('The interaction changed before presentation. Resume it.', 409);
+        if (language !== undefined) state.language = language;
         state.presentation = { conversationId, turnId, stepId: definition.describe(state).stepId, version: state.version + 1 };
         state.version++;
         return state;

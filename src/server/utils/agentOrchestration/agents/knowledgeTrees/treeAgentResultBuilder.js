@@ -191,10 +191,10 @@ export async function buildKnowledgeTreesFamilyResult({
   };
 }
 
-export function buildKnowledgeTreesInteractionResponse({ interaction, language, principal, debug }) {
+export function buildKnowledgeTreesInteractionResponse({ interaction, language, principal, debug, answer = interaction.prompt, quiz = null }) {
   const familyResult = buildAgentFamilyResult({
     sourceToolFamily: KNOWLEDGE_TREES_FAMILY,
-    answer: interaction.prompt,
+    answer,
     toolsUsed: [],
     citations: [],
     familyPayload: {
@@ -206,11 +206,13 @@ export function buildKnowledgeTreesInteractionResponse({ interaction, language, 
       visibilityScope: null,
       responseToolInvocations: [],
       interaction,
+      ...(quiz ? { quiz } : {}),
     },
   });
   return {
     ...buildKnowledgeTreesResponse({ familyResult, agent: null, principal, debug }),
     interaction,
+    ...(quiz ? { quiz } : {}),
   };
 }
 

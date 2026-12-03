@@ -1,11 +1,10 @@
 import { randomUUID } from 'node:crypto';
 import {
-  getPersonalCacheContext, readPersonalCacheNotes, mutatePersonalCacheNotes,
+  getPersonalCacheContext, readPersonalCacheNotes, mutatePersonalCacheNotes, deletePersonalCachePath,
 } from '@/server/utils/agentOrchestration/personalCacheTreeRepository';
 import { assertInteractionId, interactionError } from '@/shared/interactions';
 
 const path = (id) => ['Knowledge Trees', 'Quiz Setups', 'By Setup ID', assertInteractionId(id)];
-const linkPath = (id) => ['Knowledge Trees', 'Quiz Setups', 'By Collection ID', assertInteractionId(id)];
 
 function validate(state, id) {
   if (!state || state.schemaVersion !== 1 || state.id !== id ||
@@ -20,7 +19,9 @@ function validate(state, id) {
 export async function readQuizSetup(principal, id) {
   const { personalCacheTreeId: treeId } = await getPersonalCacheContext(principal);
   const notes = await readPersonalCacheNotes({ treeId, principal, pathSegments: path(id) });
-  if (!notes) throw interactionError('Quiz setup was not found for this user.', 404);
+  if (!notes) {
+    throw interactionError('This quiz setup is no longer available. If it was already prepared, resume the saved quiz; otherwise start fresh source selection.', 404);
+  }
   return validate(JSON.parse(notes), id);
 }
 
@@ -45,30 +46,20 @@ export async function saveQuizSetup(principal, previous, patch) {
   });
 }
 
-export async function bindQuizSetupCollection(principal, setup, collectionId) {
-  const state = await saveQuizSetup(principal, setup, { collectionId });
-  const { personalCacheTreeId: treeId, updatedBy } = await getPersonalCacheContext(principal);
-  await mutatePersonalCacheNotes({
-    treeId, principal, updatedBy, pathSegments: linkPath(collectionId),
-    mutate(notes) {
-      if (notes && JSON.parse(notes).setupId !== setup.id) {
-        throw interactionError('This collection already belongs to another quiz setup.', 409);
-      }
-      return { notes: JSON.stringify({ schemaVersion: 1, setupId: setup.id, collectionId }), result: null };
-    },
-  });
-  return state;
+export async function deleteQuizSetup(principal, setup) {
+  validate(setup, setup.id);
+  if (setup.phase !== 'prepared' || !setup.quizId) {
+    throw interactionError('Only a completed quiz setup can be removed.', 409);
+  }
+  const { personalCacheTreeId: treeId } = await getPersonalCacheContext(principal);
+  if (!await deletePersonalCachePath({ treeId, principal, pathSegments: path(setup.id) })) {
+    throw interactionError('Could not remove the completed quiz setup. Resume the saved quiz rather than preparing another one.', 409);
+  }
 }
 
-export async function findQuizSetupForCollection(principal, collectionId) {
-  const { personalCacheTreeId: treeId } = await getPersonalCacheContext(principal);
-  const notes = await readPersonalCacheNotes({ treeId, principal, pathSegments: linkPath(collectionId) });
-  if (!notes) return null;
-  const link = JSON.parse(notes);
-  if (link.schemaVersion !== 1 || link.collectionId !== collectionId) {
-    throw interactionError('Invalid quiz setup collection binding.', 409);
-  }
-  const setup = await readQuizSetup(principal, link.setupId);
-  if (setup.collectionId !== collectionId) throw interactionError('This quiz selection has been superseded.', 409);
+export async function findQuizSetupForCollection(principal, collection) {
+  if (collection.owner?.type !== 'quiz-setup') return null;
+  const setup = await readQuizSetup(principal, collection.owner.id);
+  if (setup.collectionId !== collection.id) throw interactionError('This quiz selection has been superseded.', 409);
   return setup;
 }

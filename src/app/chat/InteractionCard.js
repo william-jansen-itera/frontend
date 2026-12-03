@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 
 export function InteractionControl({
   title, prompt, progress, identity, summary, review, fields = [], initialValues = {}, actions,
-  disabled, readOnly, fieldsDisabled = false, translate, onAction,
+  disabled, readOnly, fieldsDisabled = false, progressLabelKey = "Interaction.Step", translate, onAction,
 }) {
   const formId = useId();
   const [values, setValues] = useState(initialValues);
@@ -25,9 +25,10 @@ export function InteractionControl({
           <summary>{review.title}</summary>
           {review.details.map((detail) => <p key={detail}>{detail}</p>)}
           <ul>{review.items.map((item) => <li key={item.id}>{item.text}</li>)}</ul>
+          {review.footer ? <p>{review.footer}</p> : null}
         </details>
       ) : null}
-      {progress ? <p>{translate("Interaction.Step", progress)}</p> : null}
+      {progress ? <p>{translate(progressLabelKey, progress)}</p> : null}
       <p>{prompt}</p>
       {identity ? <p className={styles.interactionIdentity}>{translate("Interaction.Identity")}: <code>{identity}</code></p> : null}
       {summary ? <p className={styles.interactionSummary}>{summary}</p> : null}
@@ -87,6 +88,7 @@ export default function InteractionCard({ interaction, disabled, readOnly, trans
   return (
     <InteractionControl
       title={interaction.title} prompt={interaction.prompt} progress={interaction.progress}
+      progressLabelKey={interaction.workflow === "quiz" ? "Interaction.Question" : "Interaction.Step"}
       summary={interaction.summary} review={interaction.review}
       fields={yesNoField ? [] : interaction.fields} initialValues={interaction.values}
       fieldsDisabled={interaction.status !== "active"} disabled={disabled} readOnly={readOnly}

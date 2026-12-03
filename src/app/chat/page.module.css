@@ -749,12 +749,18 @@
 }
 
 .interactionCard details {
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #bae6fd;
+  border-radius: 0.5rem;
+  background: #e0f2fe;
   color: #334155;
   overflow-wrap: anywhere;
 }
 
 .interactionCard summary {
   cursor: pointer;
+  font-weight: 600;
 }
 
 .interactionCard ul {
@@ -1147,6 +1153,7 @@ h6.messageHeading { font-size: 1rem; }
 .addToToolChip,
 .modeChip,
 .noToolChip,
+.unusedToolChip,
 .authorizationChip,
 .toolErrorBadge {
   padding: 0.28rem 0.65rem;
@@ -1176,6 +1183,11 @@ h6.messageHeading { font-size: 1rem; }
 .noToolChip {
   background: #fef3c7;
   color: #b45309;
+}
+
+.unusedToolChip {
+  background: #f1f5f9;
+  color: #64748b;
 }
 
 .authorizationChip {

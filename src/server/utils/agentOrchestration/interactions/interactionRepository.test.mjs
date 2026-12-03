@@ -25,6 +25,7 @@ registerHooks({
         };
         export const mutatePersonalCacheNotes = (options) => globalThis.__interactionMutate(options);
         export const readPersonalCacheNotes = (options) => globalThis.__interactionRead(options);
+        export const deletePersonalCachePath = (options) => globalThis.__interactionDelete(options);
       `;
       return { url: `data:text/javascript,${encodeURIComponent(code)}`, shortCircuit: true };
     }
@@ -40,6 +41,7 @@ const { formatInteractionMessage } = await import('../../../../shared/interactio
 const { structuredInputDefinition, validateCollectionSpecification } = await import('../agents/knowledgeTrees/tools/collectStructuredInputTool/definition.js');
 const { buildCollectionTestSpecification } = await import('../agents/knowledgeTrees/tools/collectStructuredInputTool/sampleSpecification.js');
 const { createTreeInteractionRuntime } = await import('../agents/knowledgeTrees/treeInteractionRuntime.js');
+const { saveQuizSetup, readQuizSetup, deleteQuizSetup } = await import('../agents/knowledgeTrees/quizSetupRepository.js');
 const owner = { userId: 'owner', app: 'app' };
 const binding = { conversationId: 'conversation-1', turnId: 'turn-1' };
 const definition = structuredInputDefinition;
@@ -56,15 +58,16 @@ function setup() {
   };
   const key = ({ treeId, pathSegments }) => `${treeId}:${JSON.stringify(pathSegments)}`;
   globalThis.__interactionRead = async (options) => {
-    assert.equal(options.expireAfterInactivity, true);
+    assert.equal(options.expireAfterInactivity, options.pathSegments[1] === 'Quiz Setups' ? undefined : true);
     return documents.get(key(options)) ?? null;
   };
   globalThis.__interactionMutate = async (options) => {
-    assert.equal(options.expireAfterInactivity, true);
+    assert.equal(options.expireAfterInactivity, options.pathSegments[1] === 'Quiz Setups' ? undefined : true);
     const change = options.mutate(documents.get(key(options)) ?? null);
     documents.set(key(options), change.notes);
     return structuredClone(change.result);
   };
+  globalThis.__interactionDelete = async (options) => documents.delete(key(options));
   return documents;
 }
 const collectorRepository = createInteractionRepository(structuredInputDefinition);
@@ -83,6 +86,208 @@ async function startCollector(language = 'en') {
   specification.steps[0].fields[0].options[0].label = 'Changed outside the saved specification';
   return runtime.present();
 }
+
+test('bound quiz setup cards follow reply language on presentation, resume and submission without changing saved choices', async () => {
+  for (const phase of ['tree', 'roots']) {
+    for (const replyLanguage of ['da', 'en']) {
+      const documents = setup();
+      const sourceLanguage = replyLanguage === 'da' ? 'en' : 'da';
+      const mapping = [{ id: '42', optionId: `${phase}-42`, label: 'Original source name' }];
+      const specification = {
+        title: sourceLanguage === 'en' ? 'Choose quiz sources' : 'Vælg quizindhold',
+        purpose: sourceLanguage === 'en' ? 'Select the material for the quiz.' : 'Vælg indhold til quizzen.',
+        steps: [{
+          id: phase === 'tree' ? 'quiz-tree' : 'quiz-roots',
+          prompt: 'Stored setup prompt',
+          fields: [{
+            id: phase, label: 'Stored field label', type: phase === 'tree' ? 'single_choice' : 'multiple_choice',
+            required: true, maxLength: 2000, options: [{ id: mapping[0].optionId, label: 'Original source name (42)' }],
+          }],
+        }],
+      };
+      const savedSetup = await saveQuizSetup(owner, null, { phase, mapping, specification });
+      const lane = {
+        state: { quizSetupId: savedSetup.id },
+        async bindQuizSetup(id) { this.state.quizSetupId = id; },
+      };
+      const start = collectorRuntime('setup-start', { language: sourceLanguage, lane, isQuizAllowed: () => true });
+      await start.collect(collectorArgs('start', null, specification));
+      let card = await start.present(replyLanguage);
+      assert.equal(card.title, replyLanguage === 'da' ? 'Vælg quizindhold' : 'Choose quiz sources');
+      assert.equal(card.prompt, phase === 'tree'
+        ? replyLanguage === 'da' ? 'Vælg blandt de op til 20 senest opdaterede træer.' : 'Choose from up to 20 most recently updated trees.'
+        : replyLanguage === 'da' ? 'Vælg mindst én rod til quizzen.' : 'Choose at least one root for the quiz.');
+      assert.equal(card.fields[0].label, phase === 'tree'
+        ? replyLanguage === 'da' ? 'Træ' : 'Tree' : replyLanguage === 'da' ? 'Rødder' : 'Roots');
+      assert.deepEqual(card.fields[0].options, specification.steps[0].fields[0].options);
+      assert.deepEqual(card.allowedActions, ['submit', 'cancel']);
+      const savedCollection = await collectorRepository.read(owner, card.interactionId);
+      assert.deepEqual(savedCollection.owner, { type: 'quiz-setup', id: savedSetup.id });
+      assert.equal([...documents.keys()].some((key) => key.includes('By Collection ID')), false);
+      assert.deepEqual(savedCollection.specification, specification);
+      assert.equal(savedCollection.language, replyLanguage);
+      const resumed = collectorRuntime('setup-resume', { language: sourceLanguage, lane, isQuizAllowed: () => true });
+      await resumed.collect(collectorArgs('resume', card.interactionId));
+      const resumedCard = await resumed.present(replyLanguage);
+      assert.equal(resumedCard.title, card.title);
+      assert.equal(resumedCard.prompt, card.prompt);
+      assert.deepEqual(resumedCard.fields, card.fields);
+      assert.deepEqual(resumedCard.allowedActions, card.allowedActions);
+      card = resumedCard;
+      const next = collectorRuntime('setup-submit', { language: replyLanguage, lane, isQuizAllowed: () => true });
+      await next.prepare({ submission: {
+        ...reference(card), action: 'submit', submissionId: `setup-${phase}-${replyLanguage}`,
+        values: { [phase]: phase === 'tree' ? mapping[0].optionId : [mapping[0].optionId] },
+      } });
+      const processed = await next.processSubmission();
+      assert.equal(processed.completed, true);
+      assert.match(next.instruction(), /Trusted quiz setup selection context/);
+      assert.ok(next.instruction().includes(`"setupId":"${savedSetup.id}"`));
+      if (phase === 'tree') {
+        assert.match(next.instruction(), /"treeId":"42","rootIds":\[\]/);
+        assert.match(next.instruction(), /Only the tree selection is complete; roots have NOT been selected/);
+        assert.match(next.instruction(), /Do not call prepare or create yet/);
+      } else {
+        assert.match(next.instruction(), /"rootIds":\["42"\]/);
+        assert.match(next.instruction(), /Both source selections are complete/);
+        assert.match(next.instruction(), /Preparation consumes the saved completed root selection/);
+      }
+      assert.equal(processed.language, replyLanguage);
+      assert.equal(processed.interaction.prompt, replyLanguage === 'da' ? 'Indsamlingen er afsluttet' : 'Collection completed');
+      assert.deepEqual(processed.interaction.collectedValues[card.stepId][phase],
+        phase === 'tree' ? mapping[0].optionId : [mapping[0].optionId]);
+      assert.deepEqual(processed.interaction.allowedActions, []);
+      assert.deepEqual((await collectorRepository.read(owner, card.interactionId)).owner, savedCollection.owner);
+    }
+  }
+});
+
+test('quiz selection owner restores setup in a fresh conversation and rejects superseded selections', async () => {
+  const documents = setup();
+  const specification = buildCollectionTestSpecification();
+  const savedSetup = await saveQuizSetup(owner, null, { specification });
+  const lane = { state: { quizSetupId: savedSetup.id } };
+  const started = collectorRuntime('owner-start', { lane, isQuizAllowed: () => true });
+  const output = await started.collect(collectorArgs('start', null, specification));
+  const id = output.data.interaction.interactionId;
+  const beforeResume = [...documents.keys()];
+  const freshLane = {
+    state: {},
+    async bindQuizSetup(id) { this.state.quizSetupId = id; },
+  };
+  const resumed = collectorRuntime('owner-resume', {
+    conversationId: 'fresh-conversation', lane: freshLane, isQuizAllowed: () => true,
+  });
+  await resumed.collect(collectorArgs('resume', id));
+  assert.equal(freshLane.state.quizSetupId, savedSetup.id);
+  assert.deepEqual([...documents.keys()], beforeResume);
+  const boundSetup = await readQuizSetup(owner, savedSetup.id);
+  await saveQuizSetup(owner, boundSetup, { collectionId: null, specification: null, phase: 'ready' });
+  const stale = collectorRuntime('owner-stale', { lane: freshLane, isQuizAllowed: () => true });
+  await assert.rejects(stale.collect(collectorArgs('resume', id)), /selection has been superseded/);
+});
+
+test('interaction owners are validated, copied and assigned only through trusted server metadata', async () => {
+  setup();
+  const specification = buildCollectionTestSpecification();
+  for (const invalid of [{}, [], { type: 'quiz-setup' }, { type: 'Quiz Setup', id: 'setup-1' },
+    { type: 'quiz-setup', id: 'setup-1', extra: true }]) {
+    await assert.rejects(repository.create(owner, 'en', specification, { owner: invalid }));
+  }
+  assert.equal(cleanups.length, 0);
+  const association = { type: 'some-workflow', id: 'owner-record-1' };
+  const created = await repository.create(owner, 'en', specification, { owner: association });
+  association.id = 'changed-after-creation';
+  assert.deepEqual((await repository.read(owner, created.id)).owner, {
+    type: 'some-workflow', id: 'owner-record-1',
+  });
+  const ordinary = await createCollection();
+  assert.equal(ordinary.owner, undefined);
+  await assert.rejects(collectorRuntime().collect({
+    ...collectorArgs('start', null, specification), owner: { type: 'quiz-setup', id: 'forged' },
+  }), /Invalid interaction operation/);
+});
+
+test('completed setup removal leaves the selection interaction and gives old cards explicit quiz-resume guidance', async () => {
+  setup();
+  const specification = buildCollectionTestSpecification();
+  let savedSetup = await saveQuizSetup(owner, null, { specification });
+  const started = collectorRuntime('cleanup-start', {
+    lane: { state: { quizSetupId: savedSetup.id } }, isQuizAllowed: () => true,
+  });
+  const output = await started.collect(collectorArgs('start', null, specification));
+  const id = output.data.interaction.interactionId;
+  savedSetup = await readQuizSetup(owner, savedSetup.id);
+  await assert.rejects(deleteQuizSetup(owner, savedSetup), /Only a completed quiz setup/);
+  savedSetup = await saveQuizSetup(owner, savedSetup, { phase: 'prepared', quizId: 'saved-quiz-1' });
+  const remove = globalThis.__interactionDelete;
+  globalThis.__interactionDelete = async () => false;
+  await assert.rejects(deleteQuizSetup(owner, savedSetup), /Could not remove the completed quiz setup/);
+  assert.equal((await readQuizSetup(owner, savedSetup.id)).quizId, 'saved-quiz-1');
+  globalThis.__interactionDelete = remove;
+  await deleteQuizSetup(owner, savedSetup);
+  assert.equal((await collectorRepository.read(owner, id)).id, id);
+  await assert.rejects(readQuizSetup(owner, savedSetup.id), (error) =>
+    error.status === 404 && /resume the saved quiz/.test(error.message));
+  const resumed = collectorRuntime('cleanup-resume', { isQuizAllowed: () => true });
+  await assert.rejects(resumed.collect(collectorArgs('resume', id)), /resume the saved quiz/);
+});
+
+test('all collectors save the reply language rather than the app locale for navigation, resume and completion', async () => {
+  for (const [replyLanguage, appLanguage, reportedLanguage] of [['en', 'da', 'English'], ['da', 'en', 'da-DK']]) {
+    setup();
+    const specification = buildCollectionTestSpecification(replyLanguage);
+    let runtime = collectorRuntime('language-start', { language: appLanguage });
+    await runtime.collect(collectorArgs('start', null, specification));
+    let card = await runtime.present(reportedLanguage);
+    assert.equal((await collectorRepository.read(owner, card.interactionId)).language, replyLanguage);
+    runtime = collectorRuntime('language-resume', { language: appLanguage });
+    await runtime.collect(collectorArgs('resume', card.interactionId));
+    card = await runtime.present();
+    assert.equal(card.title, specification.title);
+    assert.equal(card.prompt, specification.steps[0].prompt);
+    assert.deepEqual(card.fields, specification.steps[0].fields);
+    const answers = [{ topic: 'nature' }, { note: 'Exact unmodified human text' }, { features: ['choices'] }, { feedback: 'yes' }];
+    for (const [index, values] of answers.entries()) {
+      runtime = collectorRuntime(`language-answer-${index}`, { language: appLanguage });
+      await runtime.prepare({ submission: {
+        ...reference(card), action: index === answers.length - 1 ? 'submit' : 'continue',
+        submissionId: `language-submit-${index}`, values,
+      } });
+      const processed = await runtime.processSubmission();
+      assert.equal(processed.language, replyLanguage);
+      assert.equal(processed.completed, index === answers.length - 1);
+      card = await runtime.present();
+      assert.equal(card.prompt, processed.completed
+        ? replyLanguage === 'da' ? 'Indsamlingen er afsluttet' : 'Collection completed'
+        : specification.steps[index + 1].prompt);
+    }
+    const saved = await collectorRepository.read(owner, card.interactionId);
+    assert.equal(saved.language, replyLanguage);
+    assert.deepEqual(saved.specification, specification);
+    assert.deepEqual(saved.values, Object.fromEntries(specification.steps.map((step, index) => [step.id, answers[index]])));
+  }
+});
+
+test('collector cancellation and recovery use the saved reply language with an opposite app locale', async () => {
+  for (const [replyLanguage, appLanguage] of [['en', 'da'], ['da', 'en']]) {
+    setup();
+    let runtime = collectorRuntime('cancel-language-start', { language: appLanguage });
+    const specification = buildCollectionTestSpecification(replyLanguage);
+    await runtime.collect(collectorArgs('start', null, specification));
+    const card = await runtime.present(replyLanguage);
+    runtime = collectorRuntime('cancel-language-submit', { language: appLanguage });
+    await runtime.prepare({ submission: {
+      ...reference(card), action: 'cancel', submissionId: 'cancel-language', values: {},
+    } });
+    const processed = await runtime.processSubmission();
+    assert.equal(processed.language, replyLanguage);
+    assert.equal(processed.interaction.prompt, replyLanguage === 'da' ? 'Indsamlingen er annulleret' : 'Collection cancelled');
+    const recovered = await runtime.recovery();
+    assert.equal(recovered.prompt, processed.interaction.prompt);
+    assert.deepEqual(recovered.allowedActions, []);
+  }
+});
 
 test('collector rejects invalid specifications before creating records or cleaning cache', async () => {
   const documents = setup();
