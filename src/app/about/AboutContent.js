@@ -7,7 +7,7 @@ import styles from "./page.module.css";
 
 const SECTIONS = [
   "Grow", "Generate", "Extend", "StartFromTree", "Offload", "Review", "Inspect", "Talk",
-  "Ground", "Broader", "Capture", "Memory", "Restore", "Access",
+  "Quiz", "Ground", "Broader", "Capture", "Memory", "Restore", "Access",
 ];
 
 export default function AboutContent() {
