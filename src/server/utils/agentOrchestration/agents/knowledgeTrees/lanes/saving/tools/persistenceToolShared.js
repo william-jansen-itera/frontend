@@ -1,7 +1,6 @@
 import { buildAgentToolResult, buildUntrustedContentMeta } from '@/server/utils/agentOrchestration/agentToolResult';
 import { assertTreeAccess } from '@/server/utils/tree/treeCatalog';
-
-export const KNOWLEDGE_TREES_FAMILY = 'knowledgeTrees';
+import { KNOWLEDGE_TREES_FAMILY } from '../../../treeAgentConstants.js';
 
 export function buildTreePreviewToolOutput(previewId, preview) {
   const createPath = preview.mergeTarget && preview.createPath?.toLowerCase() === preview.mergeTarget.breadcrumb.toLowerCase()

@@ -87,13 +87,13 @@ registerHooks({
       return { url: `data:text/javascript,${encodeURIComponent(stubs[name])}`, shortCircuit: true };
     }
     if (specifier.startsWith('@/')) {
-      return nextResolve(new URL(`../../../../../${specifier.slice(2)}.js`, import.meta.url).href, context);
+      return nextResolve(new URL(`../../../../../../../${specifier.slice(2)}.js`, import.meta.url).href, context);
     }
     return nextResolve(specifier, context);
   },
 });
 
-const { invokeKnowledgeTreesAgent } = await import('./treeAgentService.js');
+const { invokeKnowledgeTreesAgent } = await import('../../treeAgentService.js');
 const { createQuizRepository } = await import('./quizRepository.js');
 const { currentQuizQuestion, describeQuiz } = await import('./quizState.js');
 const repository = createQuizRepository();

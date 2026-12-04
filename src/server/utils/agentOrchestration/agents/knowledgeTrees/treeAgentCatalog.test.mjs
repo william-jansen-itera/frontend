@@ -29,7 +29,6 @@ const modules = new Map([
     export const buildTreeToolPreview = () => [];
     export const createTreeSearchToolHandler = () => {};
   `],
-  ['@/server/utils/agentOrchestration/agents/knowledgeTrees/tools/persistenceToolShared', 'export const KNOWLEDGE_TREES_FAMILY = "knowledgeTrees";'],
 ]);
 
 for (const [moduleName, handlerName, definitionName, toolName] of [

@@ -7,7 +7,7 @@ import {
   queueOwnedChatUpload,
 } from '@/server/utils/agentOrchestration/agents/knowledgeTrees/chatUploadRepository';
 import { extractUploadFilenameWords } from '../../../../uploadValidation.mjs';
-import { KNOWLEDGE_TREES_FAMILY } from '@/server/utils/agentOrchestration/agents/knowledgeTrees/tools/persistenceToolShared';
+import { KNOWLEDGE_TREES_FAMILY } from '../../../../treeAgentConstants.js';
 
 export const processUploadToolDefinition = {
   type: 'function',

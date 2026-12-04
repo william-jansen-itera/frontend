@@ -7,7 +7,7 @@ import {
   assertWritableRuntimeTree,
   buildPersistenceToolHandlerResult,
   buildTreePreviewToolOutput,
-} from '@/server/utils/agentOrchestration/agents/knowledgeTrees/tools/persistenceToolShared';
+} from '@/server/utils/agentOrchestration/agents/knowledgeTrees/lanes/saving/tools/persistenceToolShared';
 
 function buildUploadIncomingNotes(upload, { userDescription, userClarification, placementNote, placementCaption }) {
   const sections = [

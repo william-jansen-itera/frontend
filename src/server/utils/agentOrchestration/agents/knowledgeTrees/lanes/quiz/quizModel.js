@@ -1,6 +1,6 @@
 import { getProjectClient, getRequiredFoundryConfig } from '@/server/utils/foundryAgentClient';
 import { interactionError } from '@/shared/interactions';
-import { QUIZ_QUESTION_TYPES, validateQuizBank, validateQuizQuestion } from '../../quizQuestions.js';
+import { QUIZ_QUESTION_TYPES, validateQuizBank, validateQuizQuestion } from './quizQuestions.js';
 import { approveQuizPlan } from './quizPlan.js';
 
 const QUESTION_BATCH_SIZE = 12;

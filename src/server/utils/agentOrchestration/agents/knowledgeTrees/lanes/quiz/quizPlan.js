@@ -1,5 +1,5 @@
 import { interactionError } from '@/shared/interactions';
-import { QUIZ_QUESTION_TYPES } from '../../quizQuestions.js';
+import { QUIZ_QUESTION_TYPES } from './quizQuestions.js';
 
 const text = (value, limit) => typeof value === 'string' && value.trim().length > 0 && value.length <= limit;
 const exact = (value, keys) => value !== null && typeof value === 'object' && !Array.isArray(value) &&

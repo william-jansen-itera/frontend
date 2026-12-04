@@ -5,7 +5,7 @@ import {
 import { getAuditMetadata } from '@/server/utils/tree/treeCatalog';
 import { getRequiredApplicationIdentifier, sql, withSqlConnection } from '@/server/utils/sql';
 import { assertInteractionId, interactionError } from '@/shared/interactions';
-import { validatePresentedInteractionInput } from '../../interactions/interactionBindings.js';
+import { validatePresentedInteractionInput } from '../../../../interactions/interactionBindings.js';
 import {
   currentQuizQuestion, describeQuiz, quizProgress, validateQuizBinding, validateQuizSource, validateQuizState,
 } from './quizState.js';

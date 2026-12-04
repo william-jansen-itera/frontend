@@ -87,7 +87,7 @@ registerHooks({
 });
 const { invokeKnowledgeTreesAgent } = await import('./treeAgentService.js');
 const { buildKnowledgeTreesFamilyResult } = await import('./treeAgentResultBuilder.js');
-const { buildPersistenceToolHandlerResult } = await import('./tools/persistenceToolShared.js');
+const { buildPersistenceToolHandlerResult } = await import('./lanes/saving/tools/persistenceToolShared.js');
 const { buildCollectionTestSpecification } = await import('./tools/collectStructuredInputTool/sampleSpecification.js');
 const { quizToolDefinition } = await import('./lanes/quiz/tools/quizTool/toolDefinition.js');
 const previewId = 'c125d350-4cae-4ad4-a69c-419324125e00';

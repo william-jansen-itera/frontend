@@ -29,7 +29,7 @@ registerHooks({
     const stub = specifier.startsWith('@/') && stubs[specifier.split('/').at(-1)];
     if (stub) return { url: `data:text/javascript,${encodeURIComponent(stub)}`, shortCircuit: true };
     if (specifier.startsWith('@/')) {
-      return nextResolve(new URL(`../../../../../${specifier.slice(2)}.js`, import.meta.url).href, context);
+      return nextResolve(new URL(`../../../../../../../${specifier.slice(2)}.js`, import.meta.url).href, context);
     }
     return nextResolve(specifier, context);
   },

@@ -9,7 +9,6 @@ registerHooks({
       '@/server/utils/agentOrchestration/agentToolResult': 'export const buildAgentToolResult = (result) => result; export const buildUntrustedContentMeta = () => ({});',
       '@/server/utils/tree/treeCatalog': 'export const getAuditMetadata = (principal) => ({ updatedByObjectId: principal.objectId });',
       '@/server/utils/agentOrchestration/agents/knowledgeTrees/chatUploadRepository': 'export const getOwnedChatUpload = (...args) => globalThis.uploadMocks.get(...args); export const queueOwnedChatUpload = (...args) => globalThis.uploadMocks.queue(...args); export const failQueuedChatUpload = (...args) => globalThis.uploadMocks.fail(...args);',
-      '@/server/utils/agentOrchestration/agents/knowledgeTrees/tools/persistenceToolShared': 'export const KNOWLEDGE_TREES_FAMILY = "knowledgeTrees";',
     }[specifier];
     if (exports) return { url: `data:text/javascript,${encodeURIComponent(exports)}`, shortCircuit: true };
     return nextResolve(specifier, context);

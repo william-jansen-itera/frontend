@@ -24,7 +24,7 @@ registerHooks({
 
 const { createPreviewAddToTreeHandler, previewAddToTreeToolDefinition } = await import('./index.js');
 const { createReviseTreePreviewHandler } = await import('../reviseTreePreviewTool/index.js');
-const { buildTreePreviewToolOutput: buildActualPreviewOutput } = await import('../../../../tools/persistenceToolShared.js');
+const { buildTreePreviewToolOutput: buildActualPreviewOutput } = await import('../persistenceToolShared.js');
 
 function prepare({ currentUserMessage = 'Add this to a tree: Rainwater harvesting collects runoff.', writable = true, previewUploadId = null, currentUploadId = null, pendingUploadId = null, upload = null } = {}) {
   const calls = [];

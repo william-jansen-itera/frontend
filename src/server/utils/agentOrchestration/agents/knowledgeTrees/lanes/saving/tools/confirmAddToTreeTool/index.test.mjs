@@ -24,7 +24,7 @@ registerHooks({
 });
 
 const { createConfirmAddToTreeHandler } = await import('./index.js');
-const { buildTreePreviewToolOutput } = await import('../../../../tools/persistenceToolShared.js');
+const { buildTreePreviewToolOutput } = await import('../persistenceToolShared.js');
 
 function prepare({ saveKind = 'note', mergeTarget = null, expired = false } = {}) {
   const calls = [];

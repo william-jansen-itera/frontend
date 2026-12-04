@@ -22,7 +22,7 @@ registerHooks({
 });
 const { generateQuizBank, gradeQuizFreeAnswer } = await import('./quizModel.js');
 const { approveQuizPlan } = await import('./quizPlan.js');
-const { validateQuizBank } = await import('../../quizQuestions.js');
+const { validateQuizBank } = await import('./quizQuestions.js');
 const { quizToolDefinition, validateQuizArguments } = await import('./tools/quizTool/toolDefinition.js');
 
 const source = { leaves: [

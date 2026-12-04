@@ -6,16 +6,16 @@ import { createInteractionRepository } from '@/server/utils/agentOrchestration/i
 import { parseInteractionResponse } from '@/server/utils/agentOrchestration/interactions/interactionResponse';
 import { buildAgentToolResult, buildUntrustedContentMeta } from '@/server/utils/agentOrchestration/agentToolResult';
 import { structuredInputDefinition } from '../../tools/collectStructuredInputTool/definition.js';
-import { createQuizRepository } from '../../quizRepository.js';
-import { currentQuizQuestion, describeQuiz, quizProgress, quizResults } from '../../quizState.js';
-import { gradeQuizSelection, quizAnswerField, quizOptionExplanations } from '../../quizQuestions.js';
+import { createQuizRepository } from './quizRepository.js';
+import { currentQuizQuestion, describeQuiz, quizProgress, quizResults } from './quizState.js';
+import { gradeQuizSelection, quizAnswerField, quizOptionExplanations } from './quizQuestions.js';
 import { generateQuizBank, gradeQuizFreeAnswer } from './quizModel.js';
 import {
   listQuizTrees, listQuizRoots, prepareQuizSources, assertQuizSourceAccess,
-} from '../../quizSources.js';
+} from './quizSources.js';
 import {
   readQuizSetup, saveQuizSetup, deleteQuizSetup, findQuizSetupForCollection,
-} from '../../quizSetupRepository.js';
+} from './quizSetupRepository.js';
 import { quizToolDefinition, validateQuizArguments } from './tools/quizTool/toolDefinition.js';
 
 function selectionSpecification(kind, choices, language) {

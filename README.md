@@ -410,12 +410,16 @@ The [agentOrchestration](src/server/utils/agentOrchestration) folder contains sh
 agentOrchestration/
   agents/
     email/
+      instructions/index.js
     investment/
+      instructions/index.js
     knowledgeTrees/
   interactions/
   agentFamilyRegistry.js
   agentFamilyExecution.js
 ```
+
+Each family keeps its instruction builder in `instructions/index.js`, separate from catalog and publishing logic. Email and Investment retain a single instruction module each; Knowledge Trees composes shared and lane-specific modules. The catalog exports for the Email and Investment instruction builders remain available.
 
 Within Knowledge Trees, the physical source layout groups each lane's instructions with its tools, using the existing lowercase directory naming:
 
@@ -432,16 +436,25 @@ knowledgeTrees/
     saving/
       instructions.js
       tools/                    # Preview, revision, confirmation, upload, and snapshots
+        persistenceToolShared.js
     quiz/
       instructions.js
-      tools/testInteractionTool/
-  tools/                        # Cross-lane tools and shared tool helpers
+      quizModel.js
+      quizPlan.js
+      quizQuestions.js
+      quizRepository.js
+      quizRuntime.js
+      quizSetupRepository.js
+      quizSources.js
+      quizState.js
+      tools/quizTool/
+  treeAgentConstants.js         # Family identity shared by the catalog and tools
+  tools/                        # Cross-lane tools
     switchTreeLaneTool/
     collectStructuredInputTool/
-    persistenceToolShared.js
 ```
 
-Tool-local tests live beside their tools. Family orchestration, lane state/runtime, conversation repositories, and reusable interaction persistence retain their existing shared locations. This layout does not change the composed instruction text, published tool names/contracts, lane permissions, or workflows.
+Tool-local tests live beside their tools, and quiz-specific tests live in the quiz lane. Family orchestration, lane state/runtime, conversation repositories, shared upload infrastructure, and reusable interaction persistence retain their existing shared locations. This layout does not change the composed instruction text, published tool names/contracts, lane permissions, or workflows.
 
 The prompt template is unindented, with blank lines before headings and around lists; optional blank lines after headings are omitted. Both the source text and generated prompt retain their Markdown structure rather than rendering as code blocks. Turn routes use consecutive list numbers, and literal Preview ID examples are formatted as inline code so Markdown previews do not hide them as HTML comments.
 

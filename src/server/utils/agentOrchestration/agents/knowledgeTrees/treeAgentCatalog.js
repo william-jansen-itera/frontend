@@ -28,7 +28,7 @@ import {
   createConfirmAddToTreeHandler,
 } from '@/server/utils/agentOrchestration/agents/knowledgeTrees/lanes/saving/tools/confirmAddToTreeTool';
 import { createProcessUploadHandler, processUploadToolDefinition } from '@/server/utils/agentOrchestration/agents/knowledgeTrees/lanes/saving/tools/processUploadTool';
-import { KNOWLEDGE_TREES_FAMILY } from '@/server/utils/agentOrchestration/agents/knowledgeTrees/tools/persistenceToolShared';
+import { KNOWLEDGE_TREES_FAMILY } from './treeAgentConstants.js';
 import { buildTreeAgentInstructions as buildAgentInstructions } from './instructions/index.js';
 import { switchTreeLaneToolDefinition } from './tools/switchTreeLaneTool/index.js';
 import { collectStructuredInputToolDefinition } from './tools/collectStructuredInputTool/toolDefinition.js';

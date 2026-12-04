@@ -6,7 +6,7 @@ import test from 'node:test';
 registerHooks({
   resolve(specifier, context, nextResolve) {
     if (specifier === '@/shared/interactions') {
-      return nextResolve(new URL('../../../../../shared/interactions.js', import.meta.url).href, context);
+      return nextResolve(new URL('../../../../../../../shared/interactions.js', import.meta.url).href, context);
     }
     let source;
     if (specifier === '@/server/utils/sql') {
