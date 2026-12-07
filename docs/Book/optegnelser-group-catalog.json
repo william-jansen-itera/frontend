@@ -1,0 +1,277 @@
+{
+  "source": "optegnelser copy.json",
+  "groupField": "groupId",
+  "purpose": "Use these summaries to find likely groups more quickly. They are orientation, not assignment rules: validate every candidate against the actual texts in the group.",
+  "groups": [
+    {
+      "id": "addressing-root-causes",
+      "summary": "Find and address underlying causes rather than symptoms or easy fixes, especially when unresolved causes can make a problem grow.",
+      "boundary": "Use for diagnosis and root-level remedies. Use uncovering-problems-early for noticing warnings or small problems before they grow."
+    },
+    {
+      "id": "appearance-and-reputation",
+      "summary": "How a person's conduct, status, discretion, and self-presentation affect how others perceive and treat them.",
+      "boundary": "Focus on visibility and others' impressions. Use selfish-motives-and-behavior when the central issue is manipulation or self-interest behind the appearance."
+    },
+    {
+      "id": "balancing-care-for-self-and-others",
+      "summary": "Act fairly toward others while also recognizing one's own needs, interests, and limits; avoid both selfishness and needless self-denial.",
+      "boundary": "Use when the balance between self-interest and others' welfare is central. Use setting-boundaries for asserting a specific limit."
+    },
+    {
+      "id": "choosing-the-right-time",
+      "summary": "Wait for or recognize the appropriate moment to speak, act, decide, or bring something forward.",
+      "boundary": "Focus on timing and readiness. Use clear-and-concise-communication for wording and brevity, or understanding-before-acting for analysis."
+    },
+    {
+      "id": "clear-and-concise-communication",
+      "summary": "Communicate clearly, briefly, relevantly, and within the limits of what one knows.",
+      "boundary": "Focus on clarity and economy. Use sincerity-of-speech for authenticity, uncomfortable-truth for receiving difficult truth, and gentle-and-harsh-words for tone."
+    },
+    {
+      "id": "confidence-in-victory",
+      "summary": "Prepare, remain composed, and act with resolve in competition or confrontation; several texts also concern self-belief and standing firm.",
+      "boundary": "The collection is mixed, including strategic and ideological statements. Compare the actual texts carefully; do not use this as a general group for confidence or perseverance."
+    },
+    {
+      "id": "counsel-and-involvement-in-change",
+      "summary": "Bring people into decisions and changes through consultation, shared influence, clear aims, and attention to their concerns.",
+      "boundary": "Focus on participation and securing workable involvement. Use fresh-perspectives-and-change for reconsidering methods or the merits of change itself."
+    },
+    {
+      "id": "exlude-these-texts",
+      "summary": "A heterogeneous holding group for texts marked for exclusion from the thematic wisdom groups; it is not a coherent topic.",
+      "boundary": "Do not use as a destination for an uncertain thematic fit. Its contents include varied commentary, a placeholder, and long-form material; reassess each item separately if this group is reviewed."
+    },
+    {
+      "id": "faithful-sufferance-and-reward",
+      "summary": "Endure suffering, loss, or death faithfully and consider its spiritual significance or promised reward.",
+      "boundary": "Focus on faith and reward in suffering. Use growth-through-trials for lessons or character formed by hardship without that emphasis."
+    },
+    {
+      "id": "fear-of-the-unknown",
+      "summary": "Uncertainty can make risks and tasks feel more frightening or difficult than they are; preparation and understanding can reduce that fear.",
+      "boundary": "Use when fear of what is unknown is central. Use trusting-god-through-uncertainty when the central response is reliance on God."
+    },
+    {
+      "id": "flesh-or-spirit",
+      "summary": "The struggle between bodily impulses, desires, habits, or states of mind and a morally or spiritually directed life.",
+      "boundary": "Focus on inner self-command and temptation. Use the-evil-within for concealed or deceptive evil in people or situations."
+    },
+    {
+      "id": "folly-and-entertainment",
+      "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
+      "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention."
+    },
+    {
+      "id": "fresh-perspectives-and-change",
+      "summary": "Questioning stale assumptions and routines, finding better approaches, and handling the risks and resistance that accompany change.",
+      "boundary": "Focus on the need, design, or consequences of change. Use counsel-and-involvement-in-change when participation and buy-in are central."
+    },
+    {
+      "id": "friendship-and-chosen-connection",
+      "summary": "Friendship and chosen companionship built through attention, shared time, affinity, and freely maintained connection.",
+      "boundary": "Focus on chosen friendship and companionship. Use priority-of-relationships for family, partnership, and caregiving responsibilities."
+    },
+    {
+      "id": "fulfillment-in-gods-purpose",
+      "summary": "Find meaning in serving God's purpose, doing what is right without seeking reward, and trusting that one's needs and place in life are provided for.",
+      "boundary": "Focus on purpose and meaningful service. Use trusting-god-through-uncertainty when trust amid uncertain outcomes is the main point."
+    },
+    {
+      "id": "generosity-and-gratitude",
+      "summary": "Give time, resources, thanks, encouragement, and recognition in ways that express care and strengthen goodwill.",
+      "boundary": "Focus on giving and appreciation. Use mercy-and-justice for forgiveness or fairness in response to wrongdoing."
+    },
+    {
+      "id": "gentle-and-harsh-words",
+      "summary": "Choose a humane tone and measured response when correcting, disagreeing, or facing provocation; avoid needless harshness and escalation.",
+      "boundary": "Focus on tone and interpersonal effect. Use uncomfortable-truth for the value or reception of difficult truth, regardless of delivery."
+    },
+    {
+      "id": "giving-ideas-time",
+      "summary": "Allow ideas and solutions to develop through time, rest, and incubation instead of forcing premature execution.",
+      "boundary": "This is a small group about letting ideas mature. Use understanding-before-acting for broader analysis, investigation, and planning."
+    },
+    {
+      "id": "gods-and-mans-teachings",
+      "summary": "Contrast divine wisdom and religious formation with human teaching, social conventions, and other sources of knowledge or ethics.",
+      "boundary": "Focus on the source and authority of teaching. Use seeking-and-giving-guidance for the practice of learning from advice, teachers, or experience."
+    },
+    {
+      "id": "gods-recognition-or-mans",
+      "summary": "Prioritize God's judgment and truth over human approval, conformity, popularity, or recognition; value independent thought where it serves that aim.",
+      "boundary": "Focus on whose approval or standard matters. Use appearance-and-reputation for managing how one is perceived."
+    },
+    {
+      "id": "gods-ways-and-unexpected-meaning",
+      "summary": "Human plans and interpretations can be incomplete; unexpected events or apparent obstacles may acquire meaning through God's purposes.",
+      "boundary": "Focus on interpreting events and limits of foresight. Use trusting-god-through-uncertainty for the posture of trust, rather than the meaning of particular events."
+    },
+    {
+      "id": "grace-and-trust",
+      "summary": "Build workable relationships through good faith, trust, loyalty, tolerance, and cooperation across differences.",
+      "boundary": "Trust is not blind: some texts qualify it with discernment and evidence. Use mercy-and-justice for forgiveness or accountability after harm."
+    },
+    {
+      "id": "growth-through-trials",
+      "summary": "Hardship, failure, and demanding experience can teach, deepen character, and reveal capacities that ease would not develop.",
+      "boundary": "Focus on what trials teach or form. Use perseverance-and-diligence for the sustained effort itself, or faithful-sufferance-and-reward for spiritual reward."
+    },
+    {
+      "id": "inner-happiness-and-outward-expression",
+      "summary": "Distinguish genuine inward happiness and contentment from merely displaying a cheerful expression.",
+      "boundary": "This is a small group with varied examples of joy. Use appearance-and-reputation when the issue is how others interpret a public image."
+    },
+    {
+      "id": "knowledge-and-action",
+      "summary": "Knowledge, plans, and words matter when they lead to capable action and useful results.",
+      "boundary": "Focus on applying knowledge and carrying work through. Use understanding-before-acting for analysis before action, and perseverance-and-diligence for sustained effort over time."
+    },
+    {
+      "id": "leadership-and-humility",
+      "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
+      "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions."
+    },
+    {
+      "id": "mercy-and-justice",
+      "summary": "Hold together fairness, accountability, repentance, and mercy when responding to human error or wrongdoing.",
+      "boundary": "Mercy does not always mean excusing or ignoring harm. Use grace-and-trust for the prior relationship of trust, and personal-renewal-and-forgiveness for one's own transformation."
+    },
+    {
+      "id": "perseverance-and-diligence",
+      "summary": "Make progress through discipline, steady work, repeated effort, habit formation, and continued development of skill.",
+      "boundary": "Focus on persistence and practice. Use growth-through-trials when hardship is chiefly a teacher, and prioritizing-what-matters when choosing where effort belongs."
+    },
+    {
+      "id": "personal-renewal-and-forgiveness",
+      "summary": "Recognize one's failures, turn from harmful patterns, make peace with the past, and become capable of living differently.",
+      "boundary": "Focus on self-examination and personal change. Use mercy-and-justice when the main subject is forgiving or judging someone else."
+    },
+    {
+      "id": "prioritizing-what-matters",
+      "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
+      "boundary": "Focus on the importance of what one chooses. Use suitable-burdens-and-capacity for whether a particular workload or demand is manageable."
+    },
+    {
+      "id": "priority-of-relationships",
+      "summary": "Treat family, partners, children, and close responsibilities as more important than career, wealth, or convenience.",
+      "boundary": "Focus on enduring relational obligations and presence. Use friendship-and-chosen-connection for freely chosen friendship and companionship."
+    },
+    {
+      "id": "prudence",
+      "summary": "Use practical care and foresight with money, possessions, investments, household order, and limited resources.",
+      "boundary": "Focus on sound practical stewardship. Use prioritizing-what-matters when the issue is values or meaning rather than resource management."
+    },
+    {
+      "id": "searching-for-safety",
+      "summary": "Consider the desire for security and protection, and the risks or costs of making safety one's highest aim.",
+      "boundary": "The small group includes spiritual, mortal, and social ideas of security. Use fear-of-the-unknown for anxiety about uncertainty, and check each text against the group's actual range."
+    },
+    {
+      "id": "seeking-and-giving-guidance",
+      "summary": "Seek, offer, evaluate, and receive advice or teaching; learn from experience, capable people, and one's own inquiry.",
+      "boundary": "Focus on learning and guidance. Use uncomfortable-truth for criticism specifically, or clear-and-concise-communication for how a message is expressed."
+    },
+    {
+      "id": "selfish-motives-and-behavior",
+      "summary": "Recognize self-serving motives, manipulation, hypocrisy, exploitation, and the misuse of power or moral language for personal advantage.",
+      "boundary": "Focus on the motive behind conduct, not merely its public appearance. The group contains some political and workplace commentary, so do not treat it as a catch-all for disagreement or criticism."
+    },
+    {
+      "id": "setting-boundaries",
+      "summary": "Protect one's time, energy, attention, autonomy, and dignity by setting limits, declining unreasonable demands, and choosing what to accept.",
+      "boundary": "Focus on asserting or protecting a personal limit. Use suitable-burdens-and-capacity for matching demands to ability and resources."
+    },
+    {
+      "id": "sincerity-of-speech",
+      "summary": "Speak from genuine conviction and truth rather than performing, flattering, or calculating an image for the audience.",
+      "boundary": "Focus on authenticity and intent. Use clear-and-concise-communication for clarity, and uncomfortable-truth for facing or delivering unwelcome truth."
+    },
+    {
+      "id": "strength-from-god",
+      "summary": "Understand strength, success, authority, and humility through dependence on God's favor, guidance, or power.",
+      "boundary": "Focus on God as the source of strength or success. Use trusting-god-through-uncertainty when the emphasis is confidence in uncertain outcomes."
+    },
+    {
+      "id": "stubbornness-and-condemnation",
+      "summary": "Texts about condemnation, resistance to returning to truth, hardened attitudes, and spiritual consequences.",
+      "boundary": "The group is conceptually mixed, with some texts on confession or maturity. Check actual members closely; do not use it as a general category for disagreement or disapproval."
+    },
+    {
+      "id": "suitable-burdens-and-capacity",
+      "summary": "Match work, pressure, responsibility, and criticism to a person's capacity, preparation, time, and available resources.",
+      "boundary": "Focus on whether a demand is proportionate and actionable. Use setting-boundaries for the person's response to a demand, and perseverance-and-diligence for sustained effort."
+    },
+    {
+      "id": "the-evil-within",
+      "summary": "Notice harmful or deceptive evil that is concealed beneath harmless, attractive, or apparently virtuous appearances.",
+      "boundary": "Focus on hidden danger or deception in a person, claim, or situation. Use flesh-or-spirit for one's own impulses and inner self-command."
+    },
+    {
+      "id": "the-gift-of-talent",
+      "summary": "Recognize aptitude and ability, how talent grows through suitable challenges, and how achievement relates to opportunity and starting conditions.",
+      "boundary": "Focus on capability and fit. Use perseverance-and-diligence for effort and practice, or suitable-burdens-and-capacity for the demands placed on someone."
+    },
+    {
+      "id": "the-good-and-the-bad-servant",
+      "summary": "The conduct and value of a subordinate, assistant, or employee: competence, loyal service, honest judgment, and freedom from empty flattery.",
+      "boundary": "Focus on the person serving and the quality of that service. Use leadership-and-humility for the conduct and responsibilities of the leader."
+    },
+    {
+      "id": "the-people-around-you",
+      "summary": "Judge, choose, and respond to the people and social environments around you, including their influence, character, and compatibility.",
+      "boundary": "The group is varied and includes trust, influence, and social judgments. Use friendship-and-chosen-connection for mutual friendship, and validate borderline fits against actual members."
+    },
+    {
+      "id": "the-power-of-thought",
+      "summary": "The role of thought, belief, imagination, and mental framing in shaping understanding, motivation, and what people create or do.",
+      "boundary": "Focus on thought as a formative force. Use knowledge-and-action for applying knowledge, and understanding-spiritual-reality for spiritual claims about reality."
+    },
+    {
+      "id": "the-strength-of-love-or-weapons",
+      "summary": "Love, sacrifice, and moral resistance can transform or oppose injustice more deeply than intimidation or weapons.",
+      "boundary": "Focus on love as an alternative to force. Use warmth-and-coldness for everyday interpersonal warmth and mercy-and-justice for responses to wrongdoing."
+    },
+    {
+      "id": "the-world-is-cursed",
+      "summary": "The world and its institutions are imperfect and cannot be made wholly righteous by human plans; the texts contrast worldly conditions with spiritual values.",
+      "boundary": "This is a religious and social critique, not a general bucket for political opinions or hardship. Compare each candidate with the group's actual spiritual framing."
+    },
+    {
+      "id": "this-world-or-the-next",
+      "summary": "Weigh present worldly status, wealth, and ambition against spiritual value, eternal life, and the limits of what can be kept.",
+      "boundary": "Focus on the contrast between worldly and eternal priorities. Use fulfillment-in-gods-purpose for meaningful service in the present, and trusting-god-through-uncertainty for trust in outcomes."
+    },
+    {
+      "id": "trusting-god-through-uncertainty",
+      "summary": "Rely on God when plans, justice, safety, or the future are uncertain, while continuing to act faithfully in the present.",
+      "boundary": "Focus on the response of trust. Use gods-ways-and-unexpected-meaning when interpreting why events happen, and strength-from-god when emphasizing divine empowerment."
+    },
+    {
+      "id": "uncomfortable-truth",
+      "summary": "Face, accept, and communicate truth even when it is uncomfortable; honest criticism can support growth while flattery or denial can mislead.",
+      "boundary": "Focus on the truth and how people receive it. Use gentle-and-harsh-words for delivery, or sincerity-of-speech for the speaker's authenticity."
+    },
+    {
+      "id": "uncovering-problems-early",
+      "summary": "Notice risks, warnings, and small or hidden problems early so they can be understood and addressed before their effects grow.",
+      "boundary": "Focus on early detection and timely response. Use addressing-root-causes when the central concern is the underlying cause rather than when the problem is noticed."
+    },
+    {
+      "id": "understanding-before-acting",
+      "summary": "Observe, investigate, clarify facts, consider alternatives, and understand complexity before committing to a decision or action.",
+      "boundary": "Focus on analysis and preparation. Use giving-ideas-time for incubation and uncovering-problems-early for early warnings."
+    },
+    {
+      "id": "understanding-spiritual-reality",
+      "summary": "Reflect on spiritual dimensions of reality, the limits of human or academic knowledge, and how faith can shape understanding of life and time.",
+      "boundary": "This is a small, varied group. Use it for reflection on spiritual knowledge or realities, not simply because a text mentions God."
+    },
+    {
+      "id": "warmth-and-coldness",
+      "summary": "How emotional warmth, affection, openness, and kindness create connection, while coldness or hostility creates distance.",
+      "boundary": "Focus on relational warmth and its effects. Use gentle-and-harsh-words for verbal correction and priority-of-relationships for family obligations."
+    }
+  ]
+}

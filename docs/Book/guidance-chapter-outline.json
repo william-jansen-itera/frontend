@@ -1,0 +1,2938 @@
+{
+  "title": "Giving and receiving guidance and growth",
+  "status": "reference-only chapter proposal; assignments remain provisional",
+  "contentPolicy": "Contains reference IDs and editorial/classification metadata only; full source texts are not copied.",
+  "sources": {
+    "T": {
+      "file": "tweets-latest.json",
+      "entries": 563,
+      "sha256": "4e2250d2ec1d56f29347d0728434c0a30d9508bd81d865bfa2f35b70d315cfff"
+    },
+    "O": {
+      "file": "optegnelser.json",
+      "entries": 856,
+      "sha256": "993fac5213ff0e0136ac7cae82397a2d6847982815a7c1ea65142f72da349761"
+    }
+  },
+  "referenceConvention": "A reference such as T:281 means source T, zero-based sourceIndex 281, not pilot ID T281. References are valid only against the recorded source hashes. Check hashes before resolving indices; stop and reconcile references if a source changes.",
+  "blocks": [
+    {
+      "id": "value",
+      "title": "Why listen?",
+      "scope": "The worth of receiving guidance and learning from another person.",
+      "groups": [],
+      "literaryProposalRefs": [
+        "O:176",
+        "T:52",
+        "T:126",
+        "O:184",
+        "O:800",
+        "O:70",
+        "O:60",
+        "O:835",
+        "O:252",
+        "O:301",
+        "O:854",
+        "T:281",
+        "O:306",
+        "O:773",
+        "O:490",
+        "O:384",
+        "O:817",
+        "T:70",
+        "T:469",
+        "T:518"
+      ],
+      "literarySequenceRefs": [
+        "O:176",
+        "T:52",
+        "T:126",
+        "O:184",
+        "O:800",
+        "O:70",
+        "O:60",
+        "O:835",
+        "O:252",
+        "O:301",
+        "O:854",
+        "T:281",
+        "O:306",
+        "O:773",
+        "O:490",
+        "O:384",
+        "O:817",
+        "T:70",
+        "T:469",
+        "T:518"
+      ]
+    },
+    {
+      "id": "readiness",
+      "title": "Becoming receptive",
+      "scope": "Becoming willing and inwardly available to hear, including humility, vulnerability and openness.",
+      "groups": [],
+      "literaryProposalRefs": [
+        "O:154",
+        "O:95",
+        "O:671",
+        "O:142",
+        "O:256",
+        "O:257",
+        "T:51",
+        "O:7",
+        "T:291",
+        "O:139",
+        "O:102",
+        "O:456",
+        "T:324",
+        "O:657",
+        "O:852",
+        "T:100",
+        "T:546",
+        "T:527",
+        "O:557",
+        "T:484",
+        "T:353",
+        "O:505",
+        "T:57",
+        "O:263",
+        "O:19",
+        "O:25",
+        "O:413",
+        "T:220",
+        "T:309",
+        "T:366",
+        "T:507",
+        "O:823",
+        "O:310",
+        "T:150"
+      ],
+      "literarySequenceRefs": [
+        "O:154",
+        "O:95",
+        "O:671",
+        "O:142",
+        "O:256",
+        "O:257",
+        "T:51",
+        "O:7",
+        "T:291",
+        "O:139",
+        "O:102",
+        "O:456",
+        "T:324",
+        "O:657",
+        "O:852",
+        "T:100",
+        "T:546",
+        "T:527",
+        "O:557",
+        "T:484",
+        "T:353",
+        "O:505",
+        "T:57",
+        "O:263",
+        "O:19",
+        "O:25",
+        "O:413",
+        "T:220",
+        "T:309",
+        "T:366",
+        "T:507",
+        "O:823",
+        "O:310",
+        "T:150"
+      ]
+    },
+    {
+      "id": "discernment",
+      "title": "Learning to discern",
+      "scope": "Recognizing what and whom to trust, and distinguishing wisdom from status, deception or mere compliance.",
+      "groups": [],
+      "literaryProposalRefs": [
+        "O:315",
+        "O:71",
+        "O:206",
+        "T:232",
+        "T:249",
+        "O:116",
+        "T:384",
+        "O:503",
+        "T:21",
+        "T:64",
+        "O:341",
+        "O:424",
+        "O:715",
+        "O:476",
+        "O:451",
+        "O:441",
+        "O:255",
+        "O:265",
+        "O:151",
+        "O:629",
+        "O:446",
+        "O:360",
+        "O:372",
+        "O:508",
+        "O:373",
+        "O:541",
+        "O:563",
+        "O:847",
+        "O:34",
+        "T:499",
+        "T:370",
+        "T:386",
+        "T:426",
+        "O:414",
+        "T:149"
+      ],
+      "literarySequenceRefs": [
+        "O:315",
+        "O:71",
+        "O:206",
+        "T:232",
+        "T:249",
+        "O:116",
+        "T:384",
+        "O:503",
+        "T:21",
+        "T:64",
+        "O:341",
+        "O:424",
+        "O:715",
+        "O:476",
+        "O:451",
+        "O:441",
+        "O:255",
+        "O:265",
+        "O:151",
+        "O:629",
+        "O:446",
+        "O:360",
+        "O:372",
+        "O:508",
+        "O:373",
+        "O:541",
+        "O:563",
+        "O:847",
+        "O:34",
+        "T:499",
+        "T:370",
+        "T:386",
+        "T:426",
+        "O:414",
+        "T:149"
+      ]
+    },
+    {
+      "id": "climate",
+      "title": "Making correction possible",
+      "scope": "How guidance is offered and received between people: care, trust, tone, freedom, timing, encouragement and restraint. Boundaries on pressure belong here rather than in a separate limits section.",
+      "groups": [],
+      "literaryProposalRefs": [
+        "O:377",
+        "T:267",
+        "T:356",
+        "T:373",
+        "O:792",
+        "T:482",
+        "T:15",
+        "T:430",
+        "O:465",
+        "T:29",
+        "T:505",
+        "O:309",
+        "O:449",
+        "O:452",
+        "O:554",
+        "O:815",
+        "T:13",
+        "O:841",
+        "O:308",
+        "O:626",
+        "T:441",
+        "O:117",
+        "T:86",
+        "T:266",
+        "T:168",
+        "T:512",
+        "T:20",
+        "T:30",
+        "O:765",
+        "T:437",
+        "O:623",
+        "O:391",
+        "T:387",
+        "T:137",
+        "O:44",
+        "O:217",
+        "T:351",
+        "T:335",
+        "O:122",
+        "O:322",
+        "O:529",
+        "O:54",
+        "O:39",
+        "O:18",
+        "O:202",
+        "T:102",
+        "O:24",
+        "T:418",
+        "O:141",
+        "O:532",
+        "O:684",
+        "O:849",
+        "O:595",
+        "O:509",
+        "O:523",
+        "O:685",
+        "O:687",
+        "O:118",
+        "T:248",
+        "T:182",
+        "O:478",
+        "O:575",
+        "O:240",
+        "O:709",
+        "O:480",
+        "O:186",
+        "T:549",
+        "O:783",
+        "O:733",
+        "O:153",
+        "O:574",
+        "O:572",
+        "O:439",
+        "O:346",
+        "O:438",
+        "O:52",
+        "O:266",
+        "O:96",
+        "O:512",
+        "O:658",
+        "O:708",
+        "O:344",
+        "T:256",
+        "T:193",
+        "T:562",
+        "O:701"
+      ],
+      "literarySequenceRefs": [
+        "O:377",
+        "T:267",
+        "T:356",
+        "T:373",
+        "O:792",
+        "T:482",
+        "T:15",
+        "T:430",
+        "O:465",
+        "T:29",
+        "T:505",
+        "O:309",
+        "O:449",
+        "O:452",
+        "O:554",
+        "O:815",
+        "T:13",
+        "O:841",
+        "O:308",
+        "O:626",
+        "T:441",
+        "O:117",
+        "T:86",
+        "T:266",
+        "T:168",
+        "T:512",
+        "T:20",
+        "T:30",
+        "O:765",
+        "T:437",
+        "O:623",
+        "O:391",
+        "T:387",
+        "T:137",
+        "O:44",
+        "O:217",
+        "T:351",
+        "T:335",
+        "O:122",
+        "O:322",
+        "O:529",
+        "O:54",
+        "O:39",
+        "O:18",
+        "O:202",
+        "T:102",
+        "O:24",
+        "T:418",
+        "O:141",
+        "O:532",
+        "O:684",
+        "O:849",
+        "O:595",
+        "O:509",
+        "O:523",
+        "O:685",
+        "O:687",
+        "O:118",
+        "T:248",
+        "T:182",
+        "O:478",
+        "O:575",
+        "O:240",
+        "O:709",
+        "O:480",
+        "O:186",
+        "T:549",
+        "O:783",
+        "O:733",
+        "O:153",
+        "O:574",
+        "O:572",
+        "O:439",
+        "O:346",
+        "O:438",
+        "O:52",
+        "O:266",
+        "O:96",
+        "O:512",
+        "O:658",
+        "O:708",
+        "O:344",
+        "T:256",
+        "T:193",
+        "T:562",
+        "O:701"
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "Making it one's own",
+      "scope": "Receiving wisdom is not yet living it. The focus is inward assimilation, independent thought, personal response and the gradual evidence of change in a life. Teaching techniques and supportive conditions belong in climate, not here merely because they help someone develop.",
+      "groups": [],
+      "literaryProposalRefs": [
+        "T:485",
+        "O:119",
+        "T:9",
+        "O:637",
+        "T:212",
+        "T:34",
+        "T:314",
+        "O:736",
+        "T:506",
+        "O:787"
+      ],
+      "literarySequenceRefs": [
+        "T:485",
+        "O:119",
+        "T:9",
+        "O:637",
+        "T:212",
+        "T:34",
+        "T:314",
+        "O:736",
+        "T:506",
+        "O:787"
+      ]
+    }
+  ],
+  "literaryReview": {
+    "groupId": "giving-and-receiving-guidance-and-growth",
+    "status": "proposed",
+    "reservesSourcePieces": false,
+    "chapterRole": "potential-first-thematic-chapter",
+    "chapterPurpose": "A thematic block of wisdom about giving and receiving guidance and growth, potentially the first chapter of the book, not an introduction. The reader should feel the insight as much as understand it; appeal, memorableness, eloquence and lasting resonance matter more than explanatory ease.",
+    "editorialBrief": [
+      "A wisdom chapter or block, not an introduction and not a continuous explanatory argument.",
+      "The reader should feel as much as understand.",
+      "Appeal, memorableness, eloquence, felt recognition and depth worth returning to guide selection.",
+      "Explanatory ease, completeness, explicitness and a practical next step are not requirements or automatic tie-breakers.",
+      "Brevity and obscurity are not merits by themselves; the particular expression must earn the place.",
+      "Thematic belonging still matters. Literary force does not admit unrelated life lessons, hardship-only growth or generic group dynamics.",
+      "Repetition and tension can be valuable when the voice, image or emotional emphasis rewards returning."
+    ],
+    "method": "Texts retain their source references, proposed or held-back decisions, and individual literary reasons. Block placements and sequence remain provisional.",
+    "decisionConvention": {
+      "proposed": "A complete text proposed for this reading, not adoption or reservation.",
+      "heldBack": "Not proposed in this pass for the individual literary or thematic reason recorded; not a new no relevance classification.",
+      "section": "A working thematic placement, not a prescribed psychological stage or final reading order.",
+      "literaryReason": "An editorial judgment about the text, not an objective score or a paraphrase intended to replace the experience of reading it."
+    },
+    "wordCountConvention": "Whitespace-separated source-text tokens; editorial matter is not counted.",
+    "readingNotes": {
+      "T:20": "The horse-safety assertions are unverified authorial claims, not validated handling advice. Literary inclusion concerns the portrait of non-aggressive leadership.",
+      "T:168": "The animal illustration is not proof that words and meaning are dispensable in human teaching.",
+      "T:562": "The explicit exception concerning God's enemies is retained; the text is not an unconditional claim that God never breaks anyone.",
+      "O:554": "Skamros concerns excessive praise; the proposal does not paraphrase it as rejecting all encouragement."
+    },
+    "summary": {
+      "fullTextReviews": 395,
+      "proposed": 185,
+      "heldBack": 210,
+      "sourceWords": 5810,
+      "bySection": {
+        "value": {
+          "pieces": 20,
+          "sourceWords": 469
+        },
+        "readiness": {
+          "pieces": 34,
+          "sourceWords": 1349
+        },
+        "discernment": {
+          "pieces": 35,
+          "sourceWords": 1019
+        },
+        "climate": {
+          "pieces": 86,
+          "sourceWords": 2562
+        },
+        "practice": {
+          "pieces": 10,
+          "sourceWords": 411
+        }
+      }
+    },
+    "sequenceStatus": "Provisional reading order retained for reference; not final.",
+    "assessments": [
+      {
+        "ref": "T:52",
+        "recommendation": "proposed",
+        "literaryReason": "Circling imagination against inexhaustible truth gives the desire to learn an expansive, almost physical feeling. The image can keep unfolding without becoming a lesson plan.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "T:70",
+        "recommendation": "proposed",
+        "literaryReason": "Fear, embarrassment and fascination turn into the excitement of improving. The reader is asked to remember an inadequacy, not merely endorse learning.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "T:84",
+        "recommendation": "held-back",
+        "literaryReason": "The opening offers a generous divine adviser, but the whole turns toward supporting good work. The complete shape belongs more naturally with generosity."
+      },
+      {
+        "ref": "T:119",
+        "recommendation": "held-back",
+        "literaryReason": "The personal promise of becoming better loved is inviting, but the language relies on the promised effect rather than a distinctive image or recognition."
+      },
+      {
+        "ref": "T:124",
+        "recommendation": "held-back",
+        "literaryReason": "The light-bearer image attracts, but money, emptiness and another numbered exercise govern the complete text. Reserve it for purpose or attachment."
+      },
+      {
+        "ref": "T:202",
+        "recommendation": "held-back",
+        "literaryReason": "The spiritual gravity is real, but suffering and consequences themselves teach the lesson. Literary intensity does not erase the boundary against hardship-only growth."
+      },
+      {
+        "ref": "T:281",
+        "recommendation": "proposed",
+        "literaryReason": "The two buckets make refusing advice bodily, comic and unpleasant at once. Its earthy shock earns a place independently of explanatory usefulness.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "T:416",
+        "recommendation": "held-back",
+        "literaryReason": "The anxious performance is recognisable, but the language resolves into efficiency counsel. Its complete voice is less lingering than the selected encounters with learning."
+      },
+      {
+        "ref": "T:428",
+        "recommendation": "held-back",
+        "literaryReason": "The egalitarian address is spirited, but the claim that reading the author grows intelligence supplies most of the force. It offers little felt discovery beyond that promise."
+      },
+      {
+        "ref": "T:469",
+        "recommendation": "proposed",
+        "literaryReason": "The mentor cries before the titles matter. Bravery, separation and the pupil acting alone give the whole sporting scene emotional life.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:36",
+        "recommendation": "held-back",
+        "literaryReason": "Insight awakening interest belongs to the subject, but this sentence remains a functional condition of leadership. O:626 gives the guide a warmer living presence."
+      },
+      {
+        "ref": "O:60",
+        "recommendation": "proposed",
+        "literaryReason": "Horses become bearers of a wisdom passed between generations. The small sentence gives learning an inheritance and an unexpected teacher.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:70",
+        "recommendation": "proposed",
+        "literaryReason": "Experience and judgment acquire weight through a compact worldly valuation. Worth is not price: its plain assurance can echo against the free, unknown teacher in O:206.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:97",
+        "recommendation": "held-back",
+        "literaryReason": "The neglected child is a serious subject, but the statement culminates in social attainment rather than a singularly felt learning encounter."
+      },
+      {
+        "ref": "O:176",
+        "recommendation": "proposed",
+        "literaryReason": "The sharpening blades make mutual learning tactile in very few words. The image carries both friction and benefit without explaining either away.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:184",
+        "recommendation": "proposed",
+        "literaryReason": "The small-versus-large paradox invites a return to the compression and cost of understanding. Its suggestiveness is a reason to keep it, not to demand an explanation.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:207",
+        "recommendation": "held-back",
+        "literaryReason": "The opinionated fool fits the subject, but the sentence is mainly a generalized rebuke. More distinctive voices elsewhere give false wisdom an individual contour."
+      },
+      {
+        "ref": "O:243",
+        "recommendation": "held-back",
+        "literaryReason": "The learning clause fits, but choosing a social circle is the whole text's center. Keep the boundary against turning this chapter into company management."
+      },
+      {
+        "ref": "O:245",
+        "recommendation": "held-back",
+        "literaryReason": "Shared experience earning respect is sound, but the wording chiefly reports a credibility effect. It has less lingering character than O:252 or T:232."
+      },
+      {
+        "ref": "O:252",
+        "recommendation": "proposed",
+        "literaryReason": "The seemingly wisest person may simply remember many mistakes. The reversal gives fallibility a human face and changes how the reader looks at experience.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:301",
+        "recommendation": "proposed",
+        "literaryReason": "Knowing the destination versus having only another person's words makes secondhand understanding spatial. The distance remains for the reader to contemplate.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:306",
+        "recommendation": "proposed",
+        "literaryReason": "The spare contrast makes uncomfortable upbringing and harder experience answer each other. It retains a stern parental register beside T:281's rough comedy.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:322",
+        "recommendation": "proposed",
+        "literaryReason": "Love turns from pleasant compliance into demanding correction. Its severity belongs as a distinct voice beside tenderness, not as a procedure that must first be softened.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:345",
+        "recommendation": "held-back",
+        "literaryReason": "The educational aim is valuable, but the complete formulation is primarily a competence statement. Its utility alone does not give it priority in a wisdom chapter."
+      },
+      {
+        "ref": "O:366",
+        "recommendation": "held-back",
+        "literaryReason": "The last sentence has sadness, but the full wording remains a general account of educational deficit. T:309 gives delayed receptivity a more personal urgency."
+      },
+      {
+        "ref": "O:384",
+        "recommendation": "proposed",
+        "literaryReason": "The dry second sentence reverses the animal comparison into a possibility of learning. Wit gives the little observation its staying power.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:454",
+        "recommendation": "held-back",
+        "literaryReason": "The generous sentiment belongs, but edifying company stays abstract. O:176 gives mutual influence a blade and O:490 gives honesty a friendship."
+      },
+      {
+        "ref": "O:490",
+        "recommendation": "proposed",
+        "literaryReason": "The friend willing to risk disagreement feels more valuable than the easy flatterer. Affection and the cost of honesty are held together.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:773",
+        "recommendation": "proposed",
+        "literaryReason": "The sooner/smaller cadence makes a warning feel timely rather than merely critical. Its compact sense of consequences gives practical wisdom a firm voice.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:800",
+        "recommendation": "proposed",
+        "literaryReason": "Receiving advice is equated with possessing wisdom. That small reversal lets another person's understanding feel immediately available without pretending it is already one's own.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:801",
+        "recommendation": "held-back",
+        "literaryReason": "The benefit is clear, but saving time and energy is expressed in an efficiency register. O:800 and O:184 carry borrowed understanding with more aphoristic pressure."
+      },
+      {
+        "ref": "O:816",
+        "recommendation": "held-back",
+        "literaryReason": "Knowledge accumulating upon knowledge belongs, but the sentence remains a general learning proposition. O:815 gives the same neighborhood a felt limit of curiosity."
+      },
+      {
+        "ref": "O:817",
+        "recommendation": "proposed",
+        "literaryReason": "New knowledge awakens the wish to use it. The small ignition makes learning feel alive rather than stored away.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "O:854",
+        "recommendation": "proposed",
+        "literaryReason": "The balanced unpleasant/right and easy/misleading alternatives give the sentence a stern, memorable poise. It need not become a longer explanation to earn its place.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "T:9",
+        "recommendation": "proposed",
+        "literaryReason": "The direct question about one's actual life cuts through a comforting religious self-image. Self-examination becomes personal rather than an abstract virtue.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "T:51",
+        "recommendation": "proposed",
+        "literaryReason": "The shadow overtaking its master makes a maintained persona frighteningly alive. The final question brings the reader back to an unperformed inner voice.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:57",
+        "recommendation": "proposed",
+        "literaryReason": "Locking oneself out of grace gives denial a door and a cost. The movement toward a fresh self-view can be felt as release.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:101",
+        "recommendation": "held-back",
+        "literaryReason": "The relationship belongs to the subject, but the generalized account remains explanatory. T:267 stages vulnerability and response rather than reporting a category of people."
+      },
+      {
+        "ref": "T:150",
+        "recommendation": "proposed",
+        "literaryReason": "The repeated no-one and the unexpected yet create room for mercy after disillusionment. The open arms give returning to guidance emotional warmth.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:194",
+        "recommendation": "held-back",
+        "literaryReason": "The diagnosis of retaliatory criticism is forceful, but the complete voice classifies a type rather than leaving a distinctive image or felt encounter."
+      },
+      {
+        "ref": "T:220",
+        "recommendation": "proposed",
+        "literaryReason": "The touch-of-death image makes recognition of serious error visceral. Discomfort, injured pride and renewed possibility move through the whole text.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:291",
+        "recommendation": "proposed",
+        "literaryReason": "The bright young person peaking too early is a recognizable, painful figure. Status becomes a possible obstacle to receiving wisdom rather than an achievement to admire.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:309",
+        "recommendation": "proposed",
+        "literaryReason": "Feeling stuck, finding motivation and fearing lateness give receptivity an existential urgency. The broad prediction is part of the aphoristic voice, not grounds to discard its emotional force.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:353",
+        "recommendation": "proposed",
+        "literaryReason": "Humility touches the lowest standards without becoming self-destruction. The hurt-to-movement turn lets the reader feel a usable honesty.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:366",
+        "recommendation": "proposed",
+        "literaryReason": "Insight has only the room available in the heart. That inward space makes patience with one's capacity more than a rule about learning pace.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:423",
+        "recommendation": "held-back",
+        "literaryReason": "The hopeful message fits, but its therapeutic wording is comparatively general. T:70 makes fear and fascination personally present."
+      },
+      {
+        "ref": "T:507",
+        "recommendation": "proposed",
+        "literaryReason": "The trembling voice puts truth in the body. The permission to lose composure is moving precisely because confidence is not made the test of worth.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:528",
+        "recommendation": "held-back",
+        "literaryReason": "God not growing old is an attractive turn, but the complete treatment of accomplished men remains largely explanatory. Reserve this aging-and-renewal variation."
+      },
+      {
+        "ref": "T:546",
+        "recommendation": "proposed",
+        "literaryReason": "Wisdom arrives first and stays close when welcomed. Personification turns insight from a product into a quietly intimate encounter.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:7",
+        "recommendation": "proposed",
+        "literaryReason": "The head turned away in silence makes refusal visible. The sentence leaves an image of truth being received without a spoken answer.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:19",
+        "recommendation": "proposed",
+        "literaryReason": "The gift rests on not taking criticism too close to the heart. Its lightness deserves to stand beside, not be replaced by, the courageous facing in O:25.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:25",
+        "recommendation": "proposed",
+        "literaryReason": "The gift of criticism demands strength to face truth. The familiar image gains a different emotional emphasis from O:19, so both versions remain worthwhile.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:95",
+        "recommendation": "proposed",
+        "literaryReason": "The recurring first-person discovery of foolishness has a modest, almost comic rhythm. The writer is implicated along with the reader.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:102",
+        "recommendation": "proposed",
+        "literaryReason": "Remembered trust in a father becomes a devotional how-much-more turn. The childhood relation gives faith in guidance an affectionate texture.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:126",
+        "recommendation": "held-back",
+        "literaryReason": "An almost verbatim alternative to O:142. The chosen version has the more settled cadence; preserving originals does not require placing both near-identical texts here."
+      },
+      {
+        "ref": "O:139",
+        "recommendation": "proposed",
+        "literaryReason": "The nearly bare claim leaves the reader within the uncertainty of not knowing everything. Compression itself carries the weight of necessary trust.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:142",
+        "recommendation": "proposed",
+        "literaryReason": "The most interesting part of one's story may be what one cannot see. Its open ending gives self-knowledge an unfinished edge.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:154",
+        "recommendation": "proposed",
+        "literaryReason": "Listening is tied to the recognition of personal limits in one measured sentence. The quiet self-implication matters more than a demonstration of the mechanism.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:212",
+        "recommendation": "held-back",
+        "literaryReason": "The possibility of mistaken assumptions fits, but the wording remains a general reminder. O:95 and O:142 give that uncertainty a more individual emotional shape."
+      },
+      {
+        "ref": "O:225",
+        "recommendation": "held-back",
+        "literaryReason": "The vulnerable movement toward knowledge is relevant, but the sentence mostly describes that movement. T:70 and T:220 give it a more particular felt life."
+      },
+      {
+        "ref": "O:256",
+        "recommendation": "proposed",
+        "literaryReason": "The wanted message quietly replaces the spoken one. The short reversal can return in the reader's memory during an actual conversation.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:257",
+        "recommendation": "proposed",
+        "literaryReason": "Remembered sight displaces the present. Its echo of O:256 extends the disturbance from hearing to seeing rather than merely repeating the words.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:263",
+        "recommendation": "proposed",
+        "literaryReason": "The accumulating imperatives make acknowledgment of fault sound courageous rather than merely shameful. The final equality of insight preserves dignity across different pasts.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:321",
+        "recommendation": "held-back",
+        "literaryReason": "The admonition to keep quiet has force, but little distinctive imagery or afterlife. T:507 makes vulnerability and speaking more memorably coexist."
+      },
+      {
+        "ref": "O:341",
+        "recommendation": "proposed",
+        "literaryReason": "Counting agreement becomes a subtle departure from truth. The clean opposition gives the wish to belong a small, uncomfortable mirror.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:364",
+        "recommendation": "held-back",
+        "literaryReason": "A sensible practical reminder, but its familiar instruction has less literary singularity than T:281's anticipation or T:507's vulnerable voice."
+      },
+      {
+        "ref": "O:368",
+        "recommendation": "held-back",
+        "literaryReason": "The full counsel is occupied with speaking safely and preserving standing. Its social calculation has less felt openness than the proposed voices of uncertainty."
+      },
+      {
+        "ref": "O:369",
+        "recommendation": "held-back",
+        "literaryReason": "The promise to the sincere seeker is kind, but stays general in wording. O:657 gives listening to the divine a more palpable image."
+      },
+      {
+        "ref": "O:413",
+        "recommendation": "proposed",
+        "literaryReason": "The wounded-heart image makes the cost of truth visceral. Its stark biblical register earns a place alongside the gentler invitations rather than needing to become an explanation.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:426",
+        "recommendation": "held-back",
+        "literaryReason": "The welcome after disillusionment is moving, but much of the full passage predicts life disasters. T:309 concentrates delayed receptivity into a more distinctive voice."
+      },
+      {
+        "ref": "O:456",
+        "recommendation": "proposed",
+        "literaryReason": "The second sentence releases the plan praised by the first. The small devotional reversal gives flexibility a memorable act of surrender.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:505",
+        "recommendation": "proposed",
+        "literaryReason": "Specific understanding is set against shapeless shame. The turn toward mercy lets recognition feel like a beginning rather than a diminished self.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:530",
+        "recommendation": "held-back",
+        "literaryReason": "The moral reversal fits, but T:57's self-locked grace and O:263's accumulating imperatives give acknowledgment more singular emotional forms."
+      },
+      {
+        "ref": "O:536",
+        "recommendation": "held-back",
+        "literaryReason": "Returning to rejected upbringing has emotional possibilities, but the full sentence centers ancestry and inherited fate. Reserve it for a heritage block."
+      },
+      {
+        "ref": "O:643",
+        "recommendation": "held-back",
+        "literaryReason": "The passage is chiefly a declaration about salvation and judgment. Its learning phrase does not make the whole belong to this particular wisdom chapter."
+      },
+      {
+        "ref": "O:657",
+        "recommendation": "proposed",
+        "literaryReason": "God becomes a following wind for the listening person. The image gives receptivity a bodily ease without making the insight exhaustible.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:671",
+        "recommendation": "proposed",
+        "literaryReason": "The inspired writer still finds himself ignorant. The personal admission and final wonder keep the guide visibly within the condition of a learner.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:678",
+        "recommendation": "held-back",
+        "literaryReason": "Delayed understanding belongs, but the instruction not to reveal incomprehension dominates the voice. The wording has less resonance than the selected waiting-and-insight images."
+      },
+      {
+        "ref": "O:700",
+        "recommendation": "held-back",
+        "literaryReason": "The meaning of events beyond personal desire is a wider life subject. Keep thematic boundaries even when the thought is contemplative."
+      },
+      {
+        "ref": "O:725",
+        "recommendation": "held-back",
+        "literaryReason": "Transferable confidence is helpful, but this remains a general psychological observation. The new proposal does not retain it merely to complete an explanatory account of readiness."
+      },
+      {
+        "ref": "O:738",
+        "recommendation": "held-back",
+        "literaryReason": "Desire and prerequisites define readiness neatly, but the definition alone offers little distinctive literary pressure. It need not remain as structural scaffolding."
+      },
+      {
+        "ref": "O:749",
+        "recommendation": "held-back",
+        "literaryReason": "The complete voice is practical counsel about experience in a field. It carries less felt individuality than the selected portraits of changed understanding."
+      },
+      {
+        "ref": "O:768",
+        "recommendation": "held-back",
+        "literaryReason": "Asking for objections is sound, but the sentence is a decision checklist rather than a particularly memorable encounter with doubt."
+      },
+      {
+        "ref": "O:819",
+        "recommendation": "held-back",
+        "literaryReason": "The viewpoint is recruiting a talented person. Neither that framing nor the wording gives it a sufficiently particular place in this selection."
+      },
+      {
+        "ref": "O:823",
+        "recommendation": "proposed",
+        "literaryReason": "Why and how displace who wins. The change in curiosity gives the learner an inward direction without requiring a course of instruction.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:839",
+        "recommendation": "held-back",
+        "literaryReason": "The longer contrast fits, but its turn toward provoking anger changes the emotional center. O:19 and O:25 preserve two quieter, concentrated gift formulations."
+      },
+      {
+        "ref": "O:852",
+        "recommendation": "proposed",
+        "literaryReason": "The invitation to many explanations leaves room for wonder. Its devotional simplicity is an opening, not an account that must be completed for the reader.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:35",
+        "recommendation": "held-back",
+        "literaryReason": "The false-success adviser is sharp, but the full unit moves into employee scapegoating. Keep the complete text for a broader deception block rather than extracting the attractive opening."
+      },
+      {
+        "ref": "T:43",
+        "recommendation": "held-back",
+        "literaryReason": "Collective self-affirmation is the whole subject. Literary selection is not permission to reopen generic group dynamics as individual guidance."
+      },
+      {
+        "ref": "T:121",
+        "recommendation": "held-back",
+        "literaryReason": "The press, consensus and rebellion govern the complete argument. Its natural block concerns public belief rather than this interpersonal theme."
+      },
+      {
+        "ref": "T:143",
+        "recommendation": "held-back",
+        "literaryReason": "The whole meditation chiefly offers an interpretation of success and a benevolent world. Its reach is broader than giving or receiving guidance."
+      },
+      {
+        "ref": "T:188",
+        "recommendation": "held-back",
+        "literaryReason": "Independent advice fits, but the leader-or-tribe dichotomy remains generalized. T:384 gives performed authority a more distinctive ironic movement."
+      },
+      {
+        "ref": "T:232",
+        "recommendation": "proposed",
+        "literaryReason": "A town is lost while the poor wise person goes unheard. The little parable makes the cost of status-based listening vivid and sad.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:249",
+        "recommendation": "proposed",
+        "literaryReason": "The opening reverses the expected relation between money and worthwhile advice. Scarcity becomes an unexpected teacher of judgment in an earthy, conversational voice.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:384",
+        "recommendation": "proposed",
+        "literaryReason": "Portraying success creates success, which then warrants attention. The circular machinery gives the warning about apparent authority a wry, memorable shape.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:427",
+        "recommendation": "held-back",
+        "literaryReason": "The main contrast concerns personal and divine standards, not the reception of counsel. Reserve the complete thought for a standards or self-worth block."
+      },
+      {
+        "ref": "T:487",
+        "recommendation": "held-back",
+        "literaryReason": "Selling dreams by moving lips has bite, but the catalogue of schemes makes consumer deception the whole text's center. T:384 is the more concentrated authority image here."
+      },
+      {
+        "ref": "O:34",
+        "recommendation": "proposed",
+        "literaryReason": "Betrayal hurts differently when the betrayer was entrusted to guide. That moral weight is felt before it needs explaining.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:71",
+        "recommendation": "proposed",
+        "literaryReason": "The impossible abundance of good advice ends in the bleak comic nothing. Its categorical edge is part of the memorable wisdom voice, not a defect of brevity.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:101",
+        "recommendation": "held-back",
+        "literaryReason": "Motive-driven opinion belongs, but the language stays a generalized suspicion. The selected speech-and-appearance pieces leave more particular impressions."
+      },
+      {
+        "ref": "O:116",
+        "recommendation": "proposed",
+        "literaryReason": "Long survival in ineptitude does not make a master. Dry, recognizable irony makes apparent expertise newly questionable.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:200",
+        "recommendation": "held-back",
+        "literaryReason": "The boundary is blunt, but offers little surprise or lingering image. O:71's paradox and O:315's eager ears give selectivity more life."
+      },
+      {
+        "ref": "O:206",
+        "recommendation": "proposed",
+        "literaryReason": "Free advice and an unknown teacher overturn two familiar measures of worth. The parallel clauses have their own portable authority.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:211",
+        "recommendation": "held-back",
+        "literaryReason": "The boundary is worthwhile, but the complete language is largely an attention-management instruction. It no longer outranks O:71 merely by explaining selectivity more fully."
+      },
+      {
+        "ref": "O:227",
+        "recommendation": "held-back",
+        "literaryReason": "The useful-time criterion fits, but its formulation stays functional. No explanatory gap requires filling this slot in a wisdom chapter."
+      },
+      {
+        "ref": "O:255",
+        "recommendation": "proposed",
+        "literaryReason": "Desire is allowed to take the word and becomes a misleading speaker. The personification gives compromised guidance an inward source.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:281",
+        "recommendation": "held-back",
+        "literaryReason": "The binary joke is neat, but mainly names a distinction. O:116's long-lived bungler gives counterfeit mastery a more recognizable sting."
+      },
+      {
+        "ref": "O:315",
+        "recommendation": "proposed",
+        "literaryReason": "Resistance to abuse suddenly becomes all ears for truth. The bodily expression makes selective openness energetic rather than merely defensive.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:320",
+        "recommendation": "held-back",
+        "literaryReason": "The contrast between illusion and reality fits, but the sentence is largely abstract assertion. T:52 gives that territory a more lasting image."
+      },
+      {
+        "ref": "O:340",
+        "recommendation": "held-back",
+        "literaryReason": "The full wording mostly specifies a workplace checking tactic. Its practical utility is not enough to outweigh the more compact, personally felt judgment in O:847."
+      },
+      {
+        "ref": "O:360",
+        "recommendation": "proposed",
+        "literaryReason": "Truth and its hostile use are split in a sharp, unsettling sentence. The compressed enemy formulation has a force that a fuller explanation cannot substitute for.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:372",
+        "recommendation": "proposed",
+        "literaryReason": "A truth is made to commit a lie. The paradox gives malicious correction a memorable moral twist and can answer O:360 without replacing it.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:414",
+        "recommendation": "proposed",
+        "literaryReason": "A familiar saying about the devil in details turns toward divine illumination. The reversal gives attention and misdirection a playful spiritual double image.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:415",
+        "recommendation": "held-back",
+        "literaryReason": "A sound limit on correction, but expressed as a plain epistemic instruction. It need not remain because the earlier proposal used it as a procedural foundation."
+      },
+      {
+        "ref": "O:424",
+        "recommendation": "proposed",
+        "literaryReason": "Doing correctly by chance and being able to explain divide expertise in two. The small turn leaves the reader testing apparent understanding.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:441",
+        "recommendation": "proposed",
+        "literaryReason": "Right sounding true and false sounding right cross through the sentence. Its verbal craft makes the distinction between polish and truth memorable.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:446",
+        "recommendation": "proposed",
+        "literaryReason": "Listening to both kinds of criticism while inwardly accepting only one creates a poised, worldly voice. Motive and message become a felt act of discrimination.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:451",
+        "recommendation": "proposed",
+        "literaryReason": "The fool becomes an expert precisely in speaking without knowledge. The dry reversal gives ignorance a recognizable performance.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:458",
+        "recommendation": "held-back",
+        "literaryReason": "The warning about fantasy-selling belongs, but the wording is a general distrust instruction. It has less individual resonance than the chosen portraits of false authority."
+      },
+      {
+        "ref": "O:476",
+        "recommendation": "proposed",
+        "literaryReason": "Correct words and actual ability are pulled apart in one compact observation. It can echo O:424 from the other side without becoming redundant explanation.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:503",
+        "recommendation": "proposed",
+        "literaryReason": "No one owns truth exclusively. The measured, equal-footing declaration counters the surrounding ranks and masters with a firm ethical voice.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:508",
+        "recommendation": "proposed",
+        "literaryReason": "The small hatch and small attack with large consequences give distortion a physical scale. Its menace makes careful listening emotionally consequential.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:524",
+        "recommendation": "held-back",
+        "literaryReason": "The wind-blown follower is apt, but the whole chiefly characterizes a pleasure-loving leader. The selected portraits have a more singular voice than this general warning."
+      },
+      {
+        "ref": "O:541",
+        "recommendation": "proposed",
+        "literaryReason": "The novice can hear a vague unease before knowing what it means. The sentence gives dignity to half-formed apprehension rather than requiring immediate articulation.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:563",
+        "recommendation": "proposed",
+        "literaryReason": "Being loved enough to be contradicted is set against someone sparing themselves trouble. The emotional cost differs from O:490's valuation of the friend, so both can resonate.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:591",
+        "recommendation": "held-back",
+        "literaryReason": "Consulting feelings is evocative, but the complete piece concerns emotional self-regulation. Reserve that wisdom for its own block rather than enlarging this theme through metaphor alone."
+      },
+      {
+        "ref": "O:629",
+        "recommendation": "proposed",
+        "literaryReason": "Truth inside an effective deception is a small, disquieting paradox. Its spareness leaves the reader with something to recognize later.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:714",
+        "recommendation": "held-back",
+        "literaryReason": "A near-verbatim alternative to O:476. The chosen version supplies the same verbal turn without placing two almost identical formulations in this reading."
+      },
+      {
+        "ref": "O:736",
+        "recommendation": "proposed",
+        "literaryReason": "The earlier piece of work becomes a mirror of learning. The reader can supply a private example and feel the distance traveled.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "O:780",
+        "recommendation": "held-back",
+        "literaryReason": "The argument for revisiting habits is useful, but its complete phrasing stays in work-method explanation. It is not retained merely to round out a method of inquiry."
+      },
+      {
+        "ref": "O:781",
+        "recommendation": "held-back",
+        "literaryReason": "The burden-of-proof reversal is provocative, but centers organizational change. Its force belongs more naturally in a block about convention and reform."
+      },
+      {
+        "ref": "O:829",
+        "recommendation": "held-back",
+        "literaryReason": "A sensible account of simplifying problems, but the language is mostly methodological. The new chapter does not need an explanatory problem-solving scaffold."
+      },
+      {
+        "ref": "O:847",
+        "recommendation": "proposed",
+        "literaryReason": "The well-placed no gives the learner a spine. Respect is unexpectedly joined to refusal rather than mere compliance.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:15",
+        "recommendation": "proposed",
+        "literaryReason": "The child depends on the adult's emotional signal for safety. Petty irritation suddenly feels large through remembered vulnerability, not through a lesson in parental technique.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:29",
+        "recommendation": "proposed",
+        "literaryReason": "The deeper storms beneath a small reported problem make listening an act of imaginative care. The scale of another person's fear becomes palpable.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:30",
+        "recommendation": "proposed",
+        "literaryReason": "The role model turns into an adversary by not seeing who the learner has become. Recognition and its absence acquire a painful relational shape.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:83",
+        "recommendation": "held-back",
+        "literaryReason": "Admiration and pride are emotionally important, but the whole remains a generalized account of gendered confidence. Other pieces stage the encounter more singularly."
+      },
+      {
+        "ref": "T:86",
+        "recommendation": "proposed",
+        "literaryReason": "The mare's fierce strength and chosen sweetness give trusted leadership a living body. Power remains present in docility rather than being explained away.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:102",
+        "recommendation": "proposed",
+        "literaryReason": "A humbling truth already hurts. The refusal to add arrogance or judgment feels humane because the exposed person remains in view.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:137",
+        "recommendation": "proposed",
+        "literaryReason": "Bowed head and tears give way to reassurance and warmth toward friends. Its devotional movement is felt before it becomes any general principle.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:182",
+        "recommendation": "proposed",
+        "literaryReason": "Insecurity and retaliation form a recognisable painful loop. The gentle alternative has warmth because it addresses a person, not simply a behavior to suppress.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:248",
+        "recommendation": "proposed",
+        "literaryReason": "Losing affection despite wishing someone well is the uncomfortable recognition. The text earns its place through that paradox without having to prescribe a technique.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:311",
+        "recommendation": "held-back",
+        "literaryReason": "The boundary-and-composure checklist remains useful, but the voice is primarily managerial. T:102 and O:709 make the experience and memory of treatment more deeply felt."
+      },
+      {
+        "ref": "T:330",
+        "recommendation": "held-back",
+        "literaryReason": "The affinity-and-obedience relation fits, but the complete text mainly declares a salvation doctrine. T:351 gives the relationship a more intimate emotional movement."
+      },
+      {
+        "ref": "T:333",
+        "recommendation": "held-back",
+        "literaryReason": "Love as both end and beginning is attractive, but the preliminary exception interrupts its strongest cadence. Reserve the whole rather than lift the later lines."
+      },
+      {
+        "ref": "T:351",
+        "recommendation": "proposed",
+        "literaryReason": "Grace becomes a gentle invitation to friendship. The quiet free-will ending lets care and non-possession remain together.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:363",
+        "recommendation": "held-back",
+        "literaryReason": "A fair response from the leader matters, but the wording is chiefly a duty statement. It no longer needs a slot merely to complete the account of good practice."
+      },
+      {
+        "ref": "T:390",
+        "recommendation": "held-back",
+        "literaryReason": "The compact threat has less contemplative reach than the chosen encounters with dignity. Do not silently recast the author's assertion as a critical example of its opposite."
+      },
+      {
+        "ref": "T:418",
+        "recommendation": "proposed",
+        "literaryReason": "Humor and a neutral tone offer lightness where a speaker might add emotional weight. Its own unaggressive manner carries part of the wisdom.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:430",
+        "recommendation": "proposed",
+        "literaryReason": "Present, accepted and loved place a person before the demand. The triad has an emotional generosity beyond its practical claim about expectations.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:441",
+        "recommendation": "proposed",
+        "literaryReason": "Walks, baked goods, conversations and eager children make shared curiosity inhabitable. Learning feels like a loved day rather than a program.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:482",
+        "recommendation": "proposed",
+        "literaryReason": "The vulnerable person is held between a leader's ability to finish him and the duty to add to his life. Compassion and power make a charged contrast.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:18",
+        "recommendation": "proposed",
+        "literaryReason": "The corrector's softness helps produce harsh reprimands. The reversal turns the criticism back toward the speaker with a small, uncomfortable wit.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:24",
+        "recommendation": "proposed",
+        "literaryReason": "The question lets sweetness and cheerfulness challenge confrontation. Its affectionate directness earns a separate echo beside T:418's humor.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:37",
+        "recommendation": "held-back",
+        "literaryReason": "Trust and gratitude belong, but the full formulation reads chiefly as managerial counsel. T:30 makes acknowledgment feel like the recognition of a changing person."
+      },
+      {
+        "ref": "O:38",
+        "recommendation": "held-back",
+        "literaryReason": "The language of precision and preventing escape is functional command counsel. It does not leave a comparably distinctive emotional or verbal afterimage."
+      },
+      {
+        "ref": "O:45",
+        "recommendation": "held-back",
+        "literaryReason": "The high/low balance is neat, but rank categories dominate the diction. O:39 gives dignity more immediate human stakes."
+      },
+      {
+        "ref": "O:81",
+        "recommendation": "held-back",
+        "literaryReason": "The animal-tamer opening is strong, but the complete passage becomes an explanatory account of authoritarian organizations. Preserve the individual-guidance boundary."
+      },
+      {
+        "ref": "O:117",
+        "recommendation": "proposed",
+        "literaryReason": "The animal reflects the handler's self-trust back to them. That living mirror makes the guide's inward hesitation suddenly visible.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:118",
+        "recommendation": "proposed",
+        "literaryReason": "The quiet sentence places its weight on being under pressure. Trust is made precisely where a calm voice becomes difficult.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:122",
+        "recommendation": "proposed",
+        "literaryReason": "Teaching and love stand against mockery and attack in opposing spiritual figures. The contrast makes a guide's manner morally vivid rather than merely pleasant.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:141",
+        "recommendation": "proposed",
+        "literaryReason": "Weight on a mild word is opposed to flinging coarse ones. The force is in the verbs and in strength being separated from verbal roughness.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:143",
+        "recommendation": "held-back",
+        "literaryReason": "The messenger deserves fair treatment, but the balanced reward-and-punishment formulation remains more institutional than personally resonant."
+      },
+      {
+        "ref": "O:186",
+        "recommendation": "proposed",
+        "literaryReason": "A good idea can lose its worth through being imposed. The small sentence leaves the reader with the remembered pressure of another person's certainty.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:202",
+        "recommendation": "proposed",
+        "literaryReason": "The speaker risks holding words in or speaking them too harshly. Burning inside and incurring guilt give correction a double emotional cost.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:216",
+        "recommendation": "held-back",
+        "literaryReason": "The drowning voice of truth is vivid, but most of the whole stays with circle-wide reinforcement. Reserve it for social milieu; O:490 and O:563 keep the personal encounter here."
+      },
+      {
+        "ref": "O:217",
+        "recommendation": "proposed",
+        "literaryReason": "The short turn from condemnation to return gives guidance a restorative spiritual purpose. Its restraint makes the mercy audible.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:228",
+        "recommendation": "held-back",
+        "literaryReason": "The tolerance is worthwhile, but the wording largely generalizes about inevitable mistakes. O:391 brings a particular remembering self into that same emotional territory."
+      },
+      {
+        "ref": "O:284",
+        "recommendation": "held-back",
+        "literaryReason": "Its force is chiefly tactical advantage over resistance, with less emotional or contemplative reach than the chosen encounters. Do not rewrite the assertion into a criticism it does not itself make."
+      },
+      {
+        "ref": "O:308",
+        "recommendation": "proposed",
+        "literaryReason": "A young person must first be met in the eyes. The face-to-face obligation gives discipline a human gravity without a longer explanatory framework.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:377",
+        "recommendation": "proposed",
+        "literaryReason": "One's own precious child becomes the measure of speaking to another person. The tenderness is the wisdom, not decoration around an instruction.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:391",
+        "recommendation": "proposed",
+        "literaryReason": "Remembered foolishness and received gentleness make patience personal. The guide's own past remains beside the person still learning.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:398",
+        "recommendation": "held-back",
+        "literaryReason": "Accuracy in praise matters, but the sentence mainly regulates approval. It has less independent literary force than the living encouragement in O:765."
+      },
+      {
+        "ref": "O:417",
+        "recommendation": "held-back",
+        "literaryReason": "Firm kindness fits, but the closing concern is being known as a sweet and wise person. O:308 and O:377 make the encounter itself more present."
+      },
+      {
+        "ref": "O:422",
+        "recommendation": "held-back",
+        "literaryReason": "The discretion is considerate, but the wording walks through a verification procedure. It is not retained solely because it improves the explanatory method."
+      },
+      {
+        "ref": "O:449",
+        "recommendation": "proposed",
+        "literaryReason": "Love must carry the weight of necessary guidance. The brief balancing image lets the relationship feel burdened and sustaining at once.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:452",
+        "recommendation": "proposed",
+        "literaryReason": "The person and the result are separated without abandoning either. The possibility of doing the work again does not require withdrawing love.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:478",
+        "recommendation": "proposed",
+        "literaryReason": "The surge of first disagreement subsides into a short last sentence. Its brevity lets the reader feel the passage of an initial reaction.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:527",
+        "recommendation": "held-back",
+        "literaryReason": "Comfort before persuasion fits loosely, but the language remains general winning-over counsel. O:377 gives receptivity a more particular emotional form."
+      },
+      {
+        "ref": "O:529",
+        "recommendation": "proposed",
+        "literaryReason": "Forgiveness and insistence are held in a bare, balanced conjunction. The sentence does not resolve their difficulty for the reader.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:532",
+        "recommendation": "proposed",
+        "literaryReason": "The small provocation and the smile meet the bombastic accusation. Scale and facial expression make the difference almost visible.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:542",
+        "recommendation": "held-back",
+        "literaryReason": "The whole is absorbed in managing reputation while handling faults. Its complexity serves professional self-presentation rather than a felt guiding encounter."
+      },
+      {
+        "ref": "O:554",
+        "recommendation": "proposed",
+        "literaryReason": "The hesitation between scolding and excessive praise ends in the child's need to be understood. Its small reversal is both tender and sharp.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:556",
+        "recommendation": "held-back",
+        "literaryReason": "The ending centers what remains owed after friendly correction. The transactional register does not add enough literary singularity to the gentleness cluster."
+      },
+      {
+        "ref": "O:572",
+        "recommendation": "proposed",
+        "literaryReason": "The sentence makes insistence seem needlessly heavy when truth is evident. Its own restraint helps enact the restraint it names.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:586",
+        "recommendation": "held-back",
+        "literaryReason": "Conflict outgrowing its issue is recognizable, but most of the wording specifies an intervention. O:709 leaves the emotional aftermath with greater staying power."
+      },
+      {
+        "ref": "O:595",
+        "recommendation": "proposed",
+        "literaryReason": "Care joined to knowing someone's circumstances disarms them. The gentle martial image earns a place on its own, not only as coverage of an idea.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:623",
+        "recommendation": "proposed",
+        "literaryReason": "Warmth may begin an opening without receiving an answer immediately. The delayed response gives patience an emotional horizon.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:626",
+        "recommendation": "proposed",
+        "literaryReason": "Good nature, joy and skill make a guide lovable as well as able. The little portrait holds the pupil's admiration without reducing it to obedience.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:631",
+        "recommendation": "held-back",
+        "literaryReason": "The unloving approach being fruitless is relevant but broadly stated. It lacks the particular image or verbal turn of the selected neighboring maxims."
+      },
+      {
+        "ref": "O:641",
+        "recommendation": "held-back",
+        "literaryReason": "The personal reassurance has warmth, but the complete piece disperses into money and social valuation. Its shape is less singular than T:137 or T:430."
+      },
+      {
+        "ref": "O:684",
+        "recommendation": "proposed",
+        "literaryReason": "The lightly struck point and understated criticism almost have a musical touch. That manner cannot be replaced by a fuller account of why tone matters.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:709",
+        "recommendation": "proposed",
+        "literaryReason": "The issue may fade while the treatment remains. The sentence leaves the reader inside the long memory of another person's manner.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:766",
+        "recommendation": "held-back",
+        "literaryReason": "Shared understanding before orders belongs, but the complete diction stays administrative. Concision alone does not give it the resonance of O:39."
+      },
+      {
+        "ref": "O:775",
+        "recommendation": "held-back",
+        "literaryReason": "Shortness alone is not concentration. The bare slogan closes the topic without a distinctive image, voice or felt turn."
+      },
+      {
+        "ref": "O:783",
+        "recommendation": "proposed",
+        "literaryReason": "Holding back the right answer becomes a gift of realization. The restraint has special resonance in a book that should leave room for the reader.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:841",
+        "recommendation": "proposed",
+        "literaryReason": "Useful criticism is opposed to being struck on the head. The bodily image makes the recipient's capacity matter emotionally, not merely procedurally.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:849",
+        "recommendation": "proposed",
+        "literaryReason": "Holding to truth and holding back gravity form a clean verbal balance. It allows wisdom to keep its weight without making every word ponderous.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:13",
+        "recommendation": "proposed",
+        "literaryReason": "The small, manageable parental nudge has tenderness, and the delayed appreciation gives the giver a quiet hope. Practical guidance can carry feeling too.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:168",
+        "recommendation": "proposed",
+        "literaryReason": "Presence, movement and tone arrive before words. The horse example lets communication be felt in the body rather than confined to an explanation.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:254",
+        "recommendation": "held-back",
+        "literaryReason": "The considerate exercise specifies a conversational technique. Its usefulness does not give the complete text the lingering force of O:783's withheld right answers."
+      },
+      {
+        "ref": "T:269",
+        "recommendation": "held-back",
+        "literaryReason": "The challenge about biblical speech is pointed, but the full emphasis is religious consistency. Reserve it for a faith-and-expression block."
+      },
+      {
+        "ref": "T:282",
+        "recommendation": "held-back",
+        "literaryReason": "The cluttered-mind image is familiar and the conclusion mainly regulates public speech. The whole lacks a more distinctive felt discovery here."
+      },
+      {
+        "ref": "T:314",
+        "recommendation": "proposed",
+        "literaryReason": "Rare wins and rare losses exchange value across the two kinds of person. The mirrored scarcity makes self-examination more arresting than a rule about reviewing mistakes.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "T:335",
+        "recommendation": "proposed",
+        "literaryReason": "A world of frightened fools is refused in favor of finding out. The irreverent force gives divine restraint a different register from T:351's gentleness.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:375",
+        "recommendation": "held-back",
+        "literaryReason": "The close support matters, but most of the complete wording specifies supervision frequency. Its utility no longer makes it an automatic chapter anchor."
+      },
+      {
+        "ref": "T:437",
+        "recommendation": "proposed",
+        "literaryReason": "The numbered steps culminate in being believed in. That emotional destination makes this practical passage more than an administrative checklist.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:438",
+        "recommendation": "held-back",
+        "literaryReason": "News as wind is attractive, but the whole belongs more with attention to events than guidance between people. Keep that boundary despite the image."
+      },
+      {
+        "ref": "T:512",
+        "recommendation": "proposed",
+        "literaryReason": "The horse maxims culminate in never being able not to communicate. Their clipped force makes presence and consequence difficult to forget.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:527",
+        "recommendation": "proposed",
+        "literaryReason": "Silence, secrecy and a bubbling heart make receiving words an inward event. The delayed answering voice belongs without a specified syllabus or explanatory method.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:15",
+        "recommendation": "held-back",
+        "literaryReason": "The complete wording mainly establishes conditions for communicating insight. It has less independent literary or emotional life than the selected speech images."
+      },
+      {
+        "ref": "O:33",
+        "recommendation": "held-back",
+        "literaryReason": "The humane clarification role fits, but the repeated definition has a formal service register. O:783 concentrates non-takeover into a more lingering gesture."
+      },
+      {
+        "ref": "O:96",
+        "recommendation": "proposed",
+        "literaryReason": "Few words many times against many words few times is both chiasmus and an invitation to reread. The form carries the wisdom.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:119",
+        "recommendation": "proposed",
+        "literaryReason": "Education does not rescue the fool from foolishness. The sting makes independent thought more memorable than a competence statement about learning.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "O:132",
+        "recommendation": "held-back",
+        "literaryReason": "The handover difficulty is real, but the whole stays close to a work-transfer problem. Its wording leaves less of a distinct human or verbal afterimage."
+      },
+      {
+        "ref": "O:158",
+        "recommendation": "held-back",
+        "literaryReason": "Experience before opinion is sound, but avoiding offense supplies most of the point. The phrasing is less singular than the selected retrospective voices."
+      },
+      {
+        "ref": "O:265",
+        "recommendation": "proposed",
+        "literaryReason": "The procession of animals performing for a treat lands in a sting about human motivation. Wit, not a training protocol, carries the comparison.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:266",
+        "recommendation": "proposed",
+        "literaryReason": "Measured speech becomes someone one never tires of hearing. The balanced sentence lets timing and restraint sound desirable rather than regulated.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:331",
+        "recommendation": "held-back",
+        "literaryReason": "The action-proposal instruction is useful but stays in a managerial utility register. It need not remain to complete an instructional sequence."
+      },
+      {
+        "ref": "O:450",
+        "recommendation": "held-back",
+        "literaryReason": "The formulation chiefly appraises explanatory skill. Its knotted-language image does not give the complete piece the same singularity as O:96's verbal turn."
+      },
+      {
+        "ref": "O:512",
+        "recommendation": "proposed",
+        "literaryReason": "A point can lose force through the speaker's own excess. The warning about becoming lost gives this counsel a wry performative edge.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:547",
+        "recommendation": "held-back",
+        "literaryReason": "The lengthy critique of academic knowledge makes a broader epistemological polemic. A literary lens does not make the whole an interpersonal-guidance text."
+      },
+      {
+        "ref": "O:575",
+        "recommendation": "proposed",
+        "literaryReason": "A slight change of mind can precede agreement. The smallness of the movement gives the sentence its patience.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:639",
+        "recommendation": "held-back",
+        "literaryReason": "The whole chiefly concerns greed and ethical compromise in work and markets. Keep it for that moral subject rather than selecting its reflective sentence alone."
+      },
+      {
+        "ref": "O:658",
+        "recommendation": "proposed",
+        "literaryReason": "Accurate repetition faces the temptation to embellish for attention. The closing question gives fidelity a memorable conversational test.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:715",
+        "recommendation": "proposed",
+        "literaryReason": "Not understanding becomes making things incomprehensible to others. The repeated understanding-language exposes how obscurity can be passed along as wisdom.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:748",
+        "recommendation": "held-back",
+        "literaryReason": "The willingness to take an unfamiliar task is encouraging, but the complete voice remains practical work counsel without a sufficiently distinct literary turn."
+      },
+      {
+        "ref": "O:765",
+        "recommendation": "proposed",
+        "literaryReason": "The quoted encouragement lets the reader hear another person believing in their progress. Simple speech can move without becoming ornate.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:786",
+        "recommendation": "held-back",
+        "literaryReason": "The behavioral prerequisite is important but phrased functionally. O:787 gives the move into action a more memorable numerical contrast."
+      },
+      {
+        "ref": "O:787",
+        "recommendation": "proposed",
+        "literaryReason": "One lived message outweighs ten unused ones. The numerical economy gives the sentence its proverbial firmness.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "O:796",
+        "recommendation": "held-back",
+        "literaryReason": "The respect for reasons is valuable, but the whole diction is a task-justification instruction. It is not kept merely because it explains good guidance."
+      },
+      {
+        "ref": "O:813",
+        "recommendation": "held-back",
+        "literaryReason": "Recipient-aware communication belongs, but the wording mainly specifies information selection. The new proposal does not privilege it for making understanding easy."
+      },
+      {
+        "ref": "O:815",
+        "recommendation": "proposed",
+        "literaryReason": "Recognition and ordinary curiosity become the measure of how much novelty to offer. The restraint respects an appetite rather than filling a container by force.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:843",
+        "recommendation": "held-back",
+        "literaryReason": "The complete task-and-resources instruction is useful but plain. T:13 gives manageable help a more particular parent-teenager tenderness."
+      },
+      {
+        "ref": "T:20",
+        "recommendation": "proposed",
+        "literaryReason": "The calm presence inside a charged animal scene makes non-aggressive leadership palpable. The closing beauty is an experience to feel, while its safety assertions remain unverified authorial claims.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:34",
+        "recommendation": "proposed",
+        "literaryReason": "The daughter can go far away while carrying an inspired purpose. Distance and continuing love make influence without possession emotionally real.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "T:198",
+        "recommendation": "held-back",
+        "literaryReason": "The full catalogue has a classificatory, admonitory pulse. Its final lift into self-directed steps does not make the whole as resonant as O:465 or T:212."
+      },
+      {
+        "ref": "T:256",
+        "recommendation": "proposed",
+        "literaryReason": "Making and letting suffering occur are held in a short, uneasy contrast. Pain and mercy remain together for contemplation rather than being resolved into a procedure.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:319",
+        "recommendation": "held-back",
+        "literaryReason": "Free will and parental duty fit, but most of the complete voice states doctrine. T:356 and O:102 give that bond a more lived or remembered texture."
+      },
+      {
+        "ref": "T:334",
+        "recommendation": "held-back",
+        "literaryReason": "The book-length contrast is striking, but the complete text ends at a missing external political referent. Do not repair it by silently extracting the attractive opening."
+      },
+      {
+        "ref": "T:356",
+        "recommendation": "proposed",
+        "literaryReason": "The parent's perfect plan yields to another life. Respectful distance has the tenderness and difficulty of letting someone become their own person.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:373",
+        "recommendation": "proposed",
+        "literaryReason": "The repeated future of missing her turns excessive pressure into gray days. The relational loss is felt, not merely stated as a limit.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:442",
+        "recommendation": "held-back",
+        "literaryReason": "The complete force centers personal denial and an ultimatum. The burdened journey in T:212 and the quieter distinction in O:465 have more range within this chapter."
+      },
+      {
+        "ref": "T:499",
+        "recommendation": "proposed",
+        "literaryReason": "The final reversal leaves the guide with an uncomfortable dilemma: wisdom enough to use the power would undo the need for this kind of arming.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:506",
+        "recommendation": "proposed",
+        "literaryReason": "Step by step and victory by victory build encouragement before the final break. The pace becomes emotional and bodily rather than a learning schedule.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "T:518",
+        "recommendation": "proposed",
+        "literaryReason": "The accomplished adult remains a child in God's eyes. The soft ending makes lifelong need for support compatible with dignity.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "T:562",
+        "recommendation": "proposed",
+        "literaryReason": "The short contrast gives destructive breaking a name and a style. Its explicit exception concerning God's enemies remains part of its force and meaning.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:39",
+        "recommendation": "proposed",
+        "literaryReason": "Unnecessary pressure wounds dignity and produces resistance. The bodily moral language makes authority answer to a person rather than merely an outcome.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:52",
+        "recommendation": "proposed",
+        "literaryReason": "Carrying truth becomes an urge to open one's mouth and interfere. The burden implicates the would-be guide in the temptation to say too much.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:153",
+        "recommendation": "proposed",
+        "literaryReason": "The abrupt final dysfunction breaks the image of the conscientious, capable person. More urging can undo what is already good.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:226",
+        "recommendation": "held-back",
+        "literaryReason": "The limit of rational persuasion fits, but the complete phrase is mainly a decision-making proposition. O:465 makes the other person more present."
+      },
+      {
+        "ref": "O:260",
+        "recommendation": "held-back",
+        "literaryReason": "The unspecified more withholds rather than concentrates an insight. Little image, sound or human recognition remains for the reader to return to."
+      },
+      {
+        "ref": "O:344",
+        "recommendation": "proposed",
+        "literaryReason": "A darkly comic limit is compressed into proverbial cadence. It belongs as a frustrated countervoice, not a diagnostic taxonomy of people who cannot learn.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:358",
+        "recommendation": "held-back",
+        "literaryReason": "The division of consultant and client responsibility is useful, but the complete wording stays a professional role definition. It does not retain priority as instructional scaffolding."
+      },
+      {
+        "ref": "O:438",
+        "recommendation": "proposed",
+        "literaryReason": "Necessary contradiction acquires moral weight through restraint. The sentence stops where many truth-tellers would begin another speech.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:439",
+        "recommendation": "proposed",
+        "literaryReason": "The repeated do-not turns into say-only. Its compact rhythm makes unsolicited instruction itself seem heavy.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:465",
+        "recommendation": "proposed",
+        "literaryReason": "What the guide understands meets what the other can and will understand. The quiet distinction leaves a recognisable frustration without pretending to solve it.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:499",
+        "recommendation": "held-back",
+        "literaryReason": "The knowledge-sharing grievance fits loosely, but entitlement dominates the complete portrait. It has less independent emotional or verbal reach than the chosen limits."
+      },
+      {
+        "ref": "O:504",
+        "recommendation": "held-back",
+        "literaryReason": "The humility matters, but the formal qualifications make the whole read like a general conduct rule. T:356 gives another person's ownership a more intimate life."
+      },
+      {
+        "ref": "O:540",
+        "recommendation": "held-back",
+        "literaryReason": "A terminal spiritual verdict dominates its force. Keep that for a faith-and-judgment block rather than letting intensity alone widen this chapter."
+      },
+      {
+        "ref": "O:574",
+        "recommendation": "proposed",
+        "literaryReason": "A correction withheld protects someone already repairing a fault. The small restraint lets the reader feel respect rather than receive another checking procedure.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:693",
+        "recommendation": "held-back",
+        "literaryReason": "The full claim begins with faithlessness and emptiness. Its main weight is a spiritual diagnosis rather than a distinct encounter with guiding another person."
+      },
+      {
+        "ref": "O:701",
+        "recommendation": "proposed",
+        "literaryReason": "Pressure is measured by whether the person grows stronger. Its brevity holds a bodily boundary that the longer passages can continue to echo.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:727",
+        "recommendation": "held-back",
+        "literaryReason": "A useful restraint about certainty, but the wording remains instructional. T:507 makes honest uncertainty felt through the trembling voice."
+      },
+      {
+        "ref": "O:733",
+        "recommendation": "proposed",
+        "literaryReason": "Premature prompting can steal the joy of an action freely begun. The loss is small, intimate and easy for the reader to remember.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:792",
+        "recommendation": "proposed",
+        "literaryReason": "The boss may change your fate; the subordinate may be crushed. The uneven consequences make harsh speech and power physically consequential.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:12",
+        "recommendation": "held-back",
+        "literaryReason": "The dream has comic vulnerability, but losing power and control is its center. Reserve the complete scene for identity rather than treating every inner road as guidance."
+      },
+      {
+        "ref": "T:21",
+        "recommendation": "proposed",
+        "literaryReason": "The unseen tree crown lets intuitive understanding sway beyond complete description. Its suggestiveness belongs with the limits of putting wisdom into words.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:37",
+        "recommendation": "held-back",
+        "literaryReason": "The armor and vulnerability are vivid, but the whole concerns strength and spiritual surrender. Reserve it for that block, not for lack of an explanatory method."
+      },
+      {
+        "ref": "T:47",
+        "recommendation": "held-back",
+        "literaryReason": "The parting hope is moving, but possessions and lasting value govern the full meditation. Keep it whole for permanence and attachment rather than extract the companion passage."
+      },
+      {
+        "ref": "T:50",
+        "recommendation": "held-back",
+        "literaryReason": "The formative relationship is relevant, but the whole remains a generalized account of gendered behavior. It has less particular emotional texture than the selected encounters."
+      },
+      {
+        "ref": "T:61",
+        "recommendation": "held-back",
+        "literaryReason": "The AI maze fits critical thinking, but the complete diction largely serves efficient problem-solving. It offers less singular literary force than the chosen images of insight."
+      },
+      {
+        "ref": "T:63",
+        "recommendation": "held-back",
+        "literaryReason": "The cost of unnecessary knowledge is one strand of a larger simplicity meditation. The full piece belongs with priorities and possessions."
+      },
+      {
+        "ref": "T:64",
+        "recommendation": "proposed",
+        "literaryReason": "The belt gives technical winning a tangible limit. Friendship and gentlemanliness let human growth exceed a scored victory or purely rational account.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:100",
+        "recommendation": "proposed",
+        "literaryReason": "Thought unfolds from the whole self instead of being forced along a technical path. The quiet last sentence leaves room for insight to arrive.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:103",
+        "recommendation": "held-back",
+        "literaryReason": "Unused potential is a strong final phrase, but the whole mainly examines forgiveness and repentance. Reserve that complete argument for its own subject."
+      },
+      {
+        "ref": "T:117",
+        "recommendation": "held-back",
+        "literaryReason": "Reflection appears inside an argument about punishment, murder and afterlife justice. The whole belongs to that moral block despite its spiritual intensity."
+      },
+      {
+        "ref": "T:126",
+        "recommendation": "proposed",
+        "literaryReason": "Aging well and a beneficial addiction give truth an appetite and a future. The small paradox makes the desire to keep learning attractive.",
+        "proposedBlock": "value"
+      },
+      {
+        "ref": "T:146",
+        "recommendation": "held-back",
+        "literaryReason": "The full movement is a declaration of divine power and religious loyalty. Its counsel clause does not make the whole this chapter's concern."
+      },
+      {
+        "ref": "T:147",
+        "recommendation": "held-back",
+        "literaryReason": "The warning chiefly tests doctrinal loyalty rather than giving or receiving wisdom. Its sternness alone is not enough to cross the thematic boundary."
+      },
+      {
+        "ref": "T:149",
+        "recommendation": "proposed",
+        "literaryReason": "The writer does not command the arriving words. The candid opening and severe turn toward the Holy Spirit expose the claimed source of a guiding voice.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:156",
+        "recommendation": "held-back",
+        "literaryReason": "The whole culminates in posthumous abandonment. Its intensity belongs more naturally with judgment than the guiding relation, and the imagery is comparatively familiar."
+      },
+      {
+        "ref": "T:158",
+        "recommendation": "held-back",
+        "literaryReason": "The imposed-child image gives way to a branded adult relationship type. Reserve it for that subject rather than making the chapter a dating test."
+      },
+      {
+        "ref": "T:160",
+        "recommendation": "held-back",
+        "literaryReason": "The heart image is strong, but the whole primarily counsels right action. O:413 gives that biblical image a more distinctive encounter with resisted truth."
+      },
+      {
+        "ref": "T:164",
+        "recommendation": "held-back",
+        "literaryReason": "The family trust is relevant, but the categorical family-unit observation has little distinct verbal or sensory texture. It does not earn inclusion merely through brevity."
+      },
+      {
+        "ref": "T:187",
+        "recommendation": "held-back",
+        "literaryReason": "Exposure before holiness is arresting, but purity and spiritual worthiness govern the full address. Reserve it for that block rather than use only the last question."
+      },
+      {
+        "ref": "T:190",
+        "recommendation": "held-back",
+        "literaryReason": "The turn from desired outcomes to divine will fits broadly, but the whole chiefly concerns prayer and winning. Its language is less singular than O:456's small surrender."
+      },
+      {
+        "ref": "T:193",
+        "recommendation": "proposed",
+        "literaryReason": "The greatest human being and King of kings refuse the expected story of breaking. The concentrated reversal can answer T:562 without explaining it.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:212",
+        "recommendation": "proposed",
+        "literaryReason": "Being carried on shoulders turns into walking a path oneself. The bodily transition gives help and personal responsibility a memorable Christian shape.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "T:227",
+        "recommendation": "held-back",
+        "literaryReason": "The paternal love is moving, but the complete arc hardens into resistance to outside opinions. It belongs more with filial loyalty than this chapter's openness."
+      },
+      {
+        "ref": "T:237",
+        "recommendation": "held-back",
+        "literaryReason": "The bitter irony of perfecting a bad strategy is real, but the whole diagnoses character and manipulation. Reserve it for that moral subject."
+      },
+      {
+        "ref": "T:242",
+        "recommendation": "held-back",
+        "literaryReason": "The complete text chiefly defines doctrinal and cultural deception. Its topic is broader religious conflict rather than the individual guiding process."
+      },
+      {
+        "ref": "T:266",
+        "recommendation": "proposed",
+        "literaryReason": "The dark valley becomes a relieved, almost cheerful journey, and trust follows the guide's presence. The animal scene makes earned confidence palpable.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:267",
+        "recommendation": "proposed",
+        "literaryReason": "The bowed head before an awkward young person is an actual gesture of tenderness. The tears and final comparison make non-intimidating presence something to feel.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:279",
+        "recommendation": "held-back",
+        "literaryReason": "The finger-flick connection changes into a partner-rejection rule. Keep the full text outside this proposal rather than extracting the animal opening."
+      },
+      {
+        "ref": "T:292",
+        "recommendation": "held-back",
+        "literaryReason": "The complete address judges accomplished people's faith and indifference to what follows death. It belongs more with belief than a singular guiding encounter."
+      },
+      {
+        "ref": "T:307",
+        "recommendation": "held-back",
+        "literaryReason": "The severe opening has force, but the whole is a repentance-and-mercy exhortation. T:57 and O:263 connect acknowledgment to learning with more distinct shapes."
+      },
+      {
+        "ref": "T:313",
+        "recommendation": "held-back",
+        "literaryReason": "The full concern is whether religious discipline pleases God. Its moral standard is a separate subject from the chapter's giving-and-receiving relation."
+      },
+      {
+        "ref": "T:324",
+        "recommendation": "proposed",
+        "literaryReason": "The unfinished question about whether improvement is enough lets exhaustion and trust coexist. A prayer inside the guiding relationship need not close with a solved lesson.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:331",
+        "recommendation": "held-back",
+        "literaryReason": "The changed appetite is relevant, but the whole principally evaluates fiction and fleeting entertainment. Keep that cultural and spiritual subject separate."
+      },
+      {
+        "ref": "T:336",
+        "recommendation": "held-back",
+        "literaryReason": "The hopeful opening turns into directions about spiritual compliance and salvation. The whole has less distinctive guiding texture than the selected invitations."
+      },
+      {
+        "ref": "T:342",
+        "recommendation": "held-back",
+        "literaryReason": "Hindsight humility fits, but the familiar blowing-up-in-your-face image leaves less individual recognition than O:95's self-implicating voice."
+      },
+      {
+        "ref": "T:345",
+        "recommendation": "held-back",
+        "literaryReason": "Argument and accusation are part of it, but the full passage chiefly gives spiritual-defense counsel. Reserve the complete text for that subject."
+      },
+      {
+        "ref": "T:354",
+        "recommendation": "held-back",
+        "literaryReason": "Pairing changes and exchanging gifts has practical force, but the complete voice is tactical. It offers less contemplative or emotional reach than the chosen practice pieces."
+      },
+      {
+        "ref": "T:364",
+        "recommendation": "held-back",
+        "literaryReason": "The whole prescribes a religious and gendered account of marriage and divorce. Trying something different is not enough to make it a guidance chapter text."
+      },
+      {
+        "ref": "T:370",
+        "recommendation": "proposed",
+        "literaryReason": "The smart-enough/stupid-enough crossing opens a cold moral loop. Contempt for followers becomes the betrayer's excuse, making the danger in following felt.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:386",
+        "recommendation": "proposed",
+        "literaryReason": "The pretty cell, castle and golden demon turn a misleading sermon into a dark little rhyme. Responsibility for followers lands through atmosphere and reckoning, not explanation.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:387",
+        "recommendation": "proposed",
+        "literaryReason": "Remembering one's own escape from a fault makes gentleness toward another person emotionally possible. It echoes O:391 through the recipient's remembered experience.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:400",
+        "recommendation": "held-back",
+        "literaryReason": "The garden is attractive, but the full scene centers divine protection and harvest. Reserve it for the spiritual kingdom rather than stretching the learning clause."
+      },
+      {
+        "ref": "T:411",
+        "recommendation": "held-back",
+        "literaryReason": "The warning mainly concerns mass belief and public leaders. The general drift into darkness has less individual guiding texture than the selected portraits."
+      },
+      {
+        "ref": "T:412",
+        "recommendation": "held-back",
+        "literaryReason": "The full rationale is an interpersonal debt that enables later influence. Its transactional prose gives less emotional range than the selected restraint and agency passages."
+      },
+      {
+        "ref": "T:426",
+        "recommendation": "proposed",
+        "literaryReason": "Fear blown into a hole in confidence, followed by empty solutions and echoes, makes false guidance feel like an invasion. The atmosphere is its contribution.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "T:433",
+        "recommendation": "held-back",
+        "literaryReason": "Interest-driven education fits, but the complete recommendation concerns choosing a fitting career or path. T:70 gives fascination a more inward learning movement."
+      },
+      {
+        "ref": "T:452",
+        "recommendation": "held-back",
+        "literaryReason": "The varnish image stings, but the full piece is a character diagnosis. T:51 makes a maintained false self more imaginatively alive."
+      },
+      {
+        "ref": "T:476",
+        "recommendation": "held-back",
+        "literaryReason": "The pit and poison are vivid, but the whole warns against spiritual exposure to evil. Literary imagery alone does not make that particular lesson a guidance interaction."
+      },
+      {
+        "ref": "T:484",
+        "recommendation": "proposed",
+        "literaryReason": "Letting things speak and being unashamed give humility the feeling of release. The reader is not asked to become smaller in order to become receptive.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "T:485",
+        "recommendation": "proposed",
+        "literaryReason": "The pregnancy comparison lets understanding have bodily time. The unnamed deeper connection can remain suggestive instead of being penalized for lacking a specified context.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "T:486",
+        "recommendation": "held-back",
+        "literaryReason": "The reciprocating grace is pertinent, but the complete voice chiefly contrasts proper attitudes to a favor. Other pieces give mercy and openness a more particular image."
+      },
+      {
+        "ref": "T:493",
+        "recommendation": "held-back",
+        "literaryReason": "The claim is striking, but its surprise rests on an asserted power rather than a distinctive cadence, developed image or felt encounter."
+      },
+      {
+        "ref": "T:505",
+        "recommendation": "proposed",
+        "literaryReason": "A touch or a few words make accessibility intimate. The final question brings a would-be guide down from importance to meeting the person who reaches out.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:515",
+        "recommendation": "held-back",
+        "literaryReason": "The sentence rejects empty controversy, but its general moral contrast has little individual image or voice. It does not earn inclusion merely by naming clarification."
+      },
+      {
+        "ref": "T:521",
+        "recommendation": "held-back",
+        "literaryReason": "Idolization and delusion are relevant, but the whole remains a generalized diagnostic claim. The selected authority portraits have a more distinctive literary movement."
+      },
+      {
+        "ref": "T:538",
+        "recommendation": "held-back",
+        "literaryReason": "The garden offers a scene, but the full concern is reading material events as divine favor. Reserve it for providence rather than make it a generic learning sign."
+      },
+      {
+        "ref": "T:543",
+        "recommendation": "held-back",
+        "literaryReason": "The inheritance-confidence contrast is touching, but the whole is parental presence at milestones. Reserve it for parenthood rather than admit every moving parental counsel here."
+      },
+      {
+        "ref": "T:544",
+        "recommendation": "held-back",
+        "literaryReason": "The authorial testimony belongs near the subject, but the language chiefly certifies its own authority. T:149 gives inspiration a more exposed, paradoxical voice."
+      },
+      {
+        "ref": "T:549",
+        "recommendation": "proposed",
+        "literaryReason": "Backdoors and the front door make covert influence spatial. A shortcut into another person does not become an invitation from them.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "T:554",
+        "recommendation": "held-back",
+        "literaryReason": "The presumptive knowing is relevant, but the full complaint centers credit and personal benefit. O:685 gives reciprocal conversation a more evocative life."
+      },
+      {
+        "ref": "O:12",
+        "recommendation": "held-back",
+        "literaryReason": "The brotherly counsel is only part of a larger social and religious ordering claim. Keep the full text for that theme."
+      },
+      {
+        "ref": "O:44",
+        "recommendation": "proposed",
+        "literaryReason": "Fallibility joins the correcting and corrected person. The twin imperatives let repentance and forgiveness answer each other in one small movement.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:54",
+        "recommendation": "proposed",
+        "literaryReason": "Feeling higher necessarily makes others lower, then the leader is turned into a servant. The inversion gives a guiding hierarchy an uncomfortable mirror.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:58",
+        "recommendation": "held-back",
+        "literaryReason": "The reversal of educational status is pointed, but mainly asserts the superiority of religious learning. Its general claim has less literary life than T:232's poor wise person."
+      },
+      {
+        "ref": "O:104",
+        "recommendation": "held-back",
+        "literaryReason": "The colloquial voice has energy, but the whole ranges through academia, faith and epistemology. Reserve that complete polemic rather than select its final advice tag."
+      },
+      {
+        "ref": "O:145",
+        "recommendation": "held-back",
+        "literaryReason": "Restraint with truth fits, but the opening anthropology supplies most of the weight. O:52 gives that restraint a more particular inward burden."
+      },
+      {
+        "ref": "O:149",
+        "recommendation": "held-back",
+        "literaryReason": "Following the crowd toward doom is a familiar warning. O:71 ties its categorical edge more directly to receiving advice."
+      },
+      {
+        "ref": "O:151",
+        "recommendation": "proposed",
+        "literaryReason": "Fine phrases wrap low practical self-interest. The verbal high/low contrast gives manipulative speech a material, almost packaged appearance.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:199",
+        "recommendation": "held-back",
+        "literaryReason": "Withholding acknowledgment to obtain respect is a tactical relationship rule. The complete diction offers less independent resonance than the chosen encounters with recognition."
+      },
+      {
+        "ref": "O:218",
+        "recommendation": "held-back",
+        "literaryReason": "The proverb-shaped contrast is serviceable, but less singular than O:441's verbal crossings or T:21's intuitive tree. Simplicity alone is not the selection test."
+      },
+      {
+        "ref": "O:240",
+        "recommendation": "proposed",
+        "literaryReason": "An audience enlarges the good and bad word alike. The balanced rhythm lets the reader supply a remembered scene of praise or hurt.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:258",
+        "recommendation": "held-back",
+        "literaryReason": "The purpose-bound disagreement is sensible etiquette, but the full sentence has little distinctive emotional or verbal turn."
+      },
+      {
+        "ref": "O:277",
+        "recommendation": "held-back",
+        "literaryReason": "The media-funding polemic is the whole text's subject. Its final instruction about forming opinions does not justify moving the complete argument here."
+      },
+      {
+        "ref": "O:283",
+        "recommendation": "held-back",
+        "literaryReason": "Pleasant speech against results is relevant, but the full contrast stays in performance appraisal. O:476 concentrates that doubt with greater verbal economy."
+      },
+      {
+        "ref": "O:309",
+        "recommendation": "proposed",
+        "literaryReason": "The imperative not to fail the entrusted person gives trust an answering obligation. The compact reciprocity has a protective warmth.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:310",
+        "recommendation": "proposed",
+        "literaryReason": "The name the family initially cannot accept gives receiving guidance a lived resistance. The newborn and the hesitant parent bring tenderness, particularity and an unresolved human adjustment.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:324",
+        "recommendation": "held-back",
+        "literaryReason": "The superior's entitlement fits the warning, but remains a generalized accusation. It has less particular force than O:54's inversion or T:370's cold moral loop."
+      },
+      {
+        "ref": "O:328",
+        "recommendation": "held-back",
+        "literaryReason": "The whole concerns an unwise partner who eventually acts beyond control. Reserve it for partnership rather than stretch the control problem into teaching."
+      },
+      {
+        "ref": "O:346",
+        "recommendation": "proposed",
+        "literaryReason": "Crossing wills gives unsolicited opinion the feel of a needless collision. The idiom makes restraint more than a polite rule.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:347",
+        "recommendation": "held-back",
+        "literaryReason": "The misrecognition of talent is relevant, but the whole is a managerial character portrait. Its wording is less resonant than the selected encounters with recognition."
+      },
+      {
+        "ref": "O:349",
+        "recommendation": "held-back",
+        "literaryReason": "Interest blinding ethical judgment is a wider moral subject. Its terse statement alone does not establish a guiding relation."
+      },
+      {
+        "ref": "O:367",
+        "recommendation": "held-back",
+        "literaryReason": "The claimed head start belongs to religious upbringing, but has little distinctive turn beyond the assertion. It is not selected simply for being brief."
+      },
+      {
+        "ref": "O:373",
+        "recommendation": "proposed",
+        "literaryReason": "Public condemnation and the actual stain of injustice are separated. The moral image helps the recipient feel the difference between accusation and a real fault.",
+        "proposedBlock": "discernment"
+      },
+      {
+        "ref": "O:380",
+        "recommendation": "held-back",
+        "literaryReason": "The feeling fits, but the formulation remains a familiar inevitability rather than a particularly lingering encounter. O:39 and T:373 give pressure more singular consequences. Keep it held back."
+      },
+      {
+        "ref": "O:392",
+        "recommendation": "held-back",
+        "literaryReason": "The complete polemic concerns media practice and public manipulation. The reality-versus-fantasy ending does not make the whole an interpersonal-guidance text."
+      },
+      {
+        "ref": "O:429",
+        "recommendation": "held-back",
+        "literaryReason": "Status displacing truth is relevant, but the whole is an anonymous generalized accusation. T:384 makes the false authority move before the reader."
+      },
+      {
+        "ref": "O:430",
+        "recommendation": "held-back",
+        "literaryReason": "Avoiding scrutiny fits deception, but the sentence mainly names an effect. It lacks the particular image of the chosen neighboring warnings."
+      },
+      {
+        "ref": "O:445",
+        "recommendation": "held-back",
+        "literaryReason": "Looking beyond appearance is worthwhile, but the phrasing remains diffuse and general. O:142 gives unseen meaning a more personally haunting place."
+      },
+      {
+        "ref": "O:453",
+        "recommendation": "held-back",
+        "literaryReason": "The encouragement is kind but familiar managerial wording. O:765 lets the reader actually hear a more personal encouraging voice."
+      },
+      {
+        "ref": "O:480",
+        "recommendation": "proposed",
+        "literaryReason": "Letting go changes the guide's appreciation as well as another person's performance. The unplanned value of someone else's agency becomes a small discovery.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:493",
+        "recommendation": "held-back",
+        "literaryReason": "The turn from amusement to emptiness is evocative, but the whole chiefly judges a social personality. O:687 concentrates the felt aftermath of false speech here."
+      },
+      {
+        "ref": "O:496",
+        "recommendation": "held-back",
+        "literaryReason": "The suppressed inner voice is relevant to acknowledgment, but the full thought chiefly defines sin's power. Other pieces give learning from fault a more particular emotional shape."
+      },
+      {
+        "ref": "O:509",
+        "recommendation": "proposed",
+        "literaryReason": "Personal coldness and biased business are crossed into personal warmth and impartiality. The balanced inversion gives the guide's manner a memorable form.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:522",
+        "recommendation": "held-back",
+        "literaryReason": "Shared vice blinding judgment is a wider moral observation. Its terseness alone does not make it an encounter of giving or receiving guidance."
+      },
+      {
+        "ref": "O:523",
+        "recommendation": "proposed",
+        "literaryReason": "Maturity is allowed sweetness without twisting reality. The conjunction gives the guide a joyful countervoice to severity without turning truth into decoration.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:528",
+        "recommendation": "held-back",
+        "literaryReason": "The whole concerns affection, opinions and unknowingly doing God's will. Its loose sequence is less thematically and literarily concentrated than the chosen pieces."
+      },
+      {
+        "ref": "O:537",
+        "recommendation": "held-back",
+        "literaryReason": "The rhetorical question about doubtful words and effective action is relevant, but the abstract diction leaves little particular emotional or verbal afterimage."
+      },
+      {
+        "ref": "O:538",
+        "recommendation": "held-back",
+        "literaryReason": "Being followed with interest is encouraging, but this statement remains a general motivation observation. Its usefulness does not alone give it a literary place."
+      },
+      {
+        "ref": "O:539",
+        "recommendation": "held-back",
+        "literaryReason": "The sidetrack is familiar and the whole chiefly concerns entrenched moral drift. Reserve it rather than let any difficulty changing become a guidance text."
+      },
+      {
+        "ref": "O:557",
+        "recommendation": "proposed",
+        "literaryReason": "Attention lets a detail unfold before imagination takes over. The open texture gives receptive inquiry a contemplative rather than instrumental character.",
+        "proposedBlock": "readiness"
+      },
+      {
+        "ref": "O:581",
+        "recommendation": "held-back",
+        "literaryReason": "The complete voice is a formula for getting wishes accommodated. The diction is less singular than the selected images of meeting another person."
+      },
+      {
+        "ref": "O:582",
+        "recommendation": "held-back",
+        "literaryReason": "Leaving room for an offer fits restraint, but the wording mainly states etiquette. O:733 gives voluntary action the more memorable feeling of joy."
+      },
+      {
+        "ref": "O:584",
+        "recommendation": "held-back",
+        "literaryReason": "The complete piece defines a way of observing providence and the Bible's role. Reserve it for that worldview rather than expand this chapter through observation alone."
+      },
+      {
+        "ref": "O:587",
+        "recommendation": "held-back",
+        "literaryReason": "Experienced testimony lends credibility, but the full lesson concerns material simplicity. Keep the whole for that subject."
+      },
+      {
+        "ref": "O:599",
+        "recommendation": "held-back",
+        "literaryReason": "The full point protects worth from human evaluation. Its proper block is self-worth and judgment rather than any received opinion being treated as guidance."
+      },
+      {
+        "ref": "O:604",
+        "recommendation": "held-back",
+        "literaryReason": "The tax-and-democracy argument dominates the whole. Its genuine loss-of-questioning passage cannot be extracted to justify including the full political argument."
+      },
+      {
+        "ref": "O:609",
+        "recommendation": "held-back",
+        "literaryReason": "The full warning concerns a specific religious dispute and spiritual danger. Its vividness does not make it this chapter's theme."
+      },
+      {
+        "ref": "O:615",
+        "recommendation": "held-back",
+        "literaryReason": "The image-management tactic is relevant to accountability, but the full language stays in strategic administration. It offers little independent emotional or literary reach."
+      },
+      {
+        "ref": "O:620",
+        "recommendation": "held-back",
+        "literaryReason": "The attributed forgiveness sentiment is kind but general. O:391's remembering self gives gentleness a more singular emotional place."
+      },
+      {
+        "ref": "O:625",
+        "recommendation": "held-back",
+        "literaryReason": "Emotional reciprocity fits, but the sentence has less felt poise than O:377 or sensory specificity than T:267. Opacity alone is not depth."
+      },
+      {
+        "ref": "O:630",
+        "recommendation": "held-back",
+        "literaryReason": "The testimony values a religious source above schooling, but its complete wording mainly states that comparison. It has less lived texture than O:102 or O:310."
+      },
+      {
+        "ref": "O:637",
+        "recommendation": "proposed",
+        "literaryReason": "The tyrant gives way to the sacrificed lamb, then the self turns outward. The guiding relationship changes through a felt image of love rather than submission alone.",
+        "proposedBlock": "practice"
+      },
+      {
+        "ref": "O:638",
+        "recommendation": "held-back",
+        "literaryReason": "Forgiveness is important, but punishment, imprisonment and protection dominate the full text. Reserve that complete moral treatment for justice."
+      },
+      {
+        "ref": "O:681",
+        "recommendation": "held-back",
+        "literaryReason": "The full instruction explains double-checking without looking foolish. Its administrative precision has less emotional or verbal afterlife than the proposed uncertainty images."
+      },
+      {
+        "ref": "O:685",
+        "recommendation": "proposed",
+        "literaryReason": "Speech from the heart keeps a conversation from withering. The living plant image makes sincerity and continued listening feel related.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:687",
+        "recommendation": "proposed",
+        "literaryReason": "False speech leaves a loud silence, while truthful speech awakens appetite. The sensory contradiction makes words felt as an atmosphere.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:689",
+        "recommendation": "held-back",
+        "literaryReason": "The complete sentence is a preparation step for coordinated action. Its practical function does not give it an independent literary place."
+      },
+      {
+        "ref": "O:696",
+        "recommendation": "held-back",
+        "literaryReason": "The whole specifies how to elicit a desired response. The instrumental formulation lacks the more particular voice or felt encounter sought here."
+      },
+      {
+        "ref": "O:697",
+        "recommendation": "held-back",
+        "literaryReason": "Grace turns into a retained debt and expected compensation. The complete transactional sequence has less emotional range than the selected restraints."
+      },
+      {
+        "ref": "O:708",
+        "recommendation": "proposed",
+        "literaryReason": "Calculation about reception meets sincere speech entrusted to divine wisdom. The second movement gives the guiding voice a release from engineering its effect.",
+        "proposedBlock": "climate"
+      },
+      {
+        "ref": "O:750",
+        "recommendation": "held-back",
+        "literaryReason": "The jab at a grandiose boss is recognizable, but the admonition is less arresting than O:54's inversion of superiority into service."
+      },
+      {
+        "ref": "O:753",
+        "recommendation": "held-back",
+        "literaryReason": "The insecure superior and lost employee are recognizable, but the full point is retention. The diction remains more managerial than emotionally particular."
+      },
+      {
+        "ref": "O:776",
+        "recommendation": "held-back",
+        "literaryReason": "Existential disruption prompting change is serious, but the sentence leaves life crisis as the teacher. Keep the boundary against hardship-only formation."
+      },
+      {
+        "ref": "O:797",
+        "recommendation": "held-back",
+        "literaryReason": "A useful concise-speech instruction, but familiar etiquette rather than distinctive literary concentration. O:96 embodies a related insight through its verbal reversal."
+      },
+      {
+        "ref": "O:812",
+        "recommendation": "held-back",
+        "literaryReason": "The beginning-and-ending rule is a presentation formula. It is not selected merely because it can help a speaker communicate efficiently."
+      },
+      {
+        "ref": "O:814",
+        "recommendation": "held-back",
+        "literaryReason": "Identical to O:797, which is also held back. The familiar etiquette does not gain a separate literary place through repetition alone."
+      },
+      {
+        "ref": "O:818",
+        "recommendation": "held-back",
+        "literaryReason": "The whole is a fragmentary statement about religious education preventing error. It belongs more naturally with belief and has little singular felt movement."
+      },
+      {
+        "ref": "O:835",
+        "recommendation": "proposed",
+        "literaryReason": "Trials precede procedures and questions precede answers in parallel clauses. The unknown gives inherited knowledge a felt depth of effort rather than making the answer seem effortless.",
+        "proposedBlock": "value"
+      }
+    ]
+  },
+  "availableGroups": {
+    "source": "optegnelser copy.json",
+    "groupField": "groupId",
+    "purpose": "Existing broad thematic group IDs with scope and boundary notes. These groups are not yet assigned to chapter blocks; assign them using each block's groups list.",
+    "groups": [
+      {
+        "id": "addressing-root-causes",
+        "summary": "Find and address underlying causes rather than symptoms or easy fixes, especially when unresolved causes can make a problem grow.",
+        "boundary": "Use for diagnosis and root-level remedies. Use uncovering-problems-early for noticing warnings or small problems before they grow."
+      },
+      {
+        "id": "appearance-and-reputation",
+        "summary": "How a person's conduct, status, discretion, and self-presentation affect how others perceive and treat them.",
+        "boundary": "Focus on visibility and others' impressions. Use selfish-motives-and-behavior when the central issue is manipulation or self-interest behind the appearance."
+      },
+      {
+        "id": "balancing-care-for-self-and-others",
+        "summary": "Act fairly toward others while also recognizing one's own needs, interests, and limits; avoid both selfishness and needless self-denial.",
+        "boundary": "Use when the balance between self-interest and others' welfare is central. Use setting-boundaries for asserting a specific limit."
+      },
+      {
+        "id": "choosing-the-right-time",
+        "summary": "Wait for or recognize the appropriate moment to speak, act, decide, or bring something forward.",
+        "boundary": "Focus on timing and readiness. Use clear-and-concise-communication for wording and brevity, or understanding-before-acting for analysis."
+      },
+      {
+        "id": "clear-and-concise-communication",
+        "summary": "Communicate clearly, briefly, relevantly, and within the limits of what one knows.",
+        "boundary": "Focus on clarity and economy. Use sincerity-of-speech for authenticity, uncomfortable-truth for receiving difficult truth, and gentle-and-harsh-words for tone."
+      },
+      {
+        "id": "confidence-in-victory",
+        "summary": "Prepare, remain composed, and act with resolve in competition or confrontation; several texts also concern self-belief and standing firm.",
+        "boundary": "The collection is mixed, including strategic and ideological statements. Compare the actual texts carefully; do not use this as a general group for confidence or perseverance."
+      },
+      {
+        "id": "counsel-and-involvement-in-change",
+        "summary": "Bring people into decisions and changes through consultation, shared influence, clear aims, and attention to their concerns.",
+        "boundary": "Focus on participation and securing workable involvement. Use fresh-perspectives-and-change for reconsidering methods or the merits of change itself."
+      },
+      {
+        "id": "exlude-these-texts",
+        "summary": "A heterogeneous holding group for texts marked for exclusion from the thematic wisdom groups; it is not a coherent topic.",
+        "boundary": "Do not use as a destination for an uncertain thematic fit. Its contents include varied commentary, a placeholder, and long-form material; reassess each item separately if this group is reviewed."
+      },
+      {
+        "id": "faithful-sufferance-and-reward",
+        "summary": "Endure suffering, loss, or death faithfully and consider its spiritual significance or promised reward.",
+        "boundary": "Focus on faith and reward in suffering. Use growth-through-trials for lessons or character formed by hardship without that emphasis."
+      },
+      {
+        "id": "fear-of-the-unknown",
+        "summary": "Uncertainty can make risks and tasks feel more frightening or difficult than they are; preparation and understanding can reduce that fear.",
+        "boundary": "Use when fear of what is unknown is central. Use trusting-god-through-uncertainty when the central response is reliance on God."
+      },
+      {
+        "id": "flesh-or-spirit",
+        "summary": "The struggle between bodily impulses, desires, habits, or states of mind and a morally or spiritually directed life.",
+        "boundary": "Focus on inner self-command and temptation. Use the-evil-within for concealed or deceptive evil in people or situations."
+      },
+      {
+        "id": "folly-and-entertainment",
+        "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
+        "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention."
+      },
+      {
+        "id": "fresh-perspectives-and-change",
+        "summary": "Questioning stale assumptions and routines, finding better approaches, and handling the risks and resistance that accompany change.",
+        "boundary": "Focus on the need, design, or consequences of change. Use counsel-and-involvement-in-change when participation and buy-in are central."
+      },
+      {
+        "id": "friendship-and-chosen-connection",
+        "summary": "Friendship and chosen companionship built through attention, shared time, affinity, and freely maintained connection.",
+        "boundary": "Focus on chosen friendship and companionship. Use priority-of-relationships for family, partnership, and caregiving responsibilities."
+      },
+      {
+        "id": "fulfillment-in-gods-purpose",
+        "summary": "Find meaning in serving God's purpose, doing what is right without seeking reward, and trusting that one's needs and place in life are provided for.",
+        "boundary": "Focus on purpose and meaningful service. Use trusting-god-through-uncertainty when trust amid uncertain outcomes is the main point."
+      },
+      {
+        "id": "generosity-and-gratitude",
+        "summary": "Give time, resources, thanks, encouragement, and recognition in ways that express care and strengthen goodwill.",
+        "boundary": "Focus on giving and appreciation. Use mercy-and-justice for forgiveness or fairness in response to wrongdoing."
+      },
+      {
+        "id": "gentle-and-harsh-words",
+        "summary": "Choose a humane tone and measured response when correcting, disagreeing, or facing provocation; avoid needless harshness and escalation.",
+        "boundary": "Focus on tone and interpersonal effect. Use uncomfortable-truth for the value or reception of difficult truth, regardless of delivery."
+      },
+      {
+        "id": "giving-ideas-time",
+        "summary": "Allow ideas and solutions to develop through time, rest, and incubation instead of forcing premature execution.",
+        "boundary": "This is a small group about letting ideas mature. Use understanding-before-acting for broader analysis, investigation, and planning."
+      },
+      {
+        "id": "gods-and-mans-teachings",
+        "summary": "Contrast divine wisdom and religious formation with human teaching, social conventions, and other sources of knowledge or ethics.",
+        "boundary": "Focus on the source and authority of teaching. Use seeking-and-giving-guidance for the practice of learning from advice, teachers, or experience."
+      },
+      {
+        "id": "gods-recognition-or-mans",
+        "summary": "Prioritize God's judgment and truth over human approval, conformity, popularity, or recognition; value independent thought where it serves that aim.",
+        "boundary": "Focus on whose approval or standard matters. Use appearance-and-reputation for managing how one is perceived."
+      },
+      {
+        "id": "gods-ways-and-unexpected-meaning",
+        "summary": "Human plans and interpretations can be incomplete; unexpected events or apparent obstacles may acquire meaning through God's purposes.",
+        "boundary": "Focus on interpreting events and limits of foresight. Use trusting-god-through-uncertainty for the posture of trust, rather than the meaning of particular events."
+      },
+      {
+        "id": "grace-and-trust",
+        "summary": "Build workable relationships through good faith, trust, loyalty, tolerance, and cooperation across differences.",
+        "boundary": "Trust is not blind: some texts qualify it with discernment and evidence. Use mercy-and-justice for forgiveness or accountability after harm."
+      },
+      {
+        "id": "growth-through-trials",
+        "summary": "Hardship, failure, and demanding experience can teach, deepen character, and reveal capacities that ease would not develop.",
+        "boundary": "Focus on what trials teach or form. Use perseverance-and-diligence for the sustained effort itself, or faithful-sufferance-and-reward for spiritual reward."
+      },
+      {
+        "id": "inner-happiness-and-outward-expression",
+        "summary": "Distinguish genuine inward happiness and contentment from merely displaying a cheerful expression.",
+        "boundary": "This is a small group with varied examples of joy. Use appearance-and-reputation when the issue is how others interpret a public image."
+      },
+      {
+        "id": "knowledge-and-action",
+        "summary": "Knowledge, plans, and words matter when they lead to capable action and useful results.",
+        "boundary": "Focus on applying knowledge and carrying work through. Use understanding-before-acting for analysis before action, and perseverance-and-diligence for sustained effort over time."
+      },
+      {
+        "id": "leadership-and-humility",
+        "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
+        "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions."
+      },
+      {
+        "id": "mercy-and-justice",
+        "summary": "Hold together fairness, accountability, repentance, and mercy when responding to human error or wrongdoing.",
+        "boundary": "Mercy does not always mean excusing or ignoring harm. Use grace-and-trust for the prior relationship of trust, and personal-renewal-and-forgiveness for one's own transformation."
+      },
+      {
+        "id": "perseverance-and-diligence",
+        "summary": "Make progress through discipline, steady work, repeated effort, habit formation, and continued development of skill.",
+        "boundary": "Focus on persistence and practice. Use growth-through-trials when hardship is chiefly a teacher, and prioritizing-what-matters when choosing where effort belongs."
+      },
+      {
+        "id": "personal-renewal-and-forgiveness",
+        "summary": "Recognize one's failures, turn from harmful patterns, make peace with the past, and become capable of living differently.",
+        "boundary": "Focus on self-examination and personal change. Use mercy-and-justice when the main subject is forgiving or judging someone else."
+      },
+      {
+        "id": "prioritizing-what-matters",
+        "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
+        "boundary": "Focus on the importance of what one chooses. Use suitable-burdens-and-capacity for whether a particular workload or demand is manageable."
+      },
+      {
+        "id": "priority-of-relationships",
+        "summary": "Treat family, partners, children, and close responsibilities as more important than career, wealth, or convenience.",
+        "boundary": "Focus on enduring relational obligations and presence. Use friendship-and-chosen-connection for freely chosen friendship and companionship."
+      },
+      {
+        "id": "prudence",
+        "summary": "Use practical care and foresight with money, possessions, investments, household order, and limited resources.",
+        "boundary": "Focus on sound practical stewardship. Use prioritizing-what-matters when the issue is values or meaning rather than resource management."
+      },
+      {
+        "id": "searching-for-safety",
+        "summary": "Consider the desire for security and protection, and the risks or costs of making safety one's highest aim.",
+        "boundary": "The small group includes spiritual, mortal, and social ideas of security. Use fear-of-the-unknown for anxiety about uncertainty, and check each text against the group's actual range."
+      },
+      {
+        "id": "seeking-and-giving-guidance",
+        "summary": "Seek, offer, evaluate, and receive advice or teaching; learn from experience, capable people, and one's own inquiry.",
+        "boundary": "Focus on learning and guidance. Use uncomfortable-truth for criticism specifically, or clear-and-concise-communication for how a message is expressed."
+      },
+      {
+        "id": "selfish-motives-and-behavior",
+        "summary": "Recognize self-serving motives, manipulation, hypocrisy, exploitation, and the misuse of power or moral language for personal advantage.",
+        "boundary": "Focus on the motive behind conduct, not merely its public appearance. The group contains some political and workplace commentary, so do not treat it as a catch-all for disagreement or criticism."
+      },
+      {
+        "id": "setting-boundaries",
+        "summary": "Protect one's time, energy, attention, autonomy, and dignity by setting limits, declining unreasonable demands, and choosing what to accept.",
+        "boundary": "Focus on asserting or protecting a personal limit. Use suitable-burdens-and-capacity for matching demands to ability and resources."
+      },
+      {
+        "id": "sincerity-of-speech",
+        "summary": "Speak from genuine conviction and truth rather than performing, flattering, or calculating an image for the audience.",
+        "boundary": "Focus on authenticity and intent. Use clear-and-concise-communication for clarity, and uncomfortable-truth for facing or delivering unwelcome truth."
+      },
+      {
+        "id": "strength-from-god",
+        "summary": "Understand strength, success, authority, and humility through dependence on God's favor, guidance, or power.",
+        "boundary": "Focus on God as the source of strength or success. Use trusting-god-through-uncertainty when the emphasis is confidence in uncertain outcomes."
+      },
+      {
+        "id": "stubbornness-and-condemnation",
+        "summary": "Texts about condemnation, resistance to returning to truth, hardened attitudes, and spiritual consequences.",
+        "boundary": "The group is conceptually mixed, with some texts on confession or maturity. Check actual members closely; do not use it as a general category for disagreement or disapproval."
+      },
+      {
+        "id": "suitable-burdens-and-capacity",
+        "summary": "Match work, pressure, responsibility, and criticism to a person's capacity, preparation, time, and available resources.",
+        "boundary": "Focus on whether a demand is proportionate and actionable. Use setting-boundaries for the person's response to a demand, and perseverance-and-diligence for sustained effort."
+      },
+      {
+        "id": "the-evil-within",
+        "summary": "Notice harmful or deceptive evil that is concealed beneath harmless, attractive, or apparently virtuous appearances.",
+        "boundary": "Focus on hidden danger or deception in a person, claim, or situation. Use flesh-or-spirit for one's own impulses and inner self-command."
+      },
+      {
+        "id": "the-gift-of-talent",
+        "summary": "Recognize aptitude and ability, how talent grows through suitable challenges, and how achievement relates to opportunity and starting conditions.",
+        "boundary": "Focus on capability and fit. Use perseverance-and-diligence for effort and practice, or suitable-burdens-and-capacity for the demands placed on someone."
+      },
+      {
+        "id": "the-good-and-the-bad-servant",
+        "summary": "The conduct and value of a subordinate, assistant, or employee: competence, loyal service, honest judgment, and freedom from empty flattery.",
+        "boundary": "Focus on the person serving and the quality of that service. Use leadership-and-humility for the conduct and responsibilities of the leader."
+      },
+      {
+        "id": "the-people-around-you",
+        "summary": "Judge, choose, and respond to the people and social environments around you, including their influence, character, and compatibility.",
+        "boundary": "The group is varied and includes trust, influence, and social judgments. Use friendship-and-chosen-connection for mutual friendship, and validate borderline fits against actual members."
+      },
+      {
+        "id": "the-power-of-thought",
+        "summary": "The role of thought, belief, imagination, and mental framing in shaping understanding, motivation, and what people create or do.",
+        "boundary": "Focus on thought as a formative force. Use knowledge-and-action for applying knowledge, and understanding-spiritual-reality for spiritual claims about reality."
+      },
+      {
+        "id": "the-strength-of-love-or-weapons",
+        "summary": "Love, sacrifice, and moral resistance can transform or oppose injustice more deeply than intimidation or weapons.",
+        "boundary": "Focus on love as an alternative to force. Use warmth-and-coldness for everyday interpersonal warmth and mercy-and-justice for responses to wrongdoing."
+      },
+      {
+        "id": "the-world-is-cursed",
+        "summary": "The world and its institutions are imperfect and cannot be made wholly righteous by human plans; the texts contrast worldly conditions with spiritual values.",
+        "boundary": "This is a religious and social critique, not a general bucket for political opinions or hardship. Compare each candidate with the group's actual spiritual framing."
+      },
+      {
+        "id": "this-world-or-the-next",
+        "summary": "Weigh present worldly status, wealth, and ambition against spiritual value, eternal life, and the limits of what can be kept.",
+        "boundary": "Focus on the contrast between worldly and eternal priorities. Use fulfillment-in-gods-purpose for meaningful service in the present, and trusting-god-through-uncertainty for trust in outcomes."
+      },
+      {
+        "id": "trusting-god-through-uncertainty",
+        "summary": "Rely on God when plans, justice, safety, or the future are uncertain, while continuing to act faithfully in the present.",
+        "boundary": "Focus on the response of trust. Use gods-ways-and-unexpected-meaning when interpreting why events happen, and strength-from-god when emphasizing divine empowerment."
+      },
+      {
+        "id": "uncomfortable-truth",
+        "summary": "Face, accept, and communicate truth even when it is uncomfortable; honest criticism can support growth while flattery or denial can mislead.",
+        "boundary": "Focus on the truth and how people receive it. Use gentle-and-harsh-words for delivery, or sincerity-of-speech for the speaker's authenticity."
+      },
+      {
+        "id": "uncovering-problems-early",
+        "summary": "Notice risks, warnings, and small or hidden problems early so they can be understood and addressed before their effects grow.",
+        "boundary": "Focus on early detection and timely response. Use addressing-root-causes when the central concern is the underlying cause rather than when the problem is noticed."
+      },
+      {
+        "id": "understanding-before-acting",
+        "summary": "Observe, investigate, clarify facts, consider alternatives, and understand complexity before committing to a decision or action.",
+        "boundary": "Focus on analysis and preparation. Use giving-ideas-time for incubation and uncovering-problems-early for early warnings."
+      },
+      {
+        "id": "understanding-spiritual-reality",
+        "summary": "Reflect on spiritual dimensions of reality, the limits of human or academic knowledge, and how faith can shape understanding of life and time.",
+        "boundary": "This is a small, varied group. Use it for reflection on spiritual knowledge or realities, not simply because a text mentions God."
+      },
+      {
+        "id": "warmth-and-coldness",
+        "summary": "How emotional warmth, affection, openness, and kindness create connection, while coldness or hostility creates distance.",
+        "boundary": "Focus on relational warmth and its effects. Use gentle-and-harsh-words for verbal correction and priority-of-relationships for family obligations."
+      }
+    ]
+  }
+}
