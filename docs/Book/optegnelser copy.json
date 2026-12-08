@@ -22,7 +22,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2022-07-31T00:00:00.000Z",
-    "text": "Et uprøvet menneske har nemt ved at vælge det onde."
+    "text": "Et uprøvet menneske har nemt ved at vælge det onde.",
+    "similarityClusterId": "growth-through-trials--inexperience-and-temptation",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "perseverance-and-diligence",
@@ -42,7 +44,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2022-07-31T00:00:00.000Z",
-    "text": "I kampsporten er det sorte bælte et tegn på menneskest beståelse af en lang række tests. Men målet er at være den samme som før, bare i en mere testet udgave."
+    "text": "I kampsporten er det sorte bælte et tegn på menneskest beståelse af en lang række tests. Men målet er at være den samme som før, bare i en mere testet udgave.",
+    "similarityClusterId": "growth-through-trials--challenges-and-growth",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "faithful-sufferance-and-reward",
@@ -67,7 +71,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2022-05-31T00:00:00.000Z",
-    "text": "Det onde er tiltrækkende for det uerfarne og nysgerrige sind indtil det ved nærmere kendskab bliver overbevist om, at det er til ringe nytte."
+    "text": "Det onde er tiltrækkende for det uerfarne og nysgerrige sind indtil det ved nærmere kendskab bliver overbevist om, at det er til ringe nytte.",
+    "similarityClusterId": "growth-through-trials--inexperience-and-temptation",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "counsel-and-involvement-in-change",
@@ -87,12 +93,16 @@
   {
     "groupId": "grace-and-trust",
     "date": "2022-05-31T00:00:00.000Z",
-    "text": "Tillid belønnes ofte gavmildt."
+    "text": "Tillid belønnes ofte gavmildt.",
+    "similarityClusterId": "grace-and-trust--trust-and-warranted-confidence",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2022-05-31T00:00:00.000Z",
-    "text": "Den som er mindre blødagtig i sine reaktioner på andres uopdragenheder, bruger mindre tid på hårde irettesættelser."
+    "text": "Den som er mindre blødagtig i sine reaktioner på andres uopdragenheder, bruger mindre tid på hårde irettesættelser.",
+    "similarityClusterId": "gentle-and-harsh-words--anger-and-restraint",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "uncomfortable-truth",
@@ -122,7 +132,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2022-04-30T00:00:00.000Z",
-    "text": "Kan du sige det samme på en sød og munter måde, hvorfor så gøre det hårdt og konfronterende."
+    "text": "Kan du sige det samme på en sød og munter måde, hvorfor så gøre det hårdt og konfronterende.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "uncomfortable-truth",
@@ -170,12 +182,12 @@
     "text": "Den gode tjener skaber den afklaring, som der er behov for, og blander sig selv uden om. De følelser, som er forbundet med sagen, holder denne sig uden for. Selv forslag til en måde at stille spørgsmålet på baseret på en dyb indlevelse i sagen og de følelser, folk forbinder med den, er ment som en afklaring."
   },
   {
-    "groupId": "grace-and-trust",
+    "groupId": "priority-of-relationships",
     "date": "2022-03-31T00:00:00.000Z",
     "text": "Det er mere afskyeligt at blive ledt på afveje af nogen, som er betroet til at inspirere og retlede end af nogen, som aldrig har vedkendt sig noget ansvar."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "dangerous-love",
     "date": "2022-03-31T00:00:00.000Z",
     "text": "Kærlighed mellem mand og kvinde kan være dødelig for den, som indlader sig med én, der ikke kan rumme den."
   },
@@ -190,7 +202,7 @@
     "text": "Har du en dygtig underordnet, som du kan fornemme sætter sig selv i din tjeneste, så vis tillid og taknemmelighed, for at denne ikke skal blive mere forbeholdende."
   },
   {
-    "groupId": "grace-and-trust",
+    "groupId": "setting-boundaries",
     "date": "2022-02-28T00:00:00.000Z",
     "text": "Vær kortfattet og præcis og levn ikke plads til undvigelser og udflugter, før den underordnede har vundet din tillid og viser den fornødne respekt."
   },
@@ -202,7 +214,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2022-02-28T00:00:00.000Z",
-    "text": "For lidt alvor kan få en person til at fremstå ufølsom og uvidende. For meget kan opfattes som et tegn på angst og usikkerhed."
+    "text": "For lidt alvor kan få en person til at fremstå ufølsom og uvidende. For meget kan opfattes som et tegn på angst og usikkerhed.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "fresh-perspectives-and-change",
@@ -222,12 +236,16 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2022-01-31T00:00:00.000Z",
-    "text": "Mennesket er fejlbarligt. Hold hverken igen med anger eller tilgivelse."
+    "text": "Mennesket er fejlbarligt. Hold hverken igen med anger eller tilgivelse.",
+    "similarityClusterId": "mercy-and-justice--forgiveness-with-accountability",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2022-01-31T00:00:00.000Z",
-    "text": "Man kan ikke byde et dannet og velbevandret menneske en plump og simpel kritik eller mistænkeliggørelse. Det høje skal mødes med højværdighed. Det lave med opdragelse."
+    "text": "Man kan ikke byde et dannet og velbevandret menneske en plump og simpel kritik eller mistænkeliggørelse. Det høje skal mødes med højværdighed. Det lave med opdragelse.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 7
   },
   {
     "groupId": "gods-recognition-or-mans",
@@ -300,12 +318,12 @@
     "text": "Man kan kende et menneske på dets måde at træffe egne beslutninger på under store livsbegivenheder. Er det modigt eller kontrollerende. Selvsikkert eller defensivt. Gavmildt eller påholdende. Yndefuldt eller mukkende."
   },
   {
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "horse-wisdom",
     "date": "2021-09-30T00:00:00.000Z",
     "text": "Hestekundskab er en livskundskab og en værdifuld arv, som hestene kan give generation efter generation."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "horse-wisdom",
     "date": "2021-09-30T00:00:00.000Z",
     "text": "Det må være meget sørgmodigt, at sige farvel til sin hest. Så meget desto mere vigtigt er det, at det sker så værdigt som muligt."
   },
@@ -337,7 +355,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2021-09-30T00:00:00.000Z",
-    "text": "Man kan elske nogen, som i deres uvidenhed og livsførelse er til skade for andre og dem selv, men man bør ikke have nogen andel i deres ødelæggelser."
+    "text": "Man kan elske nogen, som i deres uvidenhed og livsførelse er til skade for andre og dem selv, men man bør ikke have nogen andel i deres ødelæggelser.",
+    "similarityClusterId": "mercy-and-justice--forgiveness-with-accountability",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "understanding-spiritual-reality",
@@ -370,7 +390,7 @@
     "text": "Ikke dit spejlbillede. Se efter den sindstilstand du har ledt dig selv hen i."
   },
   {
-    "groupId": "mercy-and-justice",
+    "groupId": "clear-and-concise-communication",
     "date": "2021-07-31T00:00:00.000Z",
     "text": "Kan du ikke yde et øjeblik retfærdighed med ord, så vær hellere stille."
   },
@@ -380,14 +400,16 @@
     "text": "Med tiden vil de relevante ord flyde af sig selv."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "husband-and-wife",
     "date": "2021-07-31T00:00:00.000Z",
     "text": "Det er afskyeligt at vælge en partner af ydre materielle årsager og uden at elske denne."
   },
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2021-06-30T00:00:00.000Z",
-    "text": "Den, der farer hurtigt op mod andre, ledes ofte ved sine fejltrin den efterfølgende tid."
+    "text": "Den, der farer hurtigt op mod andre, ledes ofte ved sine fejltrin den efterfølgende tid.",
+    "similarityClusterId": "gentle-and-harsh-words--anger-and-restraint",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "this-world-or-the-next",
@@ -477,7 +499,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2021-03-31T00:00:00.000Z",
-    "text": "Hver gang, jeg tror jeg er blevet klog, går der ikke lang tid før jeg indser, hvor dum jeg har været."
+    "text": "Hver gang, jeg tror jeg er blevet klog, går der ikke lang tid før jeg indser, hvor dum jeg har været.",
+    "similarityClusterId": "mercy-and-justice--human-fallibility-and-forbearance",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "clear-and-concise-communication",
@@ -557,7 +581,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2020-11-30T00:00:00.000Z",
-    "text": "Den, som påtager sig at skabe store forandringer, har vanskeligt ved at undgå at slippe stødende bemærkninger ud i kampens hede."
+    "text": "Den, som påtager sig at skabe store forandringer, har vanskeligt ved at undgå at slippe stødende bemærkninger ud i kampens hede.",
+    "similarityClusterId": "gentle-and-harsh-words--power-and-context",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "understanding-before-acting",
@@ -592,7 +618,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2020-11-30T00:00:00.000Z",
-    "text": "Den som ikke fører en hård tone under pres, vækker større tillid."
+    "text": "Den som ikke fører en hård tone under pres, vækker større tillid.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 10
   },
   {
     "groupId": "seeking-and-giving-guidance",
@@ -612,7 +640,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2020-10-31T00:00:00.000Z",
-    "text": "Den som styres af djævelen gør nar af de vildfarne, frister og angriber dem, mens den, som følger Herren belærer og viser dem kærlighed."
+    "text": "Den som styres af djævelen gør nar af de vildfarne, frister og angriber dem, mens den, som følger Herren belærer og viser dem kærlighed.",
+    "similarityClusterId": "mercy-and-justice--graceful-response-to-wrongdoing",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "folly-and-entertainment",
@@ -627,7 +657,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2020-09-30T00:00:00.000Z",
-    "text": "Vi er alle stupide og latterlige på en måde."
+    "text": "Vi er alle stupide og latterlige på en måde.",
+    "similarityClusterId": "mercy-and-justice--human-fallibility-and-forbearance",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "gods-ways-and-unexpected-meaning",
@@ -637,12 +669,16 @@
   {
     "groupId": "growth-through-trials",
     "date": "2020-09-30T00:00:00.000Z",
-    "text": "Vi er som træernes løv, smukke og fulde af håb i ungdommen. Men vi lever ikke op til håbet. Vi ender med en krank skæbne efter livets prøvelser."
+    "text": "Vi er som træernes løv, smukke og fulde af håb i ungdommen. Men vi lever ikke op til håbet. Vi ender med en krank skæbne efter livets prøvelser.",
+    "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "growth-through-trials",
     "date": "2020-09-30T00:00:00.000Z",
-    "text": "Står der noget af ædel og værdig karakter tilbage, når vi er blevet lutret af tilværelsens ild, kommer vi til et nyt hjem. Ellers forsvinder vi som den tørre aske i vinden."
+    "text": "Står der noget af ædel og værdig karakter tilbage, når vi er blevet lutret af tilværelsens ild, kommer vi til et nyt hjem. Ellers forsvinder vi som den tørre aske i vinden.",
+    "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "stubbornness-and-condemnation",
@@ -707,7 +743,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2020-07-31T00:00:00.000Z",
-    "text": "Hellere lægge meget betoning på et mildt ord end slynge om sig med grove ord."
+    "text": "Hellere lægge meget betoning på et mildt ord end slynge om sig med grove ord.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "gods-ways-and-unexpected-meaning",
@@ -795,7 +833,7 @@
     "text": "Når man har gjodt sit arbejde og derpå tænkt over tingene, kan man dele sin mening. Gør man det før, vækker man anstød."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "husband-and-wife",
     "date": "2020-03-31T00:00:00.000Z",
     "text": "En tåbelig og uopdragen kone kan afkorte en mands liv. Det er vanskeligt at sige, hvad der er mest ærgerligt. At dø med bevidstheden om at man skiltes fra én man elskede højt. Eller at dø med bevidstheden om, at man mødte sit endeligt tidligt, for man blev sammen med én man ikke kunne døje."
   },
@@ -895,7 +933,7 @@
     "text": "Nogle mennesker passer deres job på overfladen, og tænker mindre på resultatet af deres arbejdsindsats."
   },
   {
-    "groupId": "mercy-and-justice",
+    "groupId": "uncomfortable-truth",
     "date": "2019-12-31T00:00:00.000Z",
     "text": "Hellere søge tilgivelse for ar opføre sig forkert og og have ret en opføre sig korrekt og tage fejl."
   },
@@ -917,7 +955,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2019-11-30T00:00:00.000Z",
-    "text": "Tåber skændes over alt det, som gik galt."
+    "text": "Tåber skændes over alt det, som gik galt.",
+    "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "seeking-and-giving-guidance",
@@ -987,7 +1027,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2019-10-31T00:00:00.000Z",
-    "text": "Hellere tage alle slags konflikter uden at skabe fjendskab end være konfliktsky og nære foragt."
+    "text": "Hellere tage alle slags konflikter uden at skabe fjendskab end være konfliktsky og nære foragt.",
+    "similarityClusterId": "grace-and-trust--cooperation-across-differences",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "prioritizing-what-matters",
@@ -997,7 +1039,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2019-10-31T00:00:00.000Z",
-    "text": "Anerkend aldrig mennesker uden at tænke på om de i det hele taget yder dig retfærdighed, hvis du vil have dem til at forstå deres urimelighed og respektere dig."
+    "text": "Anerkend aldrig mennesker uden at tænke på om de i det hele taget yder dig retfærdighed, hvis du vil have dem til at forstå deres urimelighed og respektere dig.",
+    "similarityClusterId": "mercy-and-justice--justice-and-mercy",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "setting-boundaries",
@@ -1012,7 +1056,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2019-09-30T00:00:00.000Z",
-    "text": "Opsøg ikke konflikt, men vær villig til at gå i rette med andre hvorsomhelst og nårsomhelst, for at du ikke skal brænde inde med noget. Men tal ikke mere hårdt end nødvendigt, for at du ikke skal pådrage dig skyld."
+    "text": "Opsøg ikke konflikt, men vær villig til at gå i rette med andre hvorsomhelst og nårsomhelst, for at du ikke skal brænde inde med noget. Men tal ikke mere hårdt end nødvendigt, for at du ikke skal pådrage dig skyld.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 6
   },
   {
     "groupId": "gods-recognition-or-mans",
@@ -1027,7 +1073,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2019-09-30T00:00:00.000Z",
-    "text": "Der lyttes mere til din magt end til din vilje."
+    "text": "Der lyttes mere til din magt end til din vilje.",
+    "similarityClusterId": "gentle-and-harsh-words--power-and-context",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "seeking-and-giving-guidance",
@@ -1127,7 +1175,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2019-04-30T00:00:00.000Z",
-    "text": "Den som har følt sig svag, uvidende og ubehageligt til mode, og har overvundet den følelse gennem tilegnelse af viden, er blevet klogere."
+    "text": "Den som har følt sig svag, uvidende og ubehageligt til mode, og har overvundet den følelse gennem tilegnelse af viden, er blevet klogere.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "selfish-motives-and-behavior",
@@ -1142,7 +1192,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2019-03-31T00:00:00.000Z",
-    "text": "Alle mennesker er uperfekte og begår fejl. Skulle man blive vred hver gang, ville man blive det hele tiden. Lad andres fejl fare, for at det ikke skygger for det du vil opnå."
+    "text": "Alle mennesker er uperfekte og begår fejl. Skulle man blive vred hver gang, ville man blive det hele tiden. Lad andres fejl fare, for at det ikke skygger for det du vil opnå.",
+    "similarityClusterId": "mercy-and-justice--human-fallibility-and-forbearance",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "priority-of-relationships",
@@ -1157,7 +1209,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2019-03-31T00:00:00.000Z",
-    "text": "Vrede og ubetænksomhed skaber unødige uenigheder."
+    "text": "Vrede og ubetænksomhed skaber unødige uenigheder.",
+    "similarityClusterId": "gentle-and-harsh-words--anger-and-restraint",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "flesh-or-spirit",
@@ -1170,7 +1224,7 @@
     "text": "Det er skadeligt for et folkestyre, når befolkningen konsekvent føres bag lyset, da det bliver et uoplyst folk."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "husband-and-wife",
     "date": "2019-02-28T00:00:00.000Z",
     "text": "Hellere blive sammen med en besværligt ægtefælle end at finde sammen med en nemmere partner, for ægteskabet er ikke til for din skyld."
   },
@@ -1205,7 +1259,7 @@
     "text": "Tilhørere gør et godt ord bedre og et dårligt ord værrre."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "husband-and-wife",
     "date": "2019-01-31T00:00:00.000Z",
     "text": "Kan du ikke blive enig med din ægtefælle, så lad ikke stridighederne køre op i en spids. En konflikt kan lægge sig igen, mens savnet af en far forbliver uforståeligt."
   },
@@ -1262,7 +1316,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2018-11-30T00:00:00.000Z",
-    "text": "Nogle gange er den klogeste person tilstede én, som har begået en masse fejltrin, og ikke ønsker at gentage dem."
+    "text": "Nogle gange er den klogeste person tilstede én, som har begået en masse fejltrin, og ikke ønsker at gentage dem.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "appearance-and-reputation",
@@ -1292,7 +1348,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2018-08-31T00:00:00.000Z",
-    "text": "Er du i selskab med folk af en anden observans, så vær ikke konfrontatorisk med mindre det tjener et formål, for ikke at skabe unødvendige meningssammenstød."
+    "text": "Er du i selskab med folk af en anden observans, så vær ikke konfrontatorisk med mindre det tjener et formål, for ikke at skabe unødvendige meningssammenstød.",
+    "similarityClusterId": "grace-and-trust--cooperation-across-differences",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "flesh-or-spirit",
@@ -1362,7 +1420,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2018-07-31T00:00:00.000Z",
-    "text": "Er der god mad på bordet kan selv arge fjender holde ud at være i rum sammen."
+    "text": "Er der god mad på bordet kan selv arge fjender holde ud at være i rum sammen.",
+    "similarityClusterId": "grace-and-trust--cooperation-across-differences",
+    "orderWithinCluster": 7
   },
   {
     "groupId": "the-world-is-cursed",
@@ -1400,7 +1460,7 @@
     "text": "De fleste opgaver nemme for den, som har tiden og ressourcerne."
   },
   {
-    "groupId": "grace-and-trust",
+    "groupId": "priority-of-relationships",
     "date": "2018-06-30T00:00:00.000Z",
     "text": "Er kærlighed det højeste gode, så er iloyalitet og svigt blandt de dybeste onder."
   },
@@ -1422,7 +1482,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2018-06-30T00:00:00.000Z",
-    "text": "Jo hurtigere du går i rette med en person, des mere uforberedt er personen på at yde modstand."
+    "text": "Jo hurtigere du går i rette med en person, des mere uforberedt er personen på at yde modstand.",
+    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "clear-and-concise-communication",
@@ -1452,7 +1514,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2018-05-31T00:00:00.000Z",
-    "text": "Venskabelighed hjælper til at overkomme politiske uenigheder."
+    "text": "Venskabelighed hjælper til at overkomme politiske uenigheder.",
+    "similarityClusterId": "grace-and-trust--cooperation-across-differences",
+    "orderWithinCluster": 6
   },
   {
     "groupId": "friendship-and-chosen-connection",
@@ -1477,7 +1541,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2018-05-31T00:00:00.000Z",
-    "text": "Den, som forpligter sig til et mål uden at vide, om han kan leve op til alle forventninger, vokser med opgaven.."
+    "text": "Den, som forpligter sig til et mål uden at vide, om han kan leve op til alle forventninger, vokser med opgaven..",
+    "similarityClusterId": "growth-through-trials--challenges-and-growth",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "warmth-and-coldness",
@@ -1522,17 +1588,23 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2018-03-31T00:00:00.000Z",
-    "text": "Den, som angriber en retfærdig, styrer mod afgrunden. Den, som vinder uden at have retten på sin side, går et større nederlag imøde."
+    "text": "Den, som angriber en retfærdig, styrer mod afgrunden. Den, som vinder uden at have retten på sin side, går et større nederlag imøde.",
+    "similarityClusterId": "mercy-and-justice--justice-and-mercy",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "growth-through-trials",
     "date": "2018-03-31T00:00:00.000Z",
-    "text": "Nogle siger, at det gode i livet ikke er en destination, men en måde at rejse på. Dog er rejsen et middel til dannelse og forædling af karakteren."
+    "text": "Nogle siger, at det gode i livet ikke er en destination, men en måde at rejse på. Dog er rejsen et middel til dannelse og forædling af karakteren.",
+    "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2018-03-31T00:00:00.000Z",
-    "text": "Hellere en til tider ubehagelig opdragelse end at lære tingene på den  hårde måde."
+    "text": "Hellere en til tider ubehagelig opdragelse end at lære tingene på den  hårde måde.",
+    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "prioritizing-what-matters",
@@ -1542,10 +1614,12 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2018-03-31T00:00:00.000Z",
-    "text": "Er man sin opgave voksen straffer man ikke unge mennesker for deres forseelser uden først at have set dem i øjnene og givet klar besked."
+    "text": "Er man sin opgave voksen straffer man ikke unge mennesker for deres forseelser uden først at have set dem i øjnene og givet klar besked.",
+    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
+    "orderWithinCluster": 2
   },
   {
-    "groupId": "grace-and-trust",
+    "groupId": "priority-of-relationships",
     "date": "2018-03-31T00:00:00.000Z",
     "text": "Svigt ikke den, du er betroet ansvar for. Gengæld, den som viser dig tillid, efter samme mål."
   },
@@ -1562,7 +1636,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2018-02-28T00:00:00.000Z",
-    "text": "Det er nemmest at være god fra et stærkt ståsted."
+    "text": "Det er nemmest at være god fra et stærkt ståsted.",
+    "similarityClusterId": "mercy-and-justice--graceful-response-to-wrongdoing",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "strength-from-god",
@@ -1652,7 +1728,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2017-09-30T00:00:00.000Z",
-    "text": "Det har mere betydning, hvad man gør med det, man har, end hvor meget man har. Hvad gør en velbjerget selvskabt mand, hvis han en dag mister det hele. For det er der en del velhavende, som har prøvet."
+    "text": "Det har mere betydning, hvad man gør med det, man har, end hvor meget man har. Hvad gør en velbjerget selvskabt mand, hvis han en dag mister det hele. For det er der en del velhavende, som har prøvet.",
+    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "knowledge-and-action",
@@ -1680,7 +1758,7 @@
     "text": "Selv en anselig formue er intet værd i hænderne på en tåbe."
   },
   {
-    "groupId": "mercy-and-justice",
+    "groupId": "grace-and-trust",
     "date": "2017-09-30T00:00:00.000Z",
     "text": "Optræder nogen overfor dig på en uhensigtsmæssig måde, så husk at jo bedre din reaktion er overfor dem, des mere står de i gæld til dig."
   },
@@ -1697,7 +1775,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2017-08-31T00:00:00.000Z",
-    "text": "Hellere udsætte sig selv for verdens prøvelser og fristelser og lære at mestre dem end at holde sig tilbage og forblive enfoldig og ufrugtbar."
+    "text": "Hellere udsætte sig selv for verdens prøvelser og fristelser og lære at mestre dem end at holde sig tilbage og forblive enfoldig og ufrugtbar.",
+    "similarityClusterId": "growth-through-trials--inexperience-and-temptation",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "selfish-motives-and-behavior",
@@ -1757,7 +1837,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2017-06-30T00:00:00.000Z",
-    "text": "Livets strabadser kan lære én meget, hvoraf det højeste er at være tro mod sine beslutninger og dem, man elsker."
+    "text": "Livets strabadser kan lære én meget, hvoraf det højeste er at være tro mod sine beslutninger og dem, man elsker.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 7
   },
   {
     "groupId": "addressing-root-causes",
@@ -1767,7 +1849,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2017-05-31T00:00:00.000Z",
-    "text": "En mands bedste ideer lutres ved erfaringens prøvelser."
+    "text": "En mands bedste ideer lutres ved erfaringens prøvelser.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "the-world-is-cursed",
@@ -1887,7 +1971,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2017-03-31T00:00:00.000Z",
-    "text": "Den, som tiltaler sin næste med samme nænsomme indstilling som var det hans eget dyrebare lille barn, nyder størst lydhørhed."
+    "text": "Den, som tiltaler sin næste med samme nænsomme indstilling som var det hans eget dyrebare lille barn, nyder størst lydhørhed.",
+    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "selfish-motives-and-behavior",
@@ -1907,7 +1993,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2017-03-31T00:00:00.000Z",
-    "text": "Går det ned ad bakke for dig, så tab ikke modet, men værdsæt det, det du har, og gentænk dine muligheder."
+    "text": "Går det ned ad bakke for dig, så tab ikke modet, men værdsæt det, det du har, og gentænk dine muligheder.",
+    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "generosity-and-gratitude",
@@ -1932,7 +2020,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2017-02-28T00:00:00.000Z",
-    "text": "Dem, som bruger mere tid på at skaffe sig fjender end på at skaffe sig venner, får et problem."
+    "text": "Dem, som bruger mere tid på at skaffe sig fjender end på at skaffe sig venner, får et problem.",
+    "similarityClusterId": "grace-and-trust--friendship-and-goodwill",
+    "orderWithinCluster": 1
   },
   {
     "groupId": "perseverance-and-diligence",
@@ -1957,7 +2047,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2017-02-28T00:00:00.000Z",
-    "text": "Jeg har svært ved at fordømme andre, når jeg tænker på, hvor dum jeg selv har været. Ligesom jeg sætter pris på at have fået en blid behandling, vil jeg også give folk tid til at tage imod stille hentydninger."
+    "text": "Jeg har svært ved at fordømme andre, når jeg tænker på, hvor dum jeg selv har været. Ligesom jeg sætter pris på at have fået en blid behandling, vil jeg også give folk tid til at tage imod stille hentydninger.",
+    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "exlude-these-texts",
@@ -1967,7 +2059,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2017-01-31T00:00:00.000Z",
-    "text": "Bær over med fremmedes forventninger og sæt dig ikke imod, for hvad der er rimeligt, kan være noget andet for dem end for dig."
+    "text": "Bær over med fremmedes forventninger og sæt dig ikke imod, for hvad der er rimeligt, kan være noget andet for dem end for dig.",
+    "similarityClusterId": "grace-and-trust--cooperation-across-differences",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "the-people-around-you",
@@ -2077,7 +2171,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2016-12-31T00:00:00.000Z",
-    "text": "Giv ikke udtryk for at andre tager fejl, med mindre du ved det er tilfældet."
+    "text": "Giv ikke udtryk for at andre tager fejl, med mindre du ved det er tilfældet.",
+    "similarityClusterId": "grace-and-trust--trust-and-warranted-confidence",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "flesh-or-spirit",
@@ -2087,7 +2183,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2016-12-31T00:00:00.000Z",
-    "text": "Den som taler alvorligt og fast til sit barn og hjælper sit barn til at forstå livets forhold, kendes for at være et sødt og klogt menneske."
+    "text": "Den som taler alvorligt og fast til sit barn og hjælper sit barn til at forstå livets forhold, kendes for at være et sødt og klogt menneske.",
+    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "the-evil-within",
@@ -2112,7 +2210,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2016-11-30T00:00:00.000Z",
-    "text": "Gør andre noget du ikke ventede, så gå ud fra at der var en god grund til det og afklar så efterfølgende diskret, om det var tilfældet, for ikke unødigt at vise manglende tiltro."
+    "text": "Gør andre noget du ikke ventede, så gå ud fra at der var en god grund til det og afklar så efterfølgende diskret, om det var tilfældet, for ikke unødigt at vise manglende tiltro.",
+    "similarityClusterId": "grace-and-trust--trust-and-warranted-confidence",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "the-world-is-cursed",
@@ -2130,7 +2230,7 @@
     "text": "Sætter man sig for at lodde djævelens dybder, bliver man aldrig færdig."
   },
   {
-    "groupId": "growth-through-trials",
+    "groupId": "the-journey-of-our-life",
     "date": "2016-11-30T00:00:00.000Z",
     "text": "Unge mennesker tænker på at skabe sig et liv. Nogle vil ikke blot stræbe efter mere ansvar, men også efter et liv i overflod og uafhængiged. Det kan være svært at tiltrække deres opmærksomhed med et budskab om ydmyghed og tjeneste. De vil begynde deres åndelige søgen, når deres ambitioner falder til jorden, deres familie går i opløsning eller der sker andre ulykker, og deres liv udarter sig til noget, de ikke bryder sig om, og virker meningsløst. Herren og vi vil være der og tage imod dem.  De skal bygge sig selv op på et solidt fundament."
   },
@@ -2170,7 +2270,7 @@
     "text": "Find dig ikke i unødvendig dårlig behandling, men finder du dig i ringe behandling, som ingen rigtig kan gøre noget ved, så vil du blive påskønnet for det."
   },
   {
-    "groupId": "the-people-around-you",
+    "groupId": "husband-and-wife",
     "date": "2016-11-30T00:00:00.000Z",
     "text": "Gifter du dig med en menneskelig ruin, kan du bruge de første mange år på at udskifte og genopbygge."
   },
@@ -2192,7 +2292,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2016-10-31T00:00:00.000Z",
-    "text": "Sig ikke noget ubehageligt eller modstridende med mindre det er nødvendigt."
+    "text": "Sig ikke noget ubehageligt eller modstridende med mindre det er nødvendigt.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "clear-and-concise-communication",
@@ -2362,7 +2464,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2016-08-31T00:00:00.000Z",
-    "text": "Bag enhver succes ligger en fiasko."
+    "text": "Bag enhver succes ligger en fiasko.",
+    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
+    "orderWithinCluster": 6
   },
   {
     "groupId": "exlude-these-texts",
@@ -2477,7 +2581,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2016-05-31T00:00:00.000Z",
-    "text": "Folk glemmer guds godhed mod dem og så holder de deres egen fest og så kommer fjenden ind. Efter megen elendighed forbarmer Gud sig og der sker en genoprettelse. Historien gentager sig. Om og om igen."
+    "text": "Folk glemmer guds godhed mod dem og så holder de deres egen fest og så kommer fjenden ind. Efter megen elendighed forbarmer Gud sig og der sker en genoprettelse. Historien gentager sig. Om og om igen.",
+    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "flesh-or-spirit",
@@ -2552,7 +2658,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2016-04-30T00:00:00.000Z",
-    "text": "Vær personligt venlig ikke fordi mennesker er gode, men fordi de er onde. Barmhjertighed er den eneste vej frem. Som Jesus sagde: elsk din fjende."
+    "text": "Vær personligt venlig ikke fordi mennesker er gode, men fordi de er onde. Barmhjertighed er den eneste vej frem. Som Jesus sagde: elsk din fjende.",
+    "similarityClusterId": "mercy-and-justice--graceful-response-to-wrongdoing",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "folly-and-entertainment",
@@ -2575,12 +2683,12 @@
     "text": "Den, som har travlt med at skabe et resultat, går lige til sagen. Den, der ikke har gavn og nytte på sinde, har travlt med at gøre ting sværere end de er, for at få dem til at se ud af mere."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "husband-and-wife",
     "date": "2016-03-31T00:00:00.000Z",
     "text": "En mands lyst til sin hustru er som en festraket, der farer op og springer i luften i flotte farver."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "husband-and-wife",
     "date": "2016-03-31T00:00:00.000Z",
     "text": "Samhørighed mellem en mand og sin hustru er, når hun lægger sit hoved på hans bryst og døser hen i en følelse af tryghed og ro."
   },
@@ -2637,7 +2745,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2016-02-29T00:00:00.000Z",
-    "text": "Sårede følelser kommer man ikke langt med. Det første man må gøre for at vinde en anden for sig er at få denne til at føle sig godt tilpas."
+    "text": "Sårede følelser kommer man ikke langt med. Det første man må gøre for at vinde en anden for sig er at få denne til at føle sig godt tilpas.",
+    "similarityClusterId": "grace-and-trust--friendship-and-goodwill",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "knowledge-and-action",
@@ -2647,7 +2757,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2016-02-29T00:00:00.000Z",
-    "text": "Det bedste er at tilgive og insistere på, hvad der er rigtigt."
+    "text": "Det bedste er at tilgive og insistere på, hvad der er rigtigt.",
+    "similarityClusterId": "mercy-and-justice--forgiveness-with-accountability",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "personal-renewal-and-forgiveness",
@@ -2662,7 +2774,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2016-02-29T00:00:00.000Z",
-    "text": "En lille velanbragt provokation sagt med et smil kan være mere effektiv end en bombastisk anklage."
+    "text": "En lille velanbragt provokation sagt med et smil kan være mere effektiv end en bombastisk anklage.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 8
   },
   {
     "groupId": "understanding-before-acting",
@@ -2670,7 +2784,7 @@
     "text": "Den, som ved, hvad han gør, begår ikke fejl. Den, som overser, hvilke ting, der kan gå galt, begår fejl."
   },
   {
-    "groupId": "mercy-and-justice",
+    "groupId": "grace-and-trust",
     "date": "2016-02-29T00:00:00.000Z",
     "text": "Overvej at gøre det modsatte af, hvad man kan forvente, når andre byder dig en uretfærdighed af nød, for at opnå deres loyalitet."
   },
@@ -2717,12 +2831,16 @@
   {
     "groupId": "grace-and-trust",
     "date": "2016-01-31T00:00:00.000Z",
-    "text": "Der findes en god og en dårlig tolerance."
+    "text": "Der findes en god og en dårlig tolerance.",
+    "similarityClusterId": "grace-and-trust--cooperation-across-differences",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "grace-and-trust",
     "date": "2016-01-31T00:00:00.000Z",
-    "text": "Giv ikke mistillid til kende før det er fuldt retfærdiggjort."
+    "text": "Giv ikke mistillid til kende før det er fuldt retfærdiggjort.",
+    "similarityClusterId": "grace-and-trust--trust-and-warranted-confidence",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "prudence",
@@ -2742,7 +2860,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2015-12-31T00:00:00.000Z",
-    "text": "Ingen går gennem livet uden at opleve stor sorg. Det bedste er at besinde sig på sorgen og elske sin næste endnu højere på grund af den og derved udlede erfaring af den."
+    "text": "Ingen går gennem livet uden at opleve stor sorg. Det bedste er at besinde sig på sorgen og elske sin næste endnu højere på grund af den og derved udlede erfaring af den.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 8
   },
   {
     "groupId": "selfish-motives-and-behavior",
@@ -2772,7 +2892,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2015-11-30T00:00:00.000Z",
-    "text": "Det er vanskeligt at sige om skældud eller skamros er mest nytteløst for et barn. Hvad børn har brug for er forståelse."
+    "text": "Det er vanskeligt at sige om skældud eller skamros er mest nytteløst for et barn. Hvad børn har brug for er forståelse.",
+    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "friendship-and-chosen-connection",
@@ -2782,7 +2904,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2015-11-30T00:00:00.000Z",
-    "text": "Når andre svigter og du har ret til at sige noget vredt, så sig det på en venlig måde, der nemt kan forstås, for at du selv ikke skal miste noget, men have noget til gode."
+    "text": "Når andre svigter og du har ret til at sige noget vredt, så sig det på en venlig måde, der nemt kan forstås, for at du selv ikke skal miste noget, men have noget til gode.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 11
   },
   {
     "groupId": "leadership-and-humility",
@@ -2807,7 +2931,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2015-10-31T00:00:00.000Z",
-    "text": "Den, som kaster sig ud i en opgave, han tror han kan løse men uden at vide hvordan, opnår nye færdigheder og vokser med opgaven."
+    "text": "Den, som kaster sig ud i en opgave, han tror han kan løse men uden at vide hvordan, opnår nye færdigheder og vokser med opgaven.",
+    "similarityClusterId": "growth-through-trials--challenges-and-growth",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "appearance-and-reputation",
@@ -2827,7 +2953,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2015-10-31T00:00:00.000Z",
-    "text": "Et menneske uden stimulering og kærlighed bliver trist og modløst ligesåvel som plante, der ikke tilføres nok lys, luft og næring, kan blive tarvelig at kigge på."
+    "text": "Et menneske uden stimulering og kærlighed bliver trist og modløst ligesåvel som plante, der ikke tilføres nok lys, luft og næring, kan blive tarvelig at kigge på.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "warmth-and-coldness",
@@ -2872,7 +3000,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2015-09-30T00:00:00.000Z",
-    "text": "Vent med at påtale en fejl hos en anden, indtil du ved om personen allerede selv har set fejlen og tager hånd om den."
+    "text": "Vent med at påtale en fejl hos en anden, indtil du ved om personen allerede selv har set fejlen og tager hånd om den.",
+    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "seeking-and-giving-guidance",
@@ -2900,14 +3030,16 @@
     "text": "Brug kun penge på det der er nødvendigt."
   },
   {
-    "groupId": "this-world-or-the-next",
+    "groupId": "the-journey-of-our-life",
     "date": "2015-08-31T00:00:00.000Z",
     "text": "Når man opdager hvor dårligt det, som kommer fra menneskers mund er, og hvor usle og og uvidende dem, som man før har haft høj agtelse for, er, så forstår man at vejen til Guds rige er smal."
   },
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2015-08-31T00:00:00.000Z",
-    "text": "Den, som straks giver ondt af sig, når han ikke får sin vilje med andre mennesker, opnår intet. Den, som gør opmærksom på sin opfattelse og søger at forlige synspunkter, får imødekommet sine ønsker."
+    "text": "Den, som straks giver ondt af sig, når han ikke får sin vilje med andre mennesker, opnår intet. Den, som gør opmærksom på sin opfattelse og søger at forlige synspunkter, får imødekommet sine ønsker.",
+    "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "counsel-and-involvement-in-change",
@@ -2917,7 +3049,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2015-08-31T00:00:00.000Z",
-    "text": "Den eneste måde noget, som forekommer svært, kan blive nemt på, er at ved at opnå noget som er endnu vanskeligere. Det kræver ambitioner at hæve sin standard."
+    "text": "Den eneste måde noget, som forekommer svært, kan blive nemt på, er at ved at opnå noget som er endnu vanskeligere. Det kræver ambitioner at hæve sin standard.",
+    "similarityClusterId": "growth-through-trials--challenges-and-growth",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "understanding-spiritual-reality",
@@ -2932,7 +3066,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2015-07-31T00:00:00.000Z",
-    "text": "Vær opmærksom på, om du i en samtale er på vej ind i en konflikt. \nHvis du er, så hold inde og skift fokus hen på dette, \nda konflikten ellers kan blive større end stridspunktet i sig selv."
+    "text": "Vær opmærksom på, om du i en samtale er på vej ind i en konflikt. \nHvis du er, så hold inde og skift fokus hen på dette, \nda konflikten ellers kan blive større end stridspunktet i sig selv.",
+    "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "prioritizing-what-matters",
@@ -2962,7 +3098,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2015-07-31T00:00:00.000Z",
-    "text": "Vær kold overfor fornærmelser. Jo mere upåvirket i dit forehavende du er, des bedre. Bliver en fornærmelse ignoreret, har du vundet."
+    "text": "Vær kold overfor fornærmelser. Jo mere upåvirket i dit forehavende du er, des bedre. Bliver en fornærmelse ignoreret, har du vundet.",
+    "similarityClusterId": "gentle-and-harsh-words--anger-and-restraint",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "understanding-spiritual-reality",
@@ -2972,7 +3110,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2015-07-31T00:00:00.000Z",
-    "text": "Et menneske med en fysisk ulempe kan få større visdom af det end et menneske uden. For han forstår at han ikke kan få alt efter sit hoved, men lære at være glad alligevel. Mens ham, der ikke mangler noget særligt, har sværere ved at finde den glæde."
+    "text": "Et menneske med en fysisk ulempe kan få større visdom af det end et menneske uden. For han forstår at han ikke kan få alt efter sit hoved, men lære at være glad alligevel. Mens ham, der ikke mangler noget særligt, har sværere ved at finde den glæde.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 6
   },
   {
     "groupId": "the-strength-of-love-or-weapons",
@@ -2982,7 +3122,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2015-07-31T00:00:00.000Z",
-    "text": "Der er kundskab at udvinde af enhver forhindring."
+    "text": "Der er kundskab at udvinde af enhver forhindring.",
+    "similarityClusterId": "growth-through-trials--wisdom-through-adversity",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "folly-and-entertainment",
@@ -2990,7 +3132,7 @@
     "text": "Hellere en flittig person, som ikke står til at få noget forærende end en doven som har meget i vente. For man ved, hvad man har, ikke hvad eller hvornår, man får."
   },
   {
-    "groupId": "priority-of-relationships",
+    "groupId": "husband-and-wife",
     "date": "2015-07-31T00:00:00.000Z",
     "text": "Det er ikke svært at forstå, hvorfor nogle vælger at lade sig skille. Når en ægtefælle fremstår uattraktiv, ikke bidrager tilstrækkeligt til hjemmet, ikke tager et passende ansvar for børnenes opdragelse og kun bidrager begrænset økonomisk, kan skilsmisse umiddelbart forekomme som en fornuftig løsning. Men beslutningen om at blive hviler på tro og på opfattelsen af, at ægteskabet er en hellig pagt velsignet af Gud."
   },
@@ -3007,7 +3149,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2015-07-31T00:00:00.000Z",
-    "text": "Gengæld en ond handling med noget godt og vend et potentielt fjendskab til et loyalt venskab."
+    "text": "Gengæld en ond handling med noget godt og vend et potentielt fjendskab til et loyalt venskab.",
+    "similarityClusterId": "mercy-and-justice--graceful-response-to-wrongdoing",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "exlude-these-texts",
@@ -3092,7 +3236,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2015-05-31T00:00:00.000Z",
-    "text": "At bære nag tjener ikke noget formål. Det er at bære sig tåbeligt ad."
+    "text": "At bære nag tjener ikke noget formål. Det er at bære sig tåbeligt ad.",
+    "similarityClusterId": "mercy-and-justice--human-fallibility-and-forbearance",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "generosity-and-gratitude",
@@ -3157,12 +3303,16 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2015-04-30T00:00:00.000Z",
-    "text": "Det er forfærdelig frugtesløst at have en ukærlig eller aggressiv indgangsvinkel til andre mennesker."
+    "text": "Det er forfærdelig frugtesløst at have en ukærlig eller aggressiv indgangsvinkel til andre mennesker.",
+    "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "mercy-and-justice",
     "date": "2015-04-30T00:00:00.000Z",
-    "text": "Den, som forventer retfærdighed og håber på barmhjertighed, får den oftere end den, der foragter retfærdighed og forventer barmhjertighed."
+    "text": "Den, som forventer retfærdighed og håber på barmhjertighed, får den oftere end den, der foragter retfærdighed og forventer barmhjertighed.",
+    "similarityClusterId": "mercy-and-justice--justice-and-mercy",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "flesh-or-spirit",
@@ -3180,7 +3330,7 @@
     "text": "En ung mand kan have en tendens til hovmod, da han ikke har udviklet respekt, omsorg og omtanke, men tænker mest på sig selv og sin fremgang."
   },
   {
-    "groupId": "searching-for-safety",
+    "groupId": "the-journey-of-our-life",
     "date": "2015-04-30T00:00:00.000Z",
     "text": "Det er ret simpelt. Du er fuldkommen magtesløs, når din sidste tid kommer. Som en, der intet har, og som mangler alt. Åbnede man sit hjerte for Jesus og var kærlig mod sin næste, så kommer man i sikkerhed. Så har man velbehag hos Gud. Gjorde man det ikke, så får man at føle, hvad det vil sige. Det, man ikke forstod, kommer man til at forstå fuldt ud. Den smerte, man overlod andre til, får man at mærke på sin egen krop. Det man trænger til, skal man ikke få. Det, man beder om, skal ikke blive hørt. Der, hvor man håber at blive modtaget med kærlighed, får man ikke adgang. Der vil være som en ørkesløs evighed til erkendelse. På dette sted  der være jammer og gråd og fortrydelse, indtil alle de troløse til sidst skal kastes i den evige ild."
   },
@@ -3192,7 +3342,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2015-04-30T00:00:00.000Z",
-    "text": "Som du tilgiver kan du selv blive tilgivet. Hævner du dig, giver det dig ikke noget godt i vente. Jo mere ondskab du tilgiver, des mere har du til gode. Det er som at bære en velvilje med sig. Tilgivelse er ikke ligegyldighed. Lad ikke en forbryder gå fri. Kan det bringe ham nærmere Jesus, så fang ham og bring ham til erkendelse af, hvad han har gjort. Kan det skåne andre, så lås ham inde, indtil det er sikkert at lukke ham ud. Men tilgiv ham."
+    "text": "Som du tilgiver kan du selv blive tilgivet. Hævner du dig, giver det dig ikke noget godt i vente. Jo mere ondskab du tilgiver, des mere har du til gode. Det er som at bære en velvilje med sig. Tilgivelse er ikke ligegyldighed. Lad ikke en forbryder gå fri. Kan det bringe ham nærmere Jesus, så fang ham og bring ham til erkendelse af, hvad han har gjort. Kan det skåne andre, så lås ham inde, indtil det er sikkert at lukke ham ud. Men tilgiv ham.",
+    "similarityClusterId": "mercy-and-justice--forgiveness-with-accountability",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "selfish-motives-and-behavior",
@@ -3347,7 +3499,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2014-11-30T00:00:00.000Z",
-    "text": "Den, som har gennemgået hårde prøvelser og ved flid og omhu har skabt sig et godt livsfundament ved, at hans tid er kort. Han spilder ikke sin tid på at lytte til uvæsentlige ting, men ynder rene og helhjertede ord."
+    "text": "Den, som har gennemgået hårde prøvelser og ved flid og omhu har skabt sig et godt livsfundament ved, at hans tid er kort. Han spilder ikke sin tid på at lytte til uvæsentlige ting, men ynder rene og helhjertede ord.",
+    "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "setting-boundaries",
@@ -3382,7 +3536,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2014-10-31T00:00:00.000Z",
-    "text": "Indgå ikke i en uværdig strid. Lad dig ikke provokere, så du spilder din tid. Vælg dine kampe."
+    "text": "Indgå ikke i en uværdig strid. Lad dig ikke provokere, så du spilder din tid. Vælg dine kampe.",
+    "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "trusting-god-through-uncertainty",
@@ -3422,7 +3578,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2014-10-31T00:00:00.000Z",
-    "text": "Den, som anslår en pointe let lyttes der til med lydhørhed. Den som underdriver og er nænsom i sin kritik møder taknemmelighed."
+    "text": "Den, som anslår en pointe let lyttes der til med lydhørhed. Den som underdriver og er nænsom i sin kritik møder taknemmelighed.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 9
   },
   {
     "groupId": "sincerity-of-speech",
@@ -3452,7 +3610,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2014-09-30T00:00:00.000Z",
-    "text": "Reager ikke på andres forbandelser med mindre du har noget at miste ved ikke at gøre det."
+    "text": "Reager ikke på andres forbandelser med mindre du har noget at miste ved ikke at gøre det.",
+    "similarityClusterId": "gentle-and-harsh-words--anger-and-restraint",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "gods-ways-and-unexpected-meaning",
@@ -3485,7 +3645,7 @@
     "text": "Overvej, hvordan du skal udlægge et budskab, for at modtageren vil reagere, sådan som du ønsker, inden du taler."
   },
   {
-    "groupId": "mercy-and-justice",
+    "groupId": "grace-and-trust",
     "date": "2014-09-30T00:00:00.000Z",
     "text": "Skuffer en person en forventning, personen har skabt hos dig, så vinder du mest ved at lade det passere. Bebrejder du personen, skylder personen dig ikke noget. Lader du nåden råde, vil personen stå i gæld til dig og det er mere sandsynligt at personen vil forsøge at opveje det på et senere tidspunkt."
   },
@@ -3497,7 +3657,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2014-09-30T00:00:00.000Z",
-    "text": "Den, som overkommer en hindring kan snart efter glemme sine strabadser og tage det vundne for givet."
+    "text": "Den, som overkommer en hindring kan snart efter glemme sine strabadser og tage det vundne for givet.",
+    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "gods-ways-and-unexpected-meaning",
@@ -3545,7 +3707,7 @@
     "text": "Taler du ud fra en beregning af hvordan dit budskab vil blive modtaget og anvendt, satser du på dit eget interlekt. Taler du oprigtigt, så stoler du på guds visdom."
   },
   {
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "grace-and-trust",
     "date": "2013-12-31T00:00:00.000Z",
     "text": "Er der noget, som går dig på, og som du må skride ind overfor, så lad ikke din irritation skinne igennem, men bevar høflighed, respekt og venlighed. Om et stykke tid vil sagen måske være glemt, men man vil huske din opførsel."
   },
@@ -3582,7 +3744,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2013-12-31T00:00:00.000Z",
-    "text": "I et samfund eller i en gruppe mennesker kan der være en indestængt vrede, som gældende magtforhold ikke tillader kommer til udtryk. Giver man nogen anledning til at tage anstød af ens adfærd, kan man blive mål for aggressioner fra steder, man ikke havde ventet."
+    "text": "I et samfund eller i en gruppe mennesker kan der være en indestængt vrede, som gældende magtforhold ikke tillader kommer til udtryk. Giver man nogen anledning til at tage anstød af ens adfærd, kan man blive mål for aggressioner fra steder, man ikke havde ventet.",
+    "similarityClusterId": "gentle-and-harsh-words--power-and-context",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "fresh-perspectives-and-change",
@@ -3687,7 +3851,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2012-12-31T00:00:00.000Z",
-    "text": "Er man klar over at nogen forsætligt søger at provokere, kan man bedre afmåle sin reaktion og ikke tale over sig."
+    "text": "Er man klar over at nogen forsætligt søger at provokere, kan man bedre afmåle sin reaktion og ikke tale over sig.",
+    "similarityClusterId": "gentle-and-harsh-words--anger-and-restraint",
+    "orderWithinCluster": 6
   },
   {
     "groupId": "suitable-burdens-and-capacity",
@@ -3737,7 +3903,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Sig også ja til en opgave, der interesserer dig, som du ikke forstår helt, for du kan sandsynligvis ubemærket udlede de informationer, du mangler og forstå opgaven efter en drøftelse."
+    "text": "Sig også ja til en opgave, der interesserer dig, som du ikke forstår helt, for du kan sandsynligvis ubemærket udlede de informationer, du mangler og forstå opgaven efter en drøftelse.",
+    "similarityClusterId": "growth-through-trials--challenges-and-growth",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "understanding-before-acting",
@@ -3872,12 +4040,16 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Konfrontation er ikke motiverende."
+    "text": "Konfrontation er ikke motiverende.",
+    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "growth-through-trials",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Mennesket indser, at det må ændre sine mønstre, når der rokkes ved dets eksistensgrunddlag."
+    "text": "Mennesket indser, at det må ændre sine mønstre, når der rokkes ved dets eksistensgrunddlag.",
+    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "perseverance-and-diligence",
@@ -3912,7 +4084,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Undgå konfrontration ved at holde igen med de rigtige svar, og giv personen en chance for at gøre erkendelsen."
+    "text": "Undgå konfrontration ved at holde igen med de rigtige svar, og giv personen en chance for at gøre erkendelsen.",
+    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
+    "orderWithinCluster": 5
   },
   {
     "groupId": "understanding-before-acting",
@@ -3957,7 +4131,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Undgå at tale hårdt. Tal hårdt til en chef, og han kan se sig sur på dig og ændre din skæbne. Tal hårdt til en underordnet og du kan knuse personen."
+    "text": "Undgå at tale hårdt. Tal hårdt til en chef, og han kan se sig sur på dig og ændre din skæbne. Tal hårdt til en underordnet og du kan knuse personen.",
+    "similarityClusterId": "gentle-and-harsh-words--power-and-context",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "generosity-and-gratitude",
@@ -3967,7 +4143,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Giv ikke luft for vreden med mindre du har et mål hermed, for nogen tid efter kan alting have ændret sig, og så er det bedst ikke at have anstrengt forholdet til sine medmennesker."
+    "text": "Giv ikke luft for vreden med mindre du har et mål hermed, for nogen tid efter kan alting have ændret sig, og så er det bedst ikke at have anstrengt forholdet til sine medmennesker.",
+    "similarityClusterId": "gentle-and-harsh-words--anger-and-restraint",
+    "orderWithinCluster": 7
   },
   {
     "groupId": "friendship-and-chosen-connection",
@@ -4102,7 +4280,9 @@
   {
     "groupId": "growth-through-trials",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Der skal en vis grad af utilstrækkelighed til for at man kan flytte sine grænser og udvikle sig hurtigt."
+    "text": "Der skal en vis grad af utilstrækkelighed til for at man kan flytte sine grænser og udvikle sig hurtigt.",
+    "similarityClusterId": "growth-through-trials--challenges-and-growth",
+    "orderWithinCluster": 6
   },
   {
     "groupId": "perseverance-and-diligence",
@@ -4122,7 +4302,9 @@
   {
     "groupId": "mercy-and-justice",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Det er ikke retfærdighed at give til alle nødstedte, men en nådesgerning, da de selv kan være årsagen til deres nød."
+    "text": "Det er ikke retfærdighed at give til alle nødstedte, men en nådesgerning, da de selv kan være årsagen til deres nød.",
+    "similarityClusterId": "mercy-and-justice--justice-and-mercy",
+    "orderWithinCluster": 4
   },
   {
     "groupId": "appearance-and-reputation",
@@ -4152,7 +4334,9 @@
   {
     "groupId": "grace-and-trust",
     "date": "2009-12-31T00:00:00.000Z",
-    "text": "Det er vigtigere at kunne samarbejde med dem, man ikke kan lide end med dem, man godt kan, for at man ikke skal komme i unødvendige konflikter."
+    "text": "Det er vigtigere at kunne samarbejde med dem, man ikke kan lide end med dem, man godt kan, for at man ikke skal komme i unødvendige konflikter.",
+    "similarityClusterId": "grace-and-trust--cooperation-across-differences",
+    "orderWithinCluster": 2
   },
   {
     "groupId": "trusting-god-through-uncertainty",
@@ -4242,7 +4426,9 @@
   {
     "groupId": "gentle-and-harsh-words",
     "date": "2007-12-31T00:00:00.000Z",
-    "text": "Hold dig til sandheden men hold igen med alvoren."
+    "text": "Hold dig til sandheden men hold igen med alvoren.",
+    "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
+    "orderWithinCluster": 3
   },
   {
     "groupId": "perseverance-and-diligence",

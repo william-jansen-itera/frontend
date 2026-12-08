@@ -15,16 +15,18 @@ Use this workflow to organize a collection of short texts into thematic groups. 
 - Consider the text's meaning and purpose, not just shared keywords.
 - Compare it with existing groups and their representative texts. Choose an existing group when the thematic fit is clear.
 - When assigning a text, also look for closely similar ungrouped texts elsewhere in the source. Assign them to the same group when the fit is clear; do not force borderline texts into it.
+- Make a first pass through the source, assigning only clear matches. When a text is uncertain, leave it unassigned for now, record the uncertainty and continue with the rest of the source rather than stopping to resolve it immediately.
+- Keep first-pass uncertainty notes in a separate review document, not in the source records. For each text, include its full text, the reason the match is uncertain, plausible group IDs, and relevant comparisons with already-grouped texts.
 
 ## 3. Resolve uncertain matches with the user
 
-If no existing group is a good match:
+After the first pass, review the collected uncertain cases with the user as a batch. For each case:
 
 1. Search both grouped and ungrouped records for similar texts.
 2. Present the target text in full, along with full quotes of the closest examples and each example's current group ID.
-3. Suggest the closest example's group when appropriate, but ask the user to decide. If there is no useful example, ask whether to create a group or leave the text ungrouped.
+3. Explain the plausible group choices and the reason for uncertainty. Suggest the closest example's group when appropriate; if there is no useful example, ask whether to create a group or leave the text ungrouped.
 4. When offering a group choice, show **all current group IDs**, not just the likely candidates.
-5. Wait for the user's choice before changing an uncertain assignment.
+5. Wait for the user's choice before changing an uncertain assignment, then update the review notes to reflect the decision.
 
 Do not silently move a text that already belongs to another group. If it appears to be a strong candidate for a different group, present it and its current group for the user's selection.
 
@@ -45,6 +47,31 @@ After each coherent batch of edits:
 - Confirm record count is unchanged and no unintended fields or text changed.
 - Recount ungrouped records and group membership. If the task is to group every text, continue until none remain; otherwise report any intentionally ungrouped items.
 
-## 6. Report
+## 6. Create similarity clusters and order texts
+
+Do this after the broad thematic group is established. Similarity clusters are optional subgroups within a broad group; they express textual similarity, not chapter structure or a finished narrative.
+
+1. Read all texts in the broad group and identify those that share a close meaning, purpose, or repeated idea. Also treat directly related contrasts as similar: the same relationship or principle expressed in opposite or inverted directions can belong together. Compare meaning, not just keywords.
+2. Assign strongly related texts to provisional similarity clusters. Keep unrelated or borderline texts out rather than forcing a match. Do not change their broad `groupId`.
+3. Before fixing cluster boundaries, compare each text against the rest of the group, including texts in other provisional clusters. Look for a shared cause-and-effect pattern, consequence, or cycle even when the wording, subject, or scale differs. If closely related texts are split across clusters, merge or adjust the clusters when the underlying meaning warrants it.
+4. First arrange the clusters so that similar, repeated, or directly contrasting/inverted meanings are adjacent. Keep each cluster's texts together; do not interleave unrelated texts.
+5. Only after cluster membership and cluster adjacency are settled, decide the order within each cluster. Compare the texts inside each cluster and keep repetitions, close variations, and meaningfully opposed or inverted formulations next to each other. For example, in `growth-through-trials`, the texts about forgetting God's goodness after restoration and taking gains for granted after overcoming an obstacle are in the same cluster and should be adjacent in its internal order.
+6. Treat both ordering levels as provisional. Do not prioritize narrative flow or smooth transitions in this pass; transition smoothing can be done later.
+
+Store cluster definitions on the broad group, including an ID, title, summary, text count, and cluster `order`. On each clustered text, store its `similarityClusterId` and `orderWithinCluster`. Use IDs scoped to the broad group and positive, unique integer orders. Leave texts unclustered when no meaningful similarity cluster applies.
+
+Keep the source array order unchanged. When rendering the ordered text, sort clusters by their `order`, then their texts by `orderWithinCluster`.
+
+## 7. Verify clusters and ordering
+
+After each clustering or ordering pass:
+
+- Parse the source and outline files.
+- Verify each clustered text belongs to the intended broad group and references an existing cluster.
+- Confirm each cluster's text count matches its assigned records, and each ordering value is unique and complete within its scope.
+- Render the group using cluster order followed by text order. Check whether cross-cluster parallels should change cluster membership; within each cluster, inspect that related, repeated, and meaningfully opposed/inverted texts are adjacent and that no unrelated texts are interleaved.
+- Confirm source record count, original array order, and text content are unchanged.
+
+## 8. Report
 
 Summarize the assignments or group changes, report the remaining ungrouped count, and provide group counts when requested. Link the edited source file.
