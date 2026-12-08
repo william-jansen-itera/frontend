@@ -34,7 +34,7 @@ The user created `dangerous-love` for texts about a relationship with a woman un
 
 ## Review of first-pass assignments
 
-- Reviewed 396 of 431 first-pass assignments, bottom-up.
+- Reviewed 431 of 431 first-pass assignments, bottom-up.
 - Source index 560: kept in `stubbornness-and-condemnation`.
 - Source index 558: moved from `this-world-or-the-next` to `fulfillment-in-gods-purpose`, then moved by user request to `the-journey-of-our-life`.
 - Source index 557: kept in `the-world-is-cursed`.
@@ -431,6 +431,48 @@ The user created `dangerous-love` for texts about a relationship with a woman un
 - Source index 46: kept in `horse-wisdom`.
 - Source index 45: kept in `strength-from-god`.
 - Source index 44: moved from `suitable-burdens-and-capacity` to `uncovering-problems-early`.
+- Source index 43: moved from `understanding-before-acting` to `fresh-perspectives-and-change`.
+- Source index 42: kept in `generosity-and-gratitude`.
+- Source index 41: kept in `flesh-or-spirit`.
+- Source index 40: moved from `inner-happiness-and-outward-expression` to `perseverance-and-diligence`.
+- Source index 39: kept in `faithful-sufferance-and-reward`.
+- Source index 38: moved from `growth-through-trials` to `a-pure-heart`.
+- Source index 37: moved from `flesh-or-spirit` to `strength-from-god`.
+- Source index 36: moved from `mercy-and-justice` to `this-world-or-the-next`.
+- Source index 35: kept in `selfish-motives-and-behavior`.
+- Source index 34: kept in `priority-of-relationships`.
+- Source index 33: kept in `confidence-in-victory`, then moved by user request to `searching-for-safety`.
+- Source index 31: kept in `knowledge-and-action`.
+- Source index 30: moved from `generosity-and-gratitude` to `encouraging-and-developing-others`.
+- Source index 29: moved from `understanding-before-acting` to `encouraging-and-developing-others`.
+- Source index 28: kept in `warmth-and-coldness`.
+- Source index 27: kept in `appearance-and-reputation`.
+- Source index 26: kept in `the-power-of-thought`.
+- Source index 25: moved from `the-strength-of-love-or-weapons` to `setting-boundaries`.
+- Source index 24: kept in `warmth-and-coldness`.
+- Source index 23: moved from `understanding-spiritual-reality` to `heaven-or-hell`.
+- Source index 21: moved from `understanding-spiritual-reality` to `trusting-god-through-uncertainty`.
+- Source index 20: kept in `horse-wisdom`.
+- Source index 19: kept in `knowledge-and-action`.
+- Source index 18: moved from `perseverance-and-diligence` to `knowledge-and-action`.
+- Source index 17: kept in `prioritizing-what-matters`.
+- Source index 16: moved from `gods-ways-and-unexpected-meaning` to `choosing-the-right-time`.
+- Source index 15: kept in `priority-of-relationships`.
+- Source index 14: kept in `horse-wisdom`.
+- Source index 13: moved from `seeking-and-giving-guidance` to `encouraging-and-developing-others`.
+- Source index 10: kept in `stubbornness-and-condemnation`.
+- Source index 9: kept in `knowledge-and-action`.
+- Source index 8: kept in `flesh-or-spirit`.
+- Source index 7: kept in `flesh-or-spirit`; text is a truncated version of source index 8.
+- Source index 5: kept in `trusting-god-through-uncertainty`.
+- Source index 4: moved from `the-power-of-thought` to `grace-and-trust`.
+
+## Additional assigned-text review
+
+- Source index 3: kept in `gods-recognition-or-mans`.
+- Source index 2: kept in `understanding-spiritual-reality`.
+- Source index 1: moved from `selfish-motives-and-behavior` to `a-pure-heart`.
+- Source index 0: moved from `flesh-or-spirit` to `trusting-god-through-uncertainty`.
 
 ## Whole-source fit sweep: `the-journey-of-our-life`
 
