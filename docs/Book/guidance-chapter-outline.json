@@ -83,7 +83,7 @@
         "id": "counsel-and-involvement-in-change",
         "summary": "Bring people into decisions and changes through consultation, shared influence, clear aims, and attention to their concerns.",
         "boundary": "Focus on participation and securing workable involvement. Use fresh-perspectives-and-change for reconsidering methods or the merits of change itself.",
-        "textCount": 22
+        "textCount": 23
       },
       {
         "id": "encouraging-and-developing-others",
@@ -99,6 +99,12 @@
         "ignored": true
       },
       {
+        "id": "falling-from-grace",
+        "summary": "People who achieve success or power fairly but then lose sight of what brought them there, including contrasting examples of remaining faithful to those principles.",
+        "boundary": "Focus on what changes after success, including forgetting earlier struggles or values. Use personal-renewal-and-forgiveness for turning away from wrongdoing and seeking renewal.",
+        "textCount": 2
+      },
+      {
         "id": "faithful-sufferance-and-reward",
         "summary": "Endure suffering, loss, or death faithfully and consider its spiritual significance or promised reward.",
         "boundary": "Focus on faith and reward in suffering. Use growth-through-trials for lessons or character formed by hardship without that emphasis.",
@@ -108,7 +114,7 @@
         "id": "fear-of-the-unknown",
         "summary": "Uncertainty can make risks and tasks feel more frightening or difficult than they are; preparation and understanding can reduce that fear.",
         "boundary": "Use when fear of what is unknown is central. Use trusting-god-through-uncertainty when the central response is reliance on God.",
-        "textCount": 4
+        "textCount": 0
       },
       {
         "id": "flesh-or-spirit",
@@ -255,7 +261,7 @@
         "id": "growth-through-trials",
         "summary": "Hardship, failure, and demanding experience can teach, deepen character, and reveal capacities that ease would not develop.",
         "boundary": "Focus on what trials teach or form. Use perseverance-and-diligence for the sustained effort itself, or faithful-sufferance-and-reward for spiritual reward.",
-        "textCount": 27,
+        "textCount": 25,
         "similarityClusters": [
           {
             "id": "growth-through-trials--inexperience-and-temptation",
@@ -275,7 +281,7 @@
             "id": "growth-through-trials--failure-loss-and-recovery",
             "title": "Failure, loss, and recovery",
             "summary": "Setbacks and losses can prompt reflection, changed patterns, renewed purpose, or recovery.",
-            "textCount": 6,
+            "textCount": 4,
             "order": 3
           },
           {
@@ -384,7 +390,7 @@
         "id": "perseverance-and-diligence",
         "summary": "Make progress through discipline, steady work, repeated effort, habit formation, and continued development of skill.",
         "boundary": "Focus on persistence and practice. Use growth-through-trials when hardship is chiefly a teacher, and prioritizing-what-matters when choosing where effort belongs.",
-        "textCount": 33
+        "textCount": 34
       },
       {
         "id": "personal-renewal-and-forgiveness",
@@ -402,7 +408,7 @@
         "id": "prioritizing-what-matters",
         "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
         "boundary": "Focus on the importance of what one chooses. Use suitable-burdens-and-capacity for whether a particular workload or demand is manageable.",
-        "textCount": 38
+        "textCount": 39
       },
       {
         "id": "priority-of-relationships",
@@ -427,6 +433,12 @@
         "summary": "Use practical care and foresight with money, possessions, investments, household order, and limited resources.",
         "boundary": "Focus on sound practical stewardship. Use prioritizing-what-matters when the issue is values or meaning rather than resource management.",
         "textCount": 11
+      },
+      {
+        "id": "rebellious-spirit",
+        "summary": "Texts about a rebellious spirit, including opposition to social hierarchies and perceived conflict between groups.",
+        "boundary": "Focus on rebellion and opposition to established order; do not use as a general group for political or social commentary.",
+        "textCount": 0
       },
       {
         "id": "searching-for-safety",
@@ -546,7 +558,7 @@
         "id": "uncovering-problems-early",
         "summary": "Notice risks, warnings, and small or hidden problems early so they can be understood and addressed before their effects grow.",
         "boundary": "Focus on early detection and timely response. Use addressing-root-causes when the central concern is the underlying cause rather than when the problem is noticed.",
-        "textCount": 8
+        "textCount": 10
       },
       {
         "id": "understanding-before-acting",

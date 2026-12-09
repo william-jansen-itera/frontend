@@ -1044,7 +1044,7 @@
     "orderWithinCluster": 1
   },
   {
-    "groupId": "setting-boundaries",
+    "groupId": "prioritizing-what-matters",
     "date": "2019-09-30T00:00:00.000Z",
     "text": "Vær ligeglad med andres meninger, med mindre du har en tydelig grund til ikke at være det."
   },
@@ -2466,7 +2466,7 @@
     "date": "2016-08-31T00:00:00.000Z",
     "text": "Bag enhver succes ligger en fiasko.",
     "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
-    "orderWithinCluster": 6
+    "orderWithinCluster": 4
   },
   {
     "groupId": "exlude-these-texts",
@@ -2579,11 +2579,9 @@
     "text": "En smuk have passer ikke sig selv. Mennesker er sat i verden for at arbejde."
   },
   {
-    "groupId": "growth-through-trials",
+    "groupId": "falling-from-grace",
     "date": "2016-05-31T00:00:00.000Z",
-    "text": "Folk glemmer guds godhed mod dem og så holder de deres egen fest og så kommer fjenden ind. Efter megen elendighed forbarmer Gud sig og der sker en genoprettelse. Historien gentager sig. Om og om igen.",
-    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
-    "orderWithinCluster": 4
+    "text": "Folk glemmer guds godhed mod dem og så holder de deres egen fest og så kommer fjenden ind. Efter megen elendighed forbarmer Gud sig og der sker en genoprettelse. Historien gentager sig. Om og om igen."
   },
   {
     "groupId": "flesh-or-spirit",
@@ -2993,7 +2991,7 @@
     "text": "Er sandheden indlysende, behøver man ikke gøre sin vilje gældende."
   },
   {
-    "groupId": "fear-of-the-unknown",
+    "groupId": "perseverance-and-diligence",
     "date": "2015-09-30T00:00:00.000Z",
     "text": "Står man overfor en stor udfordring, giver det bedre overskud til at klare den og færre bekymringer at være forberedt på, hvad man gør i tilfælde af det ikke lykkes."
   },
@@ -3566,7 +3564,7 @@
     "text": "Har man en forventning om, at noget forholder sig på en bestemt måde, men ønsker alligevel at dobbelttjekke det, så gør opmærksom på dit forehavende, så folk ved at du deler deres forventning, og ikke er tåbelig."
   },
   {
-    "groupId": "fear-of-the-unknown",
+    "groupId": "counsel-and-involvement-in-change",
     "date": "2014-10-31T00:00:00.000Z",
     "text": "Den bedste måde at bevare menneskers sympati på er at sikre at de forstår ens motiver. Det, som er ukendt, kan nemt misforstås og tilskrives en negativ betydning."
   },
@@ -3655,11 +3653,9 @@
     "text": "Se ikke efter om noget sker, som du ønsker det, men efter om det som sker passer til dine behov. Sådan ved du at Gud er med dig."
   },
   {
-    "groupId": "growth-through-trials",
+    "groupId": "falling-from-grace",
     "date": "2014-09-30T00:00:00.000Z",
-    "text": "Den, som overkommer en hindring kan snart efter glemme sine strabadser og tage det vundne for givet.",
-    "similarityClusterId": "growth-through-trials--failure-loss-and-recovery",
-    "orderWithinCluster": 5
+    "text": "Den, som overkommer en hindring kan snart efter glemme sine strabadser og tage det vundne for givet."
   },
   {
     "groupId": "gods-ways-and-unexpected-meaning",
@@ -3896,7 +3892,7 @@
     "text": "Den hastighed, hvormed man løser et gennemskuet problemt er mange gange højere end den, hvormed man løser et, som ikke er gennemskuet på forhånd."
   },
   {
-    "groupId": "fear-of-the-unknown",
+    "groupId": "uncovering-problems-early",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Opgaver, man ikke kender løsningen på, føles større end de er. Vent derfor ikke med at begynde på opgaver, for at du ikke skal ængtes over opgaver, som nemt lader sig løse, og din byrde ikke skal føles tungere, end den er."
   },
@@ -4317,7 +4313,7 @@
     "text": "Hellere gribe fat om roden til en uoverensstemmelse, end at bruge kræfter på dens øvre forgreninger, for ellers vil modstanden vokse og brede sig og blive sværere at magte."
   },
   {
-    "groupId": "fear-of-the-unknown",
+    "groupId": "uncovering-problems-early",
     "date": "2009-12-31T00:00:00.000Z",
     "text": "Frygten for det ukendte er som regel overdreven."
   },
