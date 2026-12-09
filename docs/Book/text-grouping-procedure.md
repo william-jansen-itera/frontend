@@ -48,7 +48,19 @@ After each coherent batch of edits:
 - Confirm record count is unchanged and no unintended fields or text changed.
 - Recount ungrouped records and group membership. If the task is to group every text, continue until none remain; otherwise report any intentionally ungrouped items.
 
-## 6. Create similarity clusters and order texts
+## 6. Translate and review texts
+
+- Work through one broad thematic group at a time.
+- Translate into the missing language under `translations`; preserve the original `text`, its `groupId`, and all other source data.
+- Use already translated texts in the same group as context for terminology, idiom, and tone, but do not let them override the meaning of the source text.
+- Read each source and translation side by side. Ask whether they convey the same meaning, including qualifications, contrasts, and implied relationships. Correct omissions, additions, or shifts in meaning.
+- Then read the translation on its own. Replace overly literal phrasing, unclear references, and wording that does not make sense in context with natural language that remains faithful to the source. If the source itself is ambiguous, preserve that ambiguity where possible rather than inventing an interpretation.
+- Preserve the source's intensity and degree; do not flatten strong emotion or emphasis into milder wording. For example, translate `rejoice at` with `fryde sig over` rather than the more neutral `glæde sig over` when that stronger delight matters.
+- Prefer contextual meaning over word-for-word equivalence when a literal translation suggests the wrong relationship, quantity, or register. For example, use `gensidig forståelse` rather than `retfærdig aftale` when the intended point is mutual understanding, not a formal bargain; translate `what little they rightfully ask of you` as `den smule, de med rette beder dig om`, not `det lille`, when it refers to a small amount.
+- Review every translation in the group after drafting, not just individual sentences. Parse the source file and verify the group's record count, that every intended translation is populated, and that original texts and unrelated records remain unchanged.
+- If the translated texts will form a combined target-language collection, complete translation before finalizing similarity clusters. Treat existing clusters as a starting point to reuse or revise against the completed collection, not as work that must automatically be redone.
+
+## 7. Create similarity clusters and order texts
 
 Do this after the broad thematic group is established. Similarity clusters are optional subgroups within a broad group; they express textual similarity, not chapter structure or a finished narrative.
 
@@ -63,7 +75,7 @@ Store cluster definitions on the broad group, including an ID, title, summary, t
 
 Keep the source array order unchanged. When rendering the ordered text, sort clusters by their `order`, then their texts by `orderWithinCluster`.
 
-## 7. Verify clusters and ordering
+## 8. Verify clusters and ordering
 
 After each clustering or ordering pass:
 
@@ -73,6 +85,6 @@ After each clustering or ordering pass:
 - Render the group using cluster order followed by text order. Check whether cross-cluster parallels should change cluster membership; within each cluster, inspect that related, repeated, and meaningfully opposed/inverted texts are adjacent and that no unrelated texts are interleaved.
 - Confirm source record count, original array order, and text content are unchanged.
 
-## 8. Report
+## 9. Report
 
 Summarize the assignments or group changes, report the remaining ungrouped count, and provide group counts when requested. Link the edited source file.
