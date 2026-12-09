@@ -94,8 +94,8 @@
       {
         "id": "exlude-these-texts",
         "summary": "A heterogeneous holding group for texts marked for exclusion from the thematic wisdom groups; it is not a coherent topic.",
-        "boundary": "Do not use as a destination for an uncertain thematic fit. Its contents include varied commentary, a placeholder, and long-form material; reassess each item separately if this group is reviewed.",
-        "textCount": 30,
+        "boundary": "No texts are currently assigned. Keep this group ignored; do not use it as a destination for an uncertain thematic fit.",
+        "textCount": 0,
         "ignored": true
       },
       {

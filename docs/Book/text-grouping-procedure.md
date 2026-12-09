@@ -8,6 +8,7 @@ Use this workflow to organize a collection of short texts into thematic groups. 
 - Read the existing group IDs and, if available, consult the group catalog as an index to likely topics.
 - Validate a possible match against actual texts in the group; catalog summaries are not a substitute for reading them.
 - Keep the original file order, text, dates, spelling, punctuation, and other fields unchanged.
+- In bilingual records, preserve `text` for existing consumers and store only the other language in `translations` (for example, an English original has `translations.danish`); keep that value `null` until the translation is completed, and do not replace or paraphrase the original text.
 
 ## 2. Work bottom-up
 
