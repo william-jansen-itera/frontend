@@ -180,9 +180,9 @@
   {
     "groupId": "the-people-around-you",
     "date": "2022-05-31T00:00:00.000Z",
-    "text": "Stol ikke på nogen, der ikke er selvvalgt eller genfødt som troende.",
+    "text": "Stol ikke altid på en, der selv har valgt at blive troende eller er blevet genfødt i troen, for vedkommende kan lige så hurtigt vende tilbage til sin gamle levevis.",
     "translations": {
-      "english": null
+      "english": "Do not always trust someone who is self-chosen or reborn as a believer, for they can just as quickly return to their old ways."
     }
   },
   {
@@ -712,9 +712,9 @@
   {
     "groupId": "understanding-before-acting",
     "date": "2021-05-31T00:00:00.000Z",
-    "text": "Lette beslutninger kan være nemme at tage fejl af. De kan, selvom de er uhindrede, kræve en dyb almen dannelse og god dømmekraft. Tag for eksempel beslutningen om at placere et udrejsecenter i et lille lokalsamfund. Når beboerne ikke har ret til at være i landet, hvorfor skulle de så have ret til at præge og skabe utryghed i dagligdagen for almindelige folk i et lille lokalsamfund. Beslutningen afslører en umoden dømmekraft.",
+    "text": "Lette beslutninger kan være nemme at tage fejl af, hvis det kræver almen dannelse og moden dømmekraft at forstå konsekvenserne.",
     "translations": {
-      "english": null
+      "english": "Easy decisions can be easy to misjudge if understanding their consequences requires a well-rounded education and mature judgment."
     }
   },
   {
@@ -1296,9 +1296,9 @@
   {
     "groupId": "husband-and-wife",
     "date": "2020-03-31T00:00:00.000Z",
-    "text": "En tåbelig og uopdragen kone kan afkorte en mands liv. Det er vanskeligt at sige, hvad der er mest ærgerligt. At dø med bevidstheden om at man skiltes fra én man elskede højt. Eller at dø med bevidstheden om, at man mødte sit endeligt tidligt, for man blev sammen med én man ikke kunne døje.",
+    "text": "En tåbelig og uopdragen kone kan afkorte en mands liv.",
     "translations": {
-      "english": null
+      "english": "A foolish and ill-mannered wife can shorten a man's life."
     }
   },
   {
@@ -1636,14 +1636,6 @@
     }
   },
   {
-    "groupId": "confidence-in-victory",
-    "date": "2019-09-30T00:00:00.000Z",
-    "text": "Undgå at blive forstyrret af øjenkontakt med fremmede du passerer forbi. Men hold øje med om nogen kigger på dig. Gør nogen det, så få flygtigt øjenkontakt med dem. Det får de fleste til at stoppe. Holder personen ikke op med at stirre, så gør det igen. Hjælper det ikke så så er der ingen vej tilbage og du må tage konfrontationen og stirre igen og stille spørgsmål med hænderne.",
-    "translations": {
-      "english": null
-    }
-  },
-  {
     "groupId": "gentle-and-harsh-words",
     "date": "2019-09-30T00:00:00.000Z",
     "text": "Opsøg ikke konflikt, men vær villig til at gå i rette med andre hvorsomhelst og nårsomhelst, for at du ikke skal brænde inde med noget. Men tal ikke mere hårdt end nødvendigt, for at du ikke skal pådrage dig skyld.",
@@ -1899,14 +1891,6 @@
     "text": "Vil man undgå at gøre noget bestemt og dårligt, er det bedst at vælge en vision, som fører en anden vej, for det er nemmere at gøre noget andet end at undlade at gøre noget.",
     "translations": {
       "english": "If you want to avoid doing something harmful, it is best to choose a vision that leads in another direction, because doing something else is easier than doing nothing."
-    }
-  },
-  {
-    "groupId": "husband-and-wife",
-    "date": "2019-02-28T00:00:00.000Z",
-    "text": "Hellere blive sammen med en besværligt ægtefælle end at finde sammen med en nemmere partner, for ægteskabet er ikke til for din skyld.",
-    "translations": {
-      "english": null
     }
   },
   {
@@ -2292,13 +2276,11 @@
     }
   },
   {
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "uncovering-problems-early",
     "date": "2018-06-30T00:00:00.000Z",
     "text": "Jo hurtigere du går i rette med en person, des mere uforberedt er personen på at yde modstand.",
-    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 1,
     "translations": {
-      "english": null
+      "english": "The sooner you take someone to task, the less prepared they are to resist."
     }
   },
   {
@@ -2328,9 +2310,9 @@
   {
     "groupId": "searching-for-safety",
     "date": "2018-06-30T00:00:00.000Z",
-    "text": "Hellere nyde en smuk have og være parat til at ofre livet end at lade sin livsappetit svække ved at begå uret og leve i fejhed for at opnå et trygt liv.",
+    "text": "Hellere nyde en smuk have og være parat til at ofre den end at kede sig over en trøsteløst tilværelse og leve i fejhed for at opnå et trygt liv.",
     "translations": {
-      "english": null
+      "english": "Better to enjoy a beautiful garden and be prepared to sacrifice it than to be bored with a bleak existence and live in cowardice for the sake of a secure life."
     }
   },
   {
@@ -2398,7 +2380,7 @@
     "date": "2018-05-31T00:00:00.000Z",
     "text": "Den der er optændt af gale tanker og varm ved sig selv, er kold overfor andre.",
     "translations": {
-      "english": null
+      "english": "Those who burn with misguided thoughts and bask in their own warmth are cold toward others."
     }
   },
   {
@@ -2614,9 +2596,9 @@
   {
     "groupId": "uncomfortable-truth",
     "date": "2017-11-30T00:00:00.000Z",
-    "text": "At elske sin næste vil ikke sige at være sød og føjelig, men at tugte denne til retfærdighed.",
+    "text": "At elske sin næste vil ikke altid sige at være sød og føjelig, men somme tider også at tugte denne til retfærdighed.",
     "translations": {
-      "english": null
+      "english": "Loving your neighbor does not always mean being nice and compliant; sometimes it means correcting them toward righteousness."
     }
   },
   {
@@ -2660,11 +2642,11 @@
     }
   },
   {
-    "groupId": "folly-and-entertainment",
+    "groupId": "the-people-around-you",
     "date": "2017-09-30T00:00:00.000Z",
-    "text": "Er man partner med en uforstandig person, kan man styre denne med snilde, \nmen før eller siden vil denne være overladt til sin egen dømmekraft og beslutte ting, \nsom vil være dig til skade.",
+    "text": "Er man partner med en uforstandig person, \nville denne før eller siden være overladt til sin egen dømmekraft og beslutte ting, \nsom vil være dig til skade.",
     "translations": {
-      "english": null
+      "english": "If you are partnered with an unwise person, sooner or later they will be left to their own judgment and make decisions that will harm you."
     }
   },
   {
@@ -2712,9 +2694,9 @@
   {
     "groupId": "setting-boundaries",
     "date": "2017-09-30T00:00:00.000Z",
-    "text": "For at få succes blandt mennesker, skal man være tæt nok på dem til at charmere og løbe om hjørner med dem, og langt nok fra dem til at man ikke lader sig forblænde af dem og forsømmer sine egne interesser.",
+    "text": "For at få succes blandt mennesker, skal man være tæt nok på dem til at charmere dem, og langt nok fra dem til at man ikke forsømmer sine egne interesser.",
     "translations": {
-      "english": null
+      "english": "To succeed with people, you must be close enough to charm them and distant enough not to neglect your own interests."
     }
   },
   {
@@ -2934,9 +2916,9 @@
   {
     "groupId": "understanding-before-acting",
     "date": "2017-04-30T00:00:00.000Z",
-    "text": "Vil du snøre din fjende, må du først regne alle dennes bevæggrunde ud.",
+    "text": "Vil du bearbejde din modstander, må du først regne alle dennes bevæggrunde ud.",
     "translations": {
-      "english": null
+      "english": "If you want to influence your opponent, you must first figure out all their motives."
     }
   },
   {
@@ -3158,7 +3140,7 @@
     "date": "2017-02-28T00:00:00.000Z",
     "text": "Jeg har svært ved at fordømme andre, når jeg tænker på, hvor dum jeg selv har været. Ligesom jeg sætter pris på at have fået en blid behandling, vil jeg også give folk tid til at tage imod stille hentydninger.",
     "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 3,
+    "orderWithinCluster": 2,
     "translations": {
       "english": "I find it hard to condemn others when I think of how foolish I have been myself. Just as I appreciate having been treated gently, I will give people time to take in quiet hints."
     }
@@ -3200,9 +3182,9 @@
   {
     "groupId": "searching-for-safety",
     "date": "2017-01-31T00:00:00.000Z",
-    "text": "Man kan tabe livet ved at redde det og man kan vinde livet ved at miste det.",
+    "text": "Man kan tabe livet i den næste verden ved at redde det i denne, og man kan vinde livet i den næste ved at tabe det i denne.",
     "translations": {
-      "english": null
+      "english": "You can lose your life in the next world by saving it in this one, and you can gain life in the next by losing it in this one."
     }
   },
   {
@@ -3314,15 +3296,15 @@
     "date": "2016-12-31T00:00:00.000Z",
     "text": "Lad ikke fjenden vide, at du er ude efter ham, og at du kommer. Lad denne tro, der ingen fare er.",
     "translations": {
-      "english": null
+      "english": "Do not let the enemy know that you are after them and that you are coming. Let them believe there is no danger."
     }
   },
   {
     "groupId": "stubbornness-and-condemnation",
     "date": "2016-12-31T00:00:00.000Z",
-    "text": "Der skal ofte et sammenbrud til for at fremkalde en tilståelse.",
+    "text": "Nogle tilstår aldrig, andre ofte efter at have lidt et sammenbrud og det er for sent.",
     "translations": {
-      "english": null
+      "english": "Some never confess; others often do so after suffering a breakdown, when it is too late."
     }
   },
   {
@@ -3446,9 +3428,9 @@
   {
     "groupId": "the-evil-within",
     "date": "2016-11-30T00:00:00.000Z",
-    "text": "Dem, som har en pervers livsførelse og lader som om det er pænt og normalt, dækker over en grum hemmelighed. For de har ikke kærligheden som ledetråd.",
+    "text": "Dem, som har en pervers livsførelse og lader som om det er pænt og normalt, dækker over en grum virkelighed. For de har ikke kærligheden som ledetråd.",
     "translations": {
-      "english": null
+      "english": "Those who lead a perverse life and pretend it is respectable and normal are concealing a grim reality, for love is not their guiding principle."
     }
   },
   {
@@ -3500,11 +3482,11 @@
     }
   },
   {
-    "groupId": "husband-and-wife",
+    "groupId": "dangerous-love",
     "date": "2016-11-30T00:00:00.000Z",
-    "text": "Gifter du dig med en menneskelig ruin, kan du bruge de første mange år på at udskifte og genopbygge.",
+    "text": "Gifter du dig med en menneskelig ruin, kan du bruge mange år på at udskifte og genopbygge.",
     "translations": {
-      "english": null
+      "english": "If you marry a human wreck, you may spend many years replacing and rebuilding."
     }
   },
   {
@@ -3606,19 +3588,19 @@
     }
   },
   {
-    "groupId": "faithful-sufferance-and-reward",
+    "groupId": "searching-for-safety",
     "date": "2016-10-31T00:00:00.000Z",
-    "text": "Vi skal alle miste livet på et tidspunkt. Det afgørende er ikke,  hvornår vi skal dø, men hvordan. Tag derfor imod en mulighed for at lide en ærværdig død, hvornår end den kommer.",
+    "text": "Vi skal alle miste livet på et tidspunkt. Det afgørende er ikke, hvornår vi skal dø, men hvordan.",
     "translations": {
-      "english": null
+      "english": "We will all lose our lives at some point. What matters is not when we die, but how."
     }
   },
   {
-    "groupId": "faithful-sufferance-and-reward",
+    "groupId": "searching-for-safety",
     "date": "2016-10-31T00:00:00.000Z",
-    "text": "En død kan forekomme under kummerlige og grusomme forhold, og være til desto større ære. Blandt de mest glorværdige måder at dø på er de 10 apostles henrettelser foruden Herrens egen.",
+    "text": "En død kan forekomme under kummerlige og grusomme forhold, men giver den mening kan den være til desto større ære. Blandt de mest glorværdige måder at dø på er de 10 apostles henrettelser foruden Herrens egen.",
     "translations": {
-      "english": null
+      "english": "A death may occur in wretched and cruel circumstances, but if it has meaning, it can bring all the greater honor. Among the most glorious ways to die are the executions of the ten apostles, as well as the Lord's own."
     }
   },
   {
@@ -3752,9 +3734,9 @@
   {
     "groupId": "stubbornness-and-condemnation",
     "date": "2016-09-30T00:00:00.000Z",
-    "text": "Sandelig siger jeg, Gud river hjertet ud på den, som ikke gør hans vilje. Men først sløver Han sanserne, for at smerten ikke skal blive uudholdelig. Frygt Herren!.",
+    "text": "Gud forstener hjertet på dem, som ikke respekterer Hans vilje. Deres sanser sløves, for at deres fald ikke skal blive uudholdeligt.",
     "translations": {
-      "english": null
+      "english": "God hardens the hearts of those who do not respect His will. Their senses are dulled so that their downfall will not become unbearable."
     }
   },
   {
@@ -3766,11 +3748,11 @@
     }
   },
   {
-    "groupId": "confidence-in-victory",
+    "groupId": "understanding-before-acting",
     "date": "2016-08-31T00:00:00.000Z",
-    "text": "Er man tæt på sin fjende ved man hvor man har ham.",
+    "text": "Er man tæt på sin fjende, ved man hvor man har ham.",
     "translations": {
-      "english": null
+      "english": "If you are close to your enemy, you know where you stand with them."
     }
   },
   {
@@ -3792,11 +3774,11 @@
     }
   },
   {
-    "groupId": "the-evil-within",
+    "groupId": "the-people-around-you",
     "date": "2016-08-31T00:00:00.000Z",
-    "text": "Hellere en normal person som opfører sig skørt end en gal person, som lader som om han er normal.",
+    "text": "Hellere en normal person som opfører sig skørt med vilje end en gal person, som lader som om han er normal.",
     "translations": {
-      "english": null
+      "english": "Better a normal person who deliberately acts crazy than a crazy person who pretends to be normal."
     }
   },
   {
@@ -3874,9 +3856,9 @@
   {
     "groupId": "the-evil-within",
     "date": "2016-06-30T00:00:00.000Z",
-    "text": "Had synden, ikke mennesket. Vi er alle syndere. Derfor skal vi heller ikke fordømme homoseksuelle. Men homoseksualitet er en vederstyggelighed, så vi bør på den anden side heller ikke sværge nogen alliance med en gruppering, som definerer sig ved at bekende sig til denne synd. Elsk mennesket, ikke synden.",
+    "text": "Elsk mennesket, ikke synden. Had synden, ikke mennesket. Vi er alle syndere. Derfor skal vi heller ikke fordømme syndere. Men vi bør heller ikke stå skulder ved skulder med nogen, der definerer sig selv ved at praktisere en synd.",
     "translations": {
-      "english": null
+      "english": "Love the person, not the sin. Hate the sin, not the person. We are all sinners. We should therefore not condemn sinners. But neither should we stand shoulder to shoulder with anyone who defines themselves by the sin they practice."
     }
   },
   {
@@ -3888,19 +3870,19 @@
     }
   },
   {
-    "groupId": "confidence-in-victory",
+    "groupId": "understanding-before-acting",
     "date": "2016-06-30T00:00:00.000Z",
-    "text": "Ved din fjende ikke at du er hans fjende, øger det dine chancer for at vinde meget.",
+    "text": "Ved du ikke at nogen er din fjende, øger det deres chancer for at vinde over dig meget.",
     "translations": {
-      "english": null
+      "english": "If you do not know that someone is your enemy, their chances of prevailing over you increase greatly."
     }
   },
   {
     "groupId": "confidence-in-victory",
     "date": "2016-05-31T00:00:00.000Z",
-    "text": "For megen diversitet er et onde. Et land i splid med sig selv bliver svagt og ude af stand til at forsvare sig. For det er svært at forsvare holdninger og grænser, som mange ikke ønsker.",
+    "text": "For megen diversitet er et onde. Et land i splid med sig selv bliver svagt, for det er svært at forsvare holdninger og grænser, som mange ikke ønsker.",
     "translations": {
-      "english": null
+      "english": "Too much diversity is an evil. A country divided against itself becomes weak, for it is difficult to defend views and borders that many do not want."
     }
   },
   {
@@ -3970,9 +3952,9 @@
   {
     "groupId": "the-evil-within",
     "date": "2016-05-31T00:00:00.000Z",
-    "text": "Man skal ikke forskelsbehandle homoseksuelle i samfundslivet, for vi er alle syndere på forskellige måder, men det er en vederstyggelighed.",
+    "text": "Man skal ikke forskelsbehandle homoseksuelle i samfundslivet, for vi er alle syndere på forskellige måder.",
     "translations": {
-      "english": null
+      "english": "Gay people should not be discriminated against in society, for we are all sinners in different ways."
     }
   },
   {
@@ -4316,7 +4298,7 @@
     "date": "2016-01-31T00:00:00.000Z",
     "text": "Mange af dem, som har forladt sandhedens vej, vil tage deres illusioner og vildfarelser med sig i døden.\nDe kan ikke se og høre, hvad der er rigtigt. Deres hjerter er forstokkede.\nKun et under kan redde dem. Vent ikke noget af dem. De er beredte til straf.",
     "translations": {
-      "english": null
+      "english": "Many of those who have left the path of truth will take their illusions and delusions with them to the grave.\nThey cannot see or hear what is right. Their hearts are hardened.\nOnly a miracle can save them. Expect nothing from them. They are prepared for punishment."
     }
   },
   {
@@ -4422,11 +4404,11 @@
     }
   },
   {
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "the-evil-within",
     "date": "2015-11-30T00:00:00.000Z",
-    "text": "Der er ikke noget etisk ved homoseksualitet. Mennesket opfandt ikke etik. Det gjorde Gud.",
+    "text": "Der er ikke noget at forsvare ved homoseksualitet. Mennesket opfandt ikke moral. Det gjorde Gud.",
     "translations": {
-      "english": null
+      "english": "There is nothing to defend about homosexuality. Humans did not invent morality. God did."
     }
   },
   {
@@ -4602,7 +4584,7 @@
     "date": "2015-09-30T00:00:00.000Z",
     "text": "Vent med at påtale en fejl hos en anden, indtil du ved om personen allerede selv har set fejlen og tager hånd om den.",
     "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 2,
+    "orderWithinCluster": 1,
     "translations": {
       "english": "Wait to point out someone else’s mistake until you know whether they have already noticed it and are addressing it themselves."
     }
@@ -4930,17 +4912,17 @@
   {
     "groupId": "flesh-or-spirit",
     "date": "2015-05-31T00:00:00.000Z",
-    "text": "Den, som skelner mellem, hvad der er retfærdigt, og hvad der er skadeligt, og er tro mod den indre stemme, bevarer sin livsmotivation. Man må være ren i ånden for at holde sig rask.",
+    "text": "Den, som skelner mellem, hvad der er retfærdigt, og hvad der er skadeligt, og er tro mod sandhedens stemme, bevarer sin livsmotivation. Man må være ren i ånden for at holde sig rask.",
     "translations": {
-      "english": null
+      "english": "Those who distinguish between what is just and what is harmful and remain true to the voice of truth retain their motivation in life. You must be pure in spirit to stay healthy."
     }
   },
   {
     "groupId": "warmth-and-coldness",
     "date": "2015-05-31T00:00:00.000Z",
-    "text": "Udviser du tegn på, at du er optaget af kærlighed og har hjertevarme, skal du ikke forvente en gensidig reaktion med det samme. Men du sætter noget i gang, som vil gavne dig. Fremover vil mange åbne sig mere for dig.",
+    "text": "Udviser du kærlighed og hjertevarme, skal du ikke forvente gengæld med det samme. Men du sætter noget i gang. Med tiden vil mange åbne sig mere for dig.",
     "translations": {
-      "english": null
+      "english": "If you show love and warmth, do not expect them to be returned immediately. But you are setting something in motion. Over time, many people will open up to you more."
     }
   },
   {
@@ -4954,9 +4936,9 @@
   {
     "groupId": "warmth-and-coldness",
     "date": "2015-05-31T00:00:00.000Z",
-    "text": "Forvent åbenhed af andre og at det du vil vække er noget tilsvarende det, som du selv føler.",
+    "text": "Forvent åbenhed af andre og at det du vækker i dem svarer til det, som du selv føler.",
     "translations": {
-      "english": null
+      "english": "Expect openness from others and expect the feelings you stir in them to match your own."
     }
   },
   {
@@ -5550,11 +5532,11 @@
     }
   },
   {
-    "groupId": "confidence-in-victory",
+    "groupId": "choosing-the-right-time",
     "date": "2014-09-30T00:00:00.000Z",
-    "text": "Står du overfor fjenden, så far ikke op og vær truende. En konfrontation fra en svag position kan føre i døden. Hold lav profil indtil du er klar til at slå et afgørende slag.",
+    "text": "Står du overfor fjenden, så far ikke op og vær truende. En konfrontation fra en dårlig position kan føre til at du taber. Hold lav profil indtil du er klar til at slå et afgørende slag.",
     "translations": {
-      "english": null
+      "english": "When facing the enemy, do not lose your temper or act threateningly. A confrontation from an unfavorable position can lead to defeat. Keep a low profile until you are ready to strike a decisive blow."
     }
   },
   {
@@ -5746,9 +5728,9 @@
   {
     "groupId": "confidence-in-victory",
     "date": "2012-12-31T00:00:00.000Z",
-    "text": "Vil du vinde en kamp, så grib altid din chance og tag aldrig en sejr for givet. Vær aldrig dristig og forær modstanderen en chance. Det kan være nok til at han får styrke til at besejre dig.",
+    "text": "Vil du vinde en kamp, så grib altid din chance og tag aldrig en sejr for givet. Vær aldrig dristig og forær modstanderen en chance. Det kan være nok til at koste dig sejren.",
     "translations": {
-      "english": null
+      "english": "If you want to win a battle, always seize your chance and never take victory for granted. Never act rashly and hand your opponent an opportunity. That may be enough to cost you the victory."
     }
   },
   {
@@ -6120,7 +6102,7 @@
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Konfrontation er ikke motiverende.",
     "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 4,
+    "orderWithinCluster": 3,
     "translations": {
       "english": "Confrontation is not motivating."
     }
@@ -6188,7 +6170,7 @@
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Undgå konfrontration ved at holde igen med de rigtige svar, og giv personen en chance for at gøre erkendelsen.",
     "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 5,
+    "orderWithinCluster": 4,
     "translations": {
       "english": "Avoid confrontation by holding back the right answers, and give the person a chance to come to the realization themselves."
     }

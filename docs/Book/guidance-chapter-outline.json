@@ -156,7 +156,7 @@
         "id": "gentle-and-harsh-words",
         "summary": "Choose a humane tone and measured response when correcting, disagreeing, or facing provocation; avoid needless harshness and escalation.",
         "boundary": "Focus on tone and interpersonal effect. Use uncomfortable-truth for the value or reception of difficult truth, regardless of delivery.",
-        "textCount": 37,
+        "textCount": 36,
         "similarityClusters": [
           {
             "id": "gentle-and-harsh-words--tone-and-tact",
@@ -176,7 +176,7 @@
             "id": "gentle-and-harsh-words--timing-and-readiness",
             "title": "Timing and readiness for correction",
             "summary": "Consider when to raise a fault and how ready the other person is to receive or recognize correction.",
-            "textCount": 5,
+            "textCount": 4,
             "order": 3
           },
           {
@@ -558,7 +558,7 @@
         "id": "uncovering-problems-early",
         "summary": "Notice risks, warnings, and small or hidden problems early so they can be understood and addressed before their effects grow.",
         "boundary": "Focus on early detection and timely response. Use addressing-root-causes when the central concern is the underlying cause rather than when the problem is noticed.",
-        "textCount": 10
+        "textCount": 11
       },
       {
         "id": "understanding-before-acting",
