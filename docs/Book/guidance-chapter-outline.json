@@ -77,7 +77,7 @@
         "id": "confidence-in-victory",
         "summary": "Prepare, remain composed, and act with resolve in competition or confrontation; several texts also concern self-belief and standing firm.",
         "boundary": "The collection is mixed, including strategic and ideological statements. Compare the actual texts carefully; do not use this as a general group for confidence or perseverance.",
-        "textCount": 14
+        "textCount": 21
       },
       {
         "id": "counsel-and-involvement-in-change",
@@ -89,7 +89,7 @@
         "id": "encouraging-and-developing-others",
         "summary": "Help people grow through inspiration, self-directed goals, accountability, and expressed confidence in their potential.",
         "boundary": "Use when the focus is encouraging another person's growth and agency. Use leadership-and-humility for leadership character or responsibilities more broadly.",
-        "textCount": 0
+        "textCount": 7
       },
       {
         "id": "exlude-these-texts",
@@ -108,7 +108,7 @@
         "id": "faithful-sufferance-and-reward",
         "summary": "Endure suffering, loss, or death faithfully and consider its spiritual significance or promised reward.",
         "boundary": "Focus on faith and reward in suffering. Use growth-through-trials for lessons or character formed by hardship without that emphasis.",
-        "textCount": 5
+        "textCount": 12
       },
       {
         "id": "fear-of-the-unknown",
@@ -120,13 +120,13 @@
         "id": "flesh-or-spirit",
         "summary": "The struggle between bodily impulses, desires, habits, or states of mind and a morally or spiritually directed life.",
         "boundary": "Focus on inner self-command and temptation. Use the-evil-within for concealed or deceptive evil in people or situations.",
-        "textCount": 40
+        "textCount": 55
       },
       {
         "id": "folly-and-entertainment",
         "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
         "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention.",
-        "textCount": 26
+        "textCount": 32
       },
       {
         "id": "fresh-perspectives-and-change",
@@ -138,13 +138,13 @@
         "id": "friendship-and-chosen-connection",
         "summary": "Friendship and chosen companionship built through attention, shared time, affinity, and freely maintained connection.",
         "boundary": "Focus on chosen friendship and companionship. Use priority-of-relationships for family, partnership, and caregiving responsibilities.",
-        "textCount": 11
+        "textCount": 19
       },
       {
         "id": "fulfillment-in-gods-purpose",
         "summary": "Find meaning in serving God's purpose, doing what is right without seeking reward, and trusting that one's needs and place in life are provided for.",
         "boundary": "Focus on purpose and meaningful service. Use trusting-god-through-uncertainty when trust amid uncertain outcomes is the main point.",
-        "textCount": 15
+        "textCount": 26
       },
       {
         "id": "generosity-and-gratitude",
@@ -160,6 +160,7 @@
         "similarityClusters": [
           {
             "id": "gentle-and-harsh-words--tone-and-tact",
+            "referenceId": "cluster-0001",
             "title": "Tone and tact",
             "summary": "Choose words and degree of seriousness to correct or disagree without unnecessary harshness, while still speaking truthfully and clearly.",
             "textCount": 11,
@@ -167,6 +168,7 @@
           },
           {
             "id": "gentle-and-harsh-words--care-discipline-understanding",
+            "referenceId": "cluster-0002",
             "title": "Care, discipline, and understanding",
             "summary": "Correction and guidance involving children or a childlike tenderness, with attention to discipline, care, and understanding.",
             "textCount": 5,
@@ -174,6 +176,7 @@
           },
           {
             "id": "gentle-and-harsh-words--timing-and-readiness",
+            "referenceId": "cluster-0003",
             "title": "Timing and readiness for correction",
             "summary": "Consider when to raise a fault and how ready the other person is to receive or recognize correction.",
             "textCount": 4,
@@ -181,6 +184,7 @@
           },
           {
             "id": "gentle-and-harsh-words--anger-and-restraint",
+            "referenceId": "cluster-0004",
             "title": "Anger, provocation, and self-restraint",
             "summary": "Manage anger, insults, or deliberate provocation so an immediate reaction does not cause needless harm.",
             "textCount": 7,
@@ -188,6 +192,7 @@
           },
           {
             "id": "gentle-and-harsh-words--conflict-and-deescalation",
+            "referenceId": "cluster-0005",
             "title": "Conflict, disagreement, and de-escalation",
             "summary": "Navigate disagreement, avoid unworthy disputes, and redirect conflict before it grows.",
             "textCount": 5,
@@ -195,6 +200,7 @@
           },
           {
             "id": "gentle-and-harsh-words--power-and-context",
+            "referenceId": "cluster-0006",
             "title": "Power and social context",
             "summary": "How power, social pressure, or major change shapes harsh speech, anger, and their consequences.",
             "textCount": 4,
@@ -219,7 +225,7 @@
         "id": "gods-recognition-or-mans",
         "summary": "Prioritize God's judgment and truth over human approval, conformity, popularity, or recognition; value independent thought where it serves that aim.",
         "boundary": "Focus on whose approval or standard matters. Use appearance-and-reputation for managing how one is perceived.",
-        "textCount": 10
+        "textCount": 24
       },
       {
         "id": "gods-ways-and-unexpected-meaning",
@@ -235,6 +241,7 @@
         "similarityClusters": [
           {
             "id": "grace-and-trust--trust-and-warranted-confidence",
+            "referenceId": "cluster-0007",
             "title": "Trust and warranted confidence",
             "summary": "Extend trust in good faith while reserving suspicion or accusation for cases supported by evidence.",
             "textCount": 4,
@@ -242,6 +249,7 @@
           },
           {
             "id": "grace-and-trust--cooperation-across-differences",
+            "referenceId": "cluster-0008",
             "title": "Tolerance and cooperation across differences",
             "summary": "Work with people whose beliefs, expectations, or preferences differ, reducing unnecessary conflict without becoming indiscriminately tolerant.",
             "textCount": 7,
@@ -249,6 +257,7 @@
           },
           {
             "id": "grace-and-trust--friendship-and-goodwill",
+            "referenceId": "cluster-0009",
             "title": "Building friendship and goodwill",
             "summary": "Invest in friendship and help others feel at ease to build goodwill.",
             "textCount": 2,
@@ -261,10 +270,11 @@
         "id": "growth-through-trials",
         "summary": "Hardship, failure, and demanding experience can teach, deepen character, and reveal capacities that ease would not develop.",
         "boundary": "Focus on what trials teach or form. Use perseverance-and-diligence for the sustained effort itself, or faithful-sufferance-and-reward for spiritual reward.",
-        "textCount": 25,
+        "textCount": 24,
         "similarityClusters": [
           {
             "id": "growth-through-trials--inexperience-and-temptation",
+            "referenceId": "cluster-0010",
             "title": "Inexperience and temptation",
             "summary": "How inexperience can make wrongdoing attractive, and how encountering and mastering trials can replace naivety.",
             "textCount": 3,
@@ -272,13 +282,15 @@
           },
           {
             "id": "growth-through-trials--challenges-and-growth",
+            "referenceId": "cluster-0011",
             "title": "Challenges and growth",
             "summary": "Taking on demanding or uncertain tasks and tests develops skills and raises capacity.",
-            "textCount": 6,
+            "textCount": 2,
             "order": 2
           },
           {
             "id": "growth-through-trials--failure-loss-and-recovery",
+            "referenceId": "cluster-0012",
             "title": "Failure, loss, and recovery",
             "summary": "Setbacks and losses can prompt reflection, changed patterns, renewed purpose, or recovery.",
             "textCount": 4,
@@ -286,16 +298,18 @@
           },
           {
             "id": "growth-through-trials--wisdom-through-adversity",
+            "referenceId": "cluster-0013",
             "title": "Wisdom through adversity",
             "summary": "Hardship, obstacles, sorrow, and limitations can produce knowledge, wisdom, or deeper care.",
-            "textCount": 8,
+            "textCount": 7,
             "order": 4
           },
           {
             "id": "growth-through-trials--trials-character-and-endurance",
+            "referenceId": "cluster-0014",
             "title": "Trials, character, and endurance",
             "summary": "Life's trials reveal what endures and shape character, priorities, and the course of a life.",
-            "textCount": 4,
+            "textCount": 3,
             "order": 5
           }
         ],
@@ -311,7 +325,7 @@
         "id": "heaven-or-hell",
         "summary": "Descriptions of Heaven and Hell, their conditions, and the contrast between them.",
         "boundary": "Use when a text describes Heaven or Hell as places or focuses on their nature. Use stubbornness-and-condemnation for specific forms or consequences of condemnation, and the-journey-of-our-life for spiritual formation toward God's Kingdom.",
-        "textCount": 0
+        "textCount": 10
       },
       {
         "id": "haunted-by-demons",
@@ -335,7 +349,7 @@
         "id": "knowledge-and-action",
         "summary": "Knowledge, plans, and words matter when they lead to capable action and useful results.",
         "boundary": "Focus on applying knowledge and carrying work through. Use understanding-before-acting for analysis before action, and perseverance-and-diligence for sustained effort over time.",
-        "textCount": 19
+        "textCount": 32
       },
       {
         "id": "leadership-and-humility",
@@ -353,44 +367,96 @@
         "id": "mercy-and-justice",
         "summary": "Hold together fairness, accountability, repentance, and mercy when responding to human error or wrongdoing.",
         "boundary": "Mercy does not always mean excusing or ignoring harm. Use grace-and-trust for the prior relationship of trust, and personal-renewal-and-forgiveness for one's own transformation.",
-        "textCount": 16,
+        "textCount": 33,
         "similarityClusters": [
           {
             "id": "mercy-and-justice--human-fallibility-and-forbearance",
-            "title": "Human fallibility and forbearance",
-            "summary": "Recognize common mistakes and avoid anger or grudges over every human failing.",
-            "textCount": 4,
-            "order": 1
-          },
-          {
-            "id": "mercy-and-justice--forgiveness-with-accountability",
-            "title": "Forgiveness with accountability",
-            "summary": "Pair repentance and forgiveness with boundaries or consequences when conduct harms others.",
-            "textCount": 4,
+            "referenceId": "cluster-0015",
+            "title": "Forgive rather than hold grudges",
+            "summary": "Human failings call for forgiveness rather than resentment; let go of others' wrongs instead of withholding pardon.",
+            "textCount": 5,
             "order": 2
           },
           {
+            "id": "mercy-and-justice--forgiveness-with-accountability",
+            "referenceId": "cluster-0016",
+            "title": "Forgiveness without enabling harm",
+            "summary": "Love and forgiveness do not require abandoning what is right, allowing further harm, or sharing in destructive conduct.",
+            "textCount": 3,
+            "order": 10
+          },
+          {
             "id": "mercy-and-justice--justice-and-mercy",
-            "title": "Justice and mercy",
-            "summary": "Distinguish fair treatment from acts of mercy, and consider the consequences of just or unjust conduct.",
+            "referenceId": "cluster-0017",
+            "title": "Mercy is not an entitlement",
+            "summary": "Grace and charitable help are unearned favors rather than rights; seek mercy humbly instead of demanding it as justice.",
+            "textCount": 3,
+            "order": 4
+          },
+          {
+            "id": "mercy-and-justice--graceful-response-to-wrongdoing",
+            "referenceId": "cluster-0018",
+            "title": "Guide the lost with love",
+            "summary": "Respond to people who have lost their way with loving guidance, not mockery or attack; love is the right starting point.",
+            "textCount": 2,
+            "order": 9
+          },
+          {
+            "id": "mercy-and-justice--justice-debt-and-restitution",
+            "referenceId": "cluster-0019",
+            "title": "Wrongdoing does not escape later judgment",
+            "summary": "Escaping consequences in this life or improving later does not erase past wrongdoing or remove its eventual reckoning.",
+            "textCount": 2,
+            "order": 7
+          },
+          {
+            "id": "mercy-and-justice--christs-mercy-and-salvation",
+            "referenceId": "cluster-0020",
+            "title": "Mercy calls for repentance and obedience",
+            "summary": "Receiving forgiveness or leniency calls for acknowledging wrongdoing and turning toward what is right through repentance, respect, or obedience.",
             "textCount": 4,
             "order": 3
           },
           {
-            "id": "mercy-and-justice--graceful-response-to-wrongdoing",
-            "title": "Loving responses to wrongdoing",
-            "summary": "Answer poor or harmful conduct with goodness, patience, or grace to encourage repair and goodwill.",
-            "textCount": 4,
-            "order": 4
+            "id": "mercy-and-justice--punishment-as-mercy",
+            "referenceId": "cluster-0021",
+            "title": "Punishment as mercy",
+            "summary": "View punishment as mercy when it permits repentance, and contrast its severity with damnation even when sins can be forgiven.",
+            "textCount": 2,
+            "order": 5
+          },
+          {
+            "id": "mercy-and-justice--recognizing-our-own-foolishness",
+            "referenceId": "cluster-0022",
+            "title": "Recognizing our own foolishness",
+            "summary": "People remain foolish and fallible even when they think they have become wise; acknowledge that limitation rather than assuming wisdom.",
+            "textCount": 2,
+            "order": 1
+          },
+          {
+            "id": "mercy-and-justice--goodness-toward-wrongdoers",
+            "referenceId": "cluster-0023",
+            "title": "The transforming power of goodness and love",
+            "summary": "Respond with goodness rather than evil; love, compassion, and self-giving can transform hostility or guilt, whether through reconciliation with an enemy or cleansing from sin through Christ's sacrifice. Love and compassion are necessary for right standing with God, and a strong position makes it easier to act with goodness.",
+            "textCount": 8,
+            "order": 8
+          },
+          {
+            "id": "mercy-and-justice--making-amends-for-dishonest-gain",
+            "referenceId": "cluster-0025",
+            "title": "Dishonest gain demands a wholehearted remedy",
+            "summary": "Wealth gained by deception cannot be put right cheaply or superficially; making amends requires giving back or holding nothing back.",
+            "textCount": 2,
+            "order": 6
           }
         ],
-        "orderingNote": "Place texts with similar, repeated, or directly contrasting meanings together before deciding their internal order. Transition smoothing is deferred to a later pass."
+        "orderingNote": "The approved order follows a progression from observation, to solution, to requirements and consequences, to change and restitution, to implementation. Observation: cluster-0022 establishes our own fallibility, giving a basis for humility toward others. Solution: cluster-0015 presents forgiveness rather than resentment as the response to human failings. Requirements and consequences: cluster-0020 explains the recipient's need for repentance and obedience; cluster-0017 clarifies that mercy remains an unearned gift, not an entitlement; cluster-0021 then shows that forgiveness need not remove punishment and that punishment can itself be merciful. Change and restitution: cluster-0025 makes the demand for genuine repair concrete through dishonest gain; cluster-0019 broadens this into the principle that time and present virtue do not erase past wrongdoing; cluster-0023 then provides the counterpoint that goodness, love, and sacrifice can transform hostility or guilt. The transition from cluster-0019 to cluster-0023 is deliberate: time alone does not clear the account, but goodness and love can change it. Implementation: cluster-0018 applies this through loving guidance of the lost; cluster-0016 closes by preserving that loving and forgiving stance while insisting on what is right and preventing further harm. This is a reading progression, not a claim that every earlier cluster is a strict logical prerequisite for every later one. Accountability is already introduced in the repentance and punishment texts before its dedicated cluster develops it explicitly; a prerequisite need not have its own cluster first when earlier texts establish it sufficiently."
       },
       {
         "id": "perseverance-and-diligence",
         "summary": "Make progress through discipline, steady work, repeated effort, habit formation, and continued development of skill.",
         "boundary": "Focus on persistence and practice. Use growth-through-trials when hardship is chiefly a teacher, and prioritizing-what-matters when choosing where effort belongs.",
-        "textCount": 34
+        "textCount": 37
       },
       {
         "id": "personal-renewal-and-forgiveness",
@@ -408,7 +474,7 @@
         "id": "prioritizing-what-matters",
         "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
         "boundary": "Focus on the importance of what one chooses. Use suitable-burdens-and-capacity for whether a particular workload or demand is manageable.",
-        "textCount": 39
+        "textCount": 54
       },
       {
         "id": "priority-of-relationships",
@@ -462,7 +528,7 @@
         "id": "setting-boundaries",
         "summary": "Protect one's time, energy, attention, autonomy, and dignity by setting limits, declining unreasonable demands, and choosing what to accept.",
         "boundary": "Focus on asserting or protecting a personal limit. Use suitable-burdens-and-capacity for matching demands to ability and resources.",
-        "textCount": 18
+        "textCount": 21
       },
       {
         "id": "sincerity-of-speech",
@@ -498,7 +564,7 @@
         "id": "the-gift-of-talent",
         "summary": "Recognize aptitude and ability, how talent grows through suitable challenges, and how achievement relates to opportunity and starting conditions.",
         "boundary": "Focus on capability and fit. Use perseverance-and-diligence for effort and practice, or suitable-burdens-and-capacity for the demands placed on someone.",
-        "textCount": 9
+        "textCount": 16
       },
       {
         "id": "the-good-and-the-bad-servant",
@@ -510,7 +576,7 @@
         "id": "the-journey-of-our-life",
         "summary": "The spiritual journey through this life toward God's Kingdom: growing in faith, living faithfully, and becoming ready to be received by God.",
         "boundary": "Use for texts whose central concern is spiritual formation and faithful living directed toward eternal life with God. A general reference to personal development, purpose, or self-improvement is not enough on its own; use perseverance-and-diligence, prioritizing-what-matters, or fulfillment-in-gods-purpose when those themes are central. Use this-world-or-the-next when the focus is the contrast between worldly life and eternal life rather than the spiritual journey toward God.",
-        "textCount": 3
+        "textCount": 18
       },
       {
         "id": "the-people-around-you",
@@ -534,19 +600,19 @@
         "id": "the-world-is-cursed",
         "summary": "The world and its institutions are imperfect and cannot be made wholly righteous by human plans; the texts contrast worldly conditions with spiritual values.",
         "boundary": "This is a religious and social critique, not a general bucket for political opinions or hardship. Compare each candidate with the group's actual spiritual framing.",
-        "textCount": 7
+        "textCount": 18
       },
       {
         "id": "this-world-or-the-next",
         "summary": "Weigh present worldly status, wealth, and ambition against spiritual value, eternal life, and the limits of what can be kept.",
         "boundary": "Focus on the contrast between worldly and eternal priorities. Use fulfillment-in-gods-purpose for meaningful service in the present, and trusting-god-through-uncertainty for trust in outcomes.",
-        "textCount": 7
+        "textCount": 19
       },
       {
         "id": "trusting-god-through-uncertainty",
         "summary": "Rely on God when plans, justice, safety, or the future are uncertain, while continuing to act faithfully in the present.",
         "boundary": "Focus on the response of trust. Use gods-ways-and-unexpected-meaning when interpreting why events happen, and strength-from-god when emphasizing divine empowerment.",
-        "textCount": 11
+        "textCount": 18
       },
       {
         "id": "uncomfortable-truth",
@@ -564,7 +630,7 @@
         "id": "understanding-before-acting",
         "summary": "Observe, investigate, clarify facts, consider alternatives, and understand complexity before committing to a decision or action.",
         "boundary": "Focus on analysis and preparation. Use giving-ideas-time for incubation and uncovering-problems-early for early warnings.",
-        "textCount": 31
+        "textCount": 40
       },
       {
         "id": "understanding-spiritual-reality",
