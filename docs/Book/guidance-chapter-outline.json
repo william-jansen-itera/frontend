@@ -53,13 +53,13 @@
         "id": "appearance-and-reputation",
         "summary": "How a person's conduct, status, discretion, and self-presentation affect how others perceive and treat them.",
         "boundary": "Focus on visibility and others' impressions. Use selfish-motives-and-behavior when the central issue is manipulation or self-interest behind the appearance.",
-        "textCount": 29
+        "textCount": 44
       },
       {
         "id": "balancing-care-for-self-and-others",
         "summary": "Act fairly toward others while also recognizing one's own needs, interests, and limits; avoid both selfishness and needless self-denial.",
         "boundary": "Use when the balance between self-interest and others' welfare is central. Use setting-boundaries for asserting a specific limit.",
-        "textCount": 11
+        "textCount": 14
       },
       {
         "id": "choosing-the-right-time",
@@ -83,7 +83,7 @@
         "id": "counsel-and-involvement-in-change",
         "summary": "Bring people into decisions and changes through consultation, shared influence, clear aims, and attention to their concerns.",
         "boundary": "Focus on participation and securing workable involvement. Use fresh-perspectives-and-change for reconsidering methods or the merits of change itself.",
-        "textCount": 23
+        "textCount": 25
       },
       {
         "id": "encouraging-and-developing-others",
@@ -108,7 +108,7 @@
         "id": "faithful-sufferance-and-reward",
         "summary": "Endure suffering, loss, or death faithfully and consider its spiritual significance or promised reward.",
         "boundary": "Focus on faith and reward in suffering. Use growth-through-trials for lessons or character formed by hardship without that emphasis.",
-        "textCount": 12
+        "textCount": 10
       },
       {
         "id": "fear-of-the-unknown",
@@ -120,7 +120,7 @@
         "id": "flesh-or-spirit",
         "summary": "The struggle between bodily impulses, desires, habits, or states of mind and a morally or spiritually directed life.",
         "boundary": "Focus on inner self-command and temptation. Use the-evil-within for concealed or deceptive evil in people or situations.",
-        "textCount": 55
+        "textCount": 56
       },
       {
         "id": "folly-and-entertainment",
@@ -355,7 +355,7 @@
         "id": "leadership-and-humility",
         "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
         "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions.",
-        "textCount": 7
+        "textCount": 19
       },
       {
         "id": "horse-wisdom",
@@ -367,7 +367,7 @@
         "id": "mercy-and-justice",
         "summary": "Hold together fairness, accountability, repentance, and mercy when responding to human error or wrongdoing.",
         "boundary": "Mercy does not always mean excusing or ignoring harm. Use grace-and-trust for the prior relationship of trust, and personal-renewal-and-forgiveness for one's own transformation.",
-        "textCount": 33,
+        "textCount": 35,
         "similarityClusters": [
           {
             "id": "mercy-and-justice--human-fallibility-and-forbearance",
@@ -504,7 +504,7 @@
         "id": "rebellious-spirit",
         "summary": "Texts about a rebellious spirit, including opposition to social hierarchies and perceived conflict between groups.",
         "boundary": "Focus on rebellion and opposition to established order; do not use as a general group for political or social commentary.",
-        "textCount": 0
+        "textCount": 6
       },
       {
         "id": "searching-for-safety",
@@ -522,19 +522,19 @@
         "id": "selfish-motives-and-behavior",
         "summary": "Recognize self-serving motives, manipulation, hypocrisy, exploitation, and the misuse of power or moral language for personal advantage.",
         "boundary": "Focus on the motive behind conduct, not merely its public appearance. The group contains some political and workplace commentary, so do not treat it as a catch-all for disagreement or criticism.",
-        "textCount": 39
+        "textCount": 30
       },
       {
         "id": "setting-boundaries",
         "summary": "Protect one's time, energy, attention, autonomy, and dignity by setting limits, declining unreasonable demands, and choosing what to accept.",
         "boundary": "Focus on asserting or protecting a personal limit. Use suitable-burdens-and-capacity for matching demands to ability and resources.",
-        "textCount": 21
+        "textCount": 22
       },
       {
         "id": "sincerity-of-speech",
         "summary": "Speak from genuine conviction and truth rather than performing, flattering, or calculating an image for the audience.",
         "boundary": "Focus on authenticity and intent. Use clear-and-concise-communication for clarity, and uncomfortable-truth for facing or delivering unwelcome truth.",
-        "textCount": 7
+        "textCount": 13
       },
       {
         "id": "strength-from-god",
@@ -558,13 +558,13 @@
         "id": "the-evil-within",
         "summary": "Notice harmful or deceptive evil that is concealed beneath harmless, attractive, or apparently virtuous appearances.",
         "boundary": "Focus on hidden danger or deception in a person, claim, or situation. Use flesh-or-spirit for one's own impulses and inner self-command.",
-        "textCount": 15
+        "textCount": 22
       },
       {
         "id": "the-gift-of-talent",
         "summary": "Recognize aptitude and ability, how talent grows through suitable challenges, and how achievement relates to opportunity and starting conditions.",
         "boundary": "Focus on capability and fit. Use perseverance-and-diligence for effort and practice, or suitable-burdens-and-capacity for the demands placed on someone.",
-        "textCount": 16
+        "textCount": 17
       },
       {
         "id": "the-good-and-the-bad-servant",
@@ -582,7 +582,7 @@
         "id": "the-people-around-you",
         "summary": "Judge, choose, and respond to the people and social environments around you, including their influence, character, and compatibility.",
         "boundary": "The group is varied and includes trust, influence, and social judgments. Use husband-and-wife for marriage-specific relationship themes, friendship-and-chosen-connection for mutual friendship, and validate borderline fits against actual members.",
-        "textCount": 11
+        "textCount": 52
       },
       {
         "id": "the-power-of-thought",
@@ -618,7 +618,7 @@
         "id": "uncomfortable-truth",
         "summary": "Face, accept, and communicate truth even when it is uncomfortable; honest criticism can support growth while flattery or denial can mislead.",
         "boundary": "Focus on the truth and how people receive it. Use gentle-and-harsh-words for delivery, or sincerity-of-speech for the speaker's authenticity.",
-        "textCount": 19
+        "textCount": 16
       },
       {
         "id": "uncovering-problems-early",

@@ -105,7 +105,7 @@
   },
   {
     "id": "text-0011",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "the-evil-within",
     "date": "2022-06-30T00:00:00.000Z",
     "text": "Mennesker, som oplever at være utilstrækkelige eller blot får skabt usikkerhed omkring deres evner,\nvil ofte håndtere en situation, hvor de kan gøre deres magt og indflydelse gældende, med så stor ivrighed, at de glemmer andre hensyn.",
     "coreMessage": "People who feel inadequate or doubt their abilities often seize opportunities to exercise power so eagerly that they neglect other considerations.",
@@ -659,7 +659,7 @@
   },
   {
     "id": "text-0065",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "rebellious-spirit",
     "date": "2021-09-30T00:00:00.000Z",
     "text": "Det er på venstrefløjen en mennesketype, som bruger socialisme og humanisme som et påskud for at rane til sig af andre folks ejendom. Det handler ikke om at give til nødstedte og trængende. De kan ikke selv få for mig meget.",
     "coreMessage": "The author accuses some on the political left of invoking socialism and humanism to take others' property for themselves rather than help the needy.",
@@ -813,7 +813,7 @@
   },
   {
     "id": "text-0080",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "leadership-and-humility",
     "date": "2021-06-30T00:00:00.000Z",
     "text": "Ligesom en domptør lader dyrene forstå gennem frygt, at de skal afholde sig fra visse ting; på samme måde skaber en totalitær leder tabuer og kyser medarbejderne til ikke at diskutere visse emner frem for at føre en oprigtig dialog. På den måde vælger en svag leder virkeligheden for medarbejderne og kan bedre bevare forestillingen om \"dem\" og \"os\" og beskytte sin virkelighedsopfattelse.",
     "coreMessage": "Insecure authoritarian leaders suppress discussion through fear and taboos, imposing their worldview to preserve divisions between insiders and outsiders and protect their own beliefs.",
@@ -1809,7 +1809,7 @@
   },
   {
     "id": "text-0178",
-    "groupId": "uncomfortable-truth",
+    "groupId": "the-people-around-you",
     "date": "2019-12-31T00:00:00.000Z",
     "text": "Hellere søge tilgivelse for ar opføre sig forkert og og have ret en opføre sig korrekt og tage fejl.",
     "coreMessage": "It is better to be right despite improper conduct and seek forgiveness than to behave properly while remaining wrong.",
@@ -2197,7 +2197,7 @@
   },
   {
     "id": "text-0216",
-    "groupId": "uncomfortable-truth",
+    "groupId": "sincerity-of-speech",
     "date": "2019-06-30T00:00:00.000Z",
     "text": "Sandheden er oftest til at forstå, mens løgnen ofte er forfærdelig kompliceret.",
     "coreMessage": "Truth is usually understandable, whereas lies often require elaborate complexity.",
@@ -2237,12 +2237,12 @@
   },
   {
     "id": "text-0220",
-    "groupId": "uncomfortable-truth",
+    "groupId": "sincerity-of-speech",
     "date": "2019-05-31T00:00:00.000Z",
-    "text": "Ingen er bedre til at opfange og udtrykke sandheden end, end den, der gør det til en vane.",
+    "text": "Ingen opfanger og udtrykker sandheden bedre end den, der har gjort det til en vane.",
     "coreMessage": "Habitually seeking and expressing truth develops the greatest skill at recognizing and communicating it.",
     "translations": {
-      "english": "No one is better at noticing and expressing the truth than someone who makes a habit of doing so."
+      "english": "No one notices and expresses the truth better than someone who has made a habit of doing so."
     }
   },
   {
@@ -2257,7 +2257,7 @@
   },
   {
     "id": "text-0222",
-    "groupId": "balancing-care-for-self-and-others",
+    "groupId": "flesh-or-spirit",
     "date": "2019-04-30T00:00:00.000Z",
     "text": "Lyt ikke til dem, som siger, at det er et livsprincip at følge sine lyster. For det er forbundet med megen ondskab. Lad dig på den anden side ikke frarøve din livsglæde, sæt ikke andres over din egen og overlad den ikke til andre.  Gør som du har lyst, med mindre der er en god grund til ikke at gøre det, og lad være med at gøre noget du ikke har lyst til, med mindre der er en gyldig grund til at gøre det.",
     "coreMessage": "Neither unprincipled desire nor surrendering your happiness to others should govern life; follow your preferences unless sound reasons justify restraint or unwanted action.",
@@ -2279,7 +2279,7 @@
   },
   {
     "id": "text-0224",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "counsel-and-involvement-in-change",
     "date": "2019-04-30T00:00:00.000Z",
     "text": "Det er klogt at fremføre sagligt underbyggede argumenter og løsninger, men det er tåbeligt at antage, at andre træffer deres afgørelser alene på den baggrund.",
     "coreMessage": "Present sound arguments and solutions, but do not assume that evidence alone determines other people's decisions.",
@@ -3237,7 +3237,7 @@
   },
   {
     "id": "text-0318",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "leadership-and-humility",
     "date": "2017-11-30T00:00:00.000Z",
     "text": "Den leder, som føler sig hævet over andre, mener selv han har enhver ret til at sørge for sig selv først og lyve og manipulere med sine underordnede.",
     "coreMessage": "Leaders who regard themselves as superior feel entitled to prioritize themselves and deceive or manipulate their subordinates.",
@@ -3695,7 +3695,7 @@
   },
   {
     "id": "text-0363",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "appearance-and-reputation",
     "date": "2017-03-31T00:00:00.000Z",
     "text": "Det er det som mennesker husker, som tæller for dem, og det som er ondt glemmes sent.",
     "coreMessage": "People's remembered experiences shape what matters to them, and wrongdoing is particularly slow to fade from memory.",
@@ -4341,7 +4341,7 @@
   },
   {
     "id": "text-0426",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "appearance-and-reputation",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "En politiker kan give sig ud for at støtte og være forkæmper for en befolkningsgruppe og udlægge sin modstander som det modsatte, men tingene er ikke altid det, de ser ud til at være. Den ene kan sige mere men gøre mindre nytte.",
     "coreMessage": "Politicians may misleadingly portray themselves as a group's champions and their opponents as unsupportive; louder advocacy does not necessarily produce greater benefit.",
@@ -4351,7 +4351,7 @@
   },
   {
     "id": "text-0427",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "appearance-and-reputation",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "En politiker, som vil øge sin magt ved at hæve beskatningen af befolkningen vil ofte lægge ud med at fortælle om alt det godgørende, han vil bruge pengene til. Den falder mange for.",
     "coreMessage": "The author warns that politicians seeking power through higher taxes often win support by emphasizing the charitable purposes of the spending.",
@@ -4443,7 +4443,7 @@
   },
   {
     "id": "text-0436",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "setting-boundaries",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "Der findes to slags kritik. Den ene er det, som er sandt. Den anden er båret af de motiver som udtaleren har. Lyt til dem begge, men tag kun den ene til dig. Den anden skal du bruge til at vælge din taktik ud fra.",
     "coreMessage": "Absorb criticism grounded in truth, but use criticism driven by the speaker's ulterior motives as information for choosing your strategy.",
@@ -4845,7 +4845,7 @@
   },
   {
     "id": "text-0476",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "leadership-and-humility",
     "date": "2016-05-31T00:00:00.000Z",
     "text": "En skamløs magthaver fører sig frem med pomp og pragt, tager imod og misbruger folks opmærksomhed og bruger penge som ikke er dennes egne.",
     "coreMessage": "Shameless rulers flaunt grandeur while exploiting public attention and spending money that belongs to others.",
@@ -6254,16 +6254,6 @@
     }
   },
   {
-    "id": "text-0613",
-    "groupId": "selfish-motives-and-behavior",
-    "date": "2015-03-31T00:00:00.000Z",
-    "text": "I don't mind us working to build a better World by way of the market forces and doing our jobs. The problem exists if we compromise on our ethical standards to achieve our goals, when greed takes over. This is where each individual makes a choice each day. So always ask and know that your answer matters: Am i compromising on what really matters? Because that will never be worth it. Obviously we cannot be perfect, but we can develop our ability to ask and answer the question. An we can Change our lives in the long run. It is in all the small decisions.",
-    "coreMessage": "Market-based work can improve the world, but sacrificing ethics to greed is never worthwhile; repeated examination of small daily choices can gradually change one's life.",
-    "translations": {
-      "english": "I don’t mind us working to build a better World by way of the market forces and doing our jobs. The problem exists if we compromise on our ethical standards to achieve our goals, when greed takes over. This is where each individual makes a choice each day. So always ask and know that your answer matters: Am i compromising on what really matters? Because that will never be worth it. Obviously we cannot be perfect, but we can develop our ability to ask and answer the question. An we can Change our lives in the long run. It is in all the small decisions."
-    }
-  },
-  {
     "id": "text-0614",
     "groupId": "appearance-and-reputation",
     "date": "2015-03-31T00:00:00.000Z",
@@ -6395,7 +6385,7 @@
   },
   {
     "id": "text-0627",
-    "groupId": "uncomfortable-truth",
+    "groupId": "sincerity-of-speech",
     "date": "2015-01-31T00:00:00.000Z",
     "text": "Hellere gøre opmærksom på at man gentager sig selv end at lægge noget til eller trække noget fra, for at blive hørt. For hvem lytter man mest til næste gang. Den der sagde det som det var, eller den, hvor man skulle foretage beregninger for at finde frem til sandheden.",
     "coreMessage": "Repeat truth openly rather than altering it for attention, because straightforward accuracy builds greater future credibility than distortion.",
@@ -7015,7 +7005,7 @@
   },
   {
     "id": "text-0688",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "leadership-and-humility",
     "date": "2013-12-31T00:00:00.000Z",
     "text": "En egennyttig arbejdsgiver er interesseret i at en medarbejder er dygtig, stiller moderate lønkrav og kan sættes til opgaver efter, hvor der er behov.",
     "coreMessage": "A self-interested employer values skilled employees who demand modest pay and accept reassignment wherever the employer needs them.",
@@ -7327,7 +7317,7 @@
   },
   {
     "id": "text-0719",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "leadership-and-humility",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Den chef, som øger uligheden i forhold til sine medarbejdere, frarøver dem deres muligheder.",
     "coreMessage": "A boss who widens inequality between themselves and employees takes opportunities away from those employees.",
@@ -7337,7 +7327,7 @@
   },
   {
     "id": "text-0720",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "leadership-and-humility",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Spild ikke kræfter på at herliggøre en inkompetent chef. Han vil blot føle sig truet og vil tilegne sig æren og gevinsten uden hensyn til dig.",
     "coreMessage": "Do not expend effort elevating an incompetent boss who will feel threatened and appropriate the credit and rewards without regard for you.",
@@ -7347,7 +7337,7 @@
   },
   {
     "id": "text-0721",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "the-gift-of-talent",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Den chef, som ikke anerkender en medarbejder nok, fordi han ikke ønsker at være afhængig af personen eller lade sig overstråle, risikerer derved at miste en værdifuld medarbejder.",
     "coreMessage": "Bosses who withhold recognition to avoid dependence on, or being outshone by, capable employees risk losing those valuable workers.",
@@ -10485,7 +10475,7 @@
   },
   {
     "id": "text-1032",
-    "groupId": "faithful-sufferance-and-reward",
+    "groupId": "mercy-and-justice",
     "date": "2025-02-07T12:38:28.000Z",
     "text": "The pain of contemplating\nthe suffering of Christ,\nthe injustice of butchering\nsomething pure and spotless,\nis a sacrifice with the power\nto ceaselessly redeem our sins.",
     "coreMessage": "The text presents the pain of contemplating innocent Christ's suffering as a sacrifice with ongoing power to redeem human sin.",
@@ -11361,7 +11351,7 @@
   },
   {
     "id": "text-1119",
-    "groupId": "faithful-sufferance-and-reward",
+    "groupId": "mercy-and-justice",
     "date": "2024-09-25T19:16:46.000Z",
     "text": "Don’t be unhappy\nif you love someone more\nthan they love you.\nAnd don’t be unhappy\nabout injustices done against you\nor about taking care of someone\nyou didn’t choose to be responsible for.\nNobody ever suffered in Hell\nfor doing that.",
     "coreMessage": "Do not despair over unequal love, injustice, or unchosen caregiving, because such burdens are not grounds for punishment in Hell.",
@@ -13367,7 +13357,7 @@
   },
   {
     "id": "text-1318",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "leadership-and-humility",
     "date": "2023-10-10T12:03:14.000Z",
     "text": "It may be a blocker for your career if your corporate superior is not commercially busy on his own merits, because he will tend to grab everything he can get his hands on from his subordinates without giving any recognition.",
     "coreMessage": "A superior lacking commercial success of their own may hinder your career by appropriating subordinates' contributions without giving recognition.",
