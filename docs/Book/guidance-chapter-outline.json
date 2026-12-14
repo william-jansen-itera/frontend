@@ -53,13 +53,13 @@
         "id": "appearance-and-reputation",
         "summary": "How a person's conduct, status, discretion, and self-presentation affect how others perceive and treat them.",
         "boundary": "Focus on visibility and others' impressions. Use selfish-motives-and-behavior when the central issue is manipulation or self-interest behind the appearance.",
-        "textCount": 44
+        "textCount": 45
       },
       {
         "id": "balancing-care-for-self-and-others",
         "summary": "Act fairly toward others while also recognizing one's own needs, interests, and limits; avoid both selfishness and needless self-denial.",
         "boundary": "Use when the balance between self-interest and others' welfare is central. Use setting-boundaries for asserting a specific limit.",
-        "textCount": 14
+        "textCount": 16
       },
       {
         "id": "choosing-the-right-time",
@@ -71,7 +71,7 @@
         "id": "clear-and-concise-communication",
         "summary": "Communicate clearly, briefly, relevantly, and within the limits of what one knows.",
         "boundary": "Focus on clarity and economy. Use sincerity-of-speech for authenticity, uncomfortable-truth for receiving difficult truth, and gentle-and-harsh-words for tone.",
-        "textCount": 19
+        "textCount": 20
       },
       {
         "id": "confidence-in-victory",
@@ -120,13 +120,13 @@
         "id": "flesh-or-spirit",
         "summary": "The struggle between bodily impulses, desires, habits, or states of mind and a morally or spiritually directed life.",
         "boundary": "Focus on inner self-command and temptation. Use the-evil-within for concealed or deceptive evil in people or situations.",
-        "textCount": 56
+        "textCount": 54
       },
       {
         "id": "folly-and-entertainment",
         "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
         "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention.",
-        "textCount": 32
+        "textCount": 34
       },
       {
         "id": "fresh-perspectives-and-change",
@@ -144,7 +144,7 @@
         "id": "fulfillment-in-gods-purpose",
         "summary": "Find meaning in serving God's purpose, doing what is right without seeking reward, and trusting that one's needs and place in life are provided for.",
         "boundary": "Focus on purpose and meaningful service. Use trusting-god-through-uncertainty when trust amid uncertain outcomes is the main point.",
-        "textCount": 26
+        "textCount": 27
       },
       {
         "id": "generosity-and-gratitude",
@@ -156,7 +156,7 @@
         "id": "gentle-and-harsh-words",
         "summary": "Choose a humane tone and measured response when correcting, disagreeing, or facing provocation; avoid needless harshness and escalation.",
         "boundary": "Focus on tone and interpersonal effect. Use uncomfortable-truth for the value or reception of difficult truth, regardless of delivery.",
-        "textCount": 36,
+        "textCount": 34,
         "similarityClusters": [
           {
             "id": "gentle-and-harsh-words--tone-and-tact",
@@ -171,7 +171,7 @@
             "referenceId": "cluster-0002",
             "title": "Care, discipline, and understanding",
             "summary": "Correction and guidance involving children or a childlike tenderness, with attention to discipline, care, and understanding.",
-            "textCount": 5,
+            "textCount": 2,
             "order": 2
           },
           {
@@ -179,7 +179,7 @@
             "referenceId": "cluster-0003",
             "title": "Timing and readiness for correction",
             "summary": "Consider when to raise a fault and how ready the other person is to receive or recognize correction.",
-            "textCount": 4,
+            "textCount": 1,
             "order": 3
           },
           {
@@ -195,7 +195,7 @@
             "referenceId": "cluster-0005",
             "title": "Conflict, disagreement, and de-escalation",
             "summary": "Navigate disagreement, avoid unworthy disputes, and redirect conflict before it grows.",
-            "textCount": 5,
+            "textCount": 3,
             "order": 5
           },
           {
@@ -203,7 +203,7 @@
             "referenceId": "cluster-0006",
             "title": "Power and social context",
             "summary": "How power, social pressure, or major change shapes harsh speech, anger, and their consequences.",
-            "textCount": 4,
+            "textCount": 3,
             "order": 6
           }
         ],
@@ -219,19 +219,19 @@
         "id": "gods-and-mans-teachings",
         "summary": "Contrast divine wisdom and religious formation with human teaching, social conventions, and other sources of knowledge or ethics.",
         "boundary": "Focus on the source and authority of teaching. Use seeking-and-giving-guidance for the practice of learning from advice, teachers, or experience.",
-        "textCount": 10
+        "textCount": 14
       },
       {
         "id": "gods-recognition-or-mans",
         "summary": "Prioritize God's judgment and truth over human approval, conformity, popularity, or recognition; value independent thought where it serves that aim.",
         "boundary": "Focus on whose approval or standard matters. Use appearance-and-reputation for managing how one is perceived.",
-        "textCount": 24
+        "textCount": 25
       },
       {
         "id": "gods-ways-and-unexpected-meaning",
         "summary": "Human plans and interpretations can be incomplete; unexpected events or apparent obstacles may acquire meaning through God's purposes.",
         "boundary": "Focus on interpreting events and limits of foresight. Use trusting-god-through-uncertainty for the posture of trust, rather than the meaning of particular events.",
-        "textCount": 14
+        "textCount": 17
       },
       {
         "id": "grace-and-trust",
@@ -325,7 +325,7 @@
         "id": "heaven-or-hell",
         "summary": "Descriptions of Heaven and Hell, their conditions, and the contrast between them.",
         "boundary": "Use when a text describes Heaven or Hell as places or focuses on their nature. Use stubbornness-and-condemnation for specific forms or consequences of condemnation, and the-journey-of-our-life for spiritual formation toward God's Kingdom.",
-        "textCount": 10
+        "textCount": 11
       },
       {
         "id": "haunted-by-demons",
@@ -337,7 +337,7 @@
         "id": "a-pure-heart",
         "summary": "Texts about purity of heart and the inward condition that enables closeness with God.",
         "boundary": "Focus on purity, innocence, and the heart's readiness to be in God's presence. Use personal-renewal-and-forgiveness for change over time, and heaven-or-hell for descriptions of Heaven or Hell rather than the condition of the heart.",
-        "textCount": 0
+        "textCount": 11
       },
       {
         "id": "spiritual-exercise",
@@ -349,13 +349,13 @@
         "id": "knowledge-and-action",
         "summary": "Knowledge, plans, and words matter when they lead to capable action and useful results.",
         "boundary": "Focus on applying knowledge and carrying work through. Use understanding-before-acting for analysis before action, and perseverance-and-diligence for sustained effort over time.",
-        "textCount": 32
+        "textCount": 27
       },
       {
         "id": "leadership-and-humility",
         "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
         "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions.",
-        "textCount": 19
+        "textCount": 21
       },
       {
         "id": "horse-wisdom",
@@ -367,7 +367,7 @@
         "id": "mercy-and-justice",
         "summary": "Hold together fairness, accountability, repentance, and mercy when responding to human error or wrongdoing.",
         "boundary": "Mercy does not always mean excusing or ignoring harm. Use grace-and-trust for the prior relationship of trust, and personal-renewal-and-forgiveness for one's own transformation.",
-        "textCount": 35,
+        "textCount": 38,
         "similarityClusters": [
           {
             "id": "mercy-and-justice--human-fallibility-and-forbearance",
@@ -460,15 +460,9 @@
       },
       {
         "id": "personal-renewal-and-forgiveness",
-        "summary": "Recognize one's failures, turn from harmful patterns, make peace with the past, and become capable of living differently.",
-        "boundary": "Focus on self-examination and personal change. Use mercy-and-justice when the main subject is forgiving or judging someone else.",
-        "textCount": 12
-      },
-      {
-        "id": "one-last-chance",
-        "summary": "Act on important responsibilities and opportunities before time runs out, especially before death makes repentance, reconciliation, or personal change impossible.",
-        "boundary": "Use for texts urging action while one is still alive or before an irreversible end, especially repentance, reconciliation, spiritual change, or addressing important responsibilities. Use choosing-the-right-time for situational timing when death or final opportunity is not central, and prioritizing-what-matters for general allocation of time and effort.",
-        "textCount": 0
+        "summary": "Recognize wrongdoing, repent, make restitution and seek reconciliation, overcome harmful patterns, and receive forgiveness and personal renewal while the opportunity remains.",
+        "boundary": "Focus on self-examination, repentance, healing, and personal change, including the urgency of acting before death or judgment makes repentance or reconciliation impossible. Use mercy-and-justice when the main subject is forgiving or judging someone else, choosing-the-right-time for situational timing without a focus on repentance or renewal, and prioritizing-what-matters for general allocation of time and effort.",
+        "textCount": 26
       },
       {
         "id": "prioritizing-what-matters",
@@ -486,13 +480,13 @@
         "id": "husband-and-wife",
         "summary": "Marriage as an institution and the relationship between husband and wife, including the man’s and woman’s roles, commitments, and mutual responsibilities.",
         "boundary": "Use for texts centered on marriage, spousal roles, commitment, trust, intimacy, conflict, or the institution of marriage. Use priority-of-relationships for broader family obligations and caregiving, and friendship-and-chosen-connection for non-marital friendship.",
-        "textCount": 8
+        "textCount": 40
       },
       {
         "id": "dangerous-love",
         "summary": "Warnings about investing love, trust, and resources in a woman who cannot reciprocate genuine love or commitment, including deceptive, transactional, or destructive relationship patterns.",
         "boundary": "Use for texts centered on engaging with or navigating a romantic relationship with a woman unable to offer genuine love or commitment, and the risks of investing affection, trust, or resources in it. Do not use for general marital roles, ordinary relationship expectations, or judgments of women's character without this relationship dynamic.",
-        "textCount": 1
+        "textCount": 36
       },
       {
         "id": "prudence",
@@ -507,10 +501,10 @@
         "textCount": 6
       },
       {
-        "id": "searching-for-safety",
-        "summary": "Consider the desire for security and protection, and the risks or costs of making safety one's highest aim.",
-        "boundary": "The small group includes spiritual, mortal, and social ideas of security. Use fear-of-the-unknown for anxiety about uncertainty, and check each text against the group's actual range.",
-        "textCount": 5
+        "id": "seeking-safety-in-this-world-or-the-next",
+        "summary": "Examine where people seek safety: in worldly possessions, status, rulers, dominance, or control, or in God and eternal life. Weigh earthly security, ambition, and reward against lasting spiritual value and the willingness to risk worldly loss.",
+        "boundary": "Include false security in kings and dominance as well as the costs of making earthly safety one's highest aim and the contrast between worldly and eternal priorities. Texts need not explicitly mention the afterlife. Use fulfillment-in-gods-purpose for meaningful service in the present, trusting-god-through-uncertainty for the posture of trust in uncertain outcomes, and the-journey-of-our-life for spiritual formation toward God's Kingdom.",
+        "textCount": 32
       },
       {
         "id": "seeking-and-giving-guidance",
@@ -522,7 +516,7 @@
         "id": "selfish-motives-and-behavior",
         "summary": "Recognize self-serving motives, manipulation, hypocrisy, exploitation, and the misuse of power or moral language for personal advantage.",
         "boundary": "Focus on the motive behind conduct, not merely its public appearance. The group contains some political and workplace commentary, so do not treat it as a catch-all for disagreement or criticism.",
-        "textCount": 30
+        "textCount": 29
       },
       {
         "id": "setting-boundaries",
@@ -534,7 +528,7 @@
         "id": "sincerity-of-speech",
         "summary": "Speak from genuine conviction and truth rather than performing, flattering, or calculating an image for the audience.",
         "boundary": "Focus on authenticity and intent. Use clear-and-concise-communication for clarity, and uncomfortable-truth for facing or delivering unwelcome truth.",
-        "textCount": 13
+        "textCount": 12
       },
       {
         "id": "strength-from-god",
@@ -546,13 +540,13 @@
         "id": "stubbornness-and-condemnation",
         "summary": "Texts about condemnation, resistance to returning to truth, hardened attitudes, and spiritual consequences.",
         "boundary": "The group is conceptually mixed, with some texts on confession or maturity. Check actual members closely; do not use it as a general category for disagreement or disapproval.",
-        "textCount": 8
+        "textCount": 15
       },
       {
         "id": "suitable-burdens-and-capacity",
         "summary": "Match work, pressure, responsibility, and criticism to a person's capacity, preparation, time, and available resources.",
         "boundary": "Focus on whether a demand is proportionate and actionable. Use setting-boundaries for the person's response to a demand, and perseverance-and-diligence for sustained effort.",
-        "textCount": 12
+        "textCount": 14
       },
       {
         "id": "the-evil-within",
@@ -575,50 +569,44 @@
       {
         "id": "the-journey-of-our-life",
         "summary": "The spiritual journey through this life toward God's Kingdom: growing in faith, living faithfully, and becoming ready to be received by God.",
-        "boundary": "Use for texts whose central concern is spiritual formation and faithful living directed toward eternal life with God. A general reference to personal development, purpose, or self-improvement is not enough on its own; use perseverance-and-diligence, prioritizing-what-matters, or fulfillment-in-gods-purpose when those themes are central. Use this-world-or-the-next when the focus is the contrast between worldly life and eternal life rather than the spiritual journey toward God.",
-        "textCount": 18
+        "boundary": "Use for texts whose central concern is spiritual formation and faithful living directed toward eternal life with God. A general reference to personal development, purpose, or self-improvement is not enough on its own; use perseverance-and-diligence, prioritizing-what-matters, or fulfillment-in-gods-purpose when those themes are central. Use seeking-safety-in-this-world-or-the-next when the focus is the contrast between worldly life and eternal life rather than the spiritual journey toward God.",
+        "textCount": 15
       },
       {
         "id": "the-people-around-you",
         "summary": "Judge, choose, and respond to the people and social environments around you, including their influence, character, and compatibility.",
         "boundary": "The group is varied and includes trust, influence, and social judgments. Use husband-and-wife for marriage-specific relationship themes, friendship-and-chosen-connection for mutual friendship, and validate borderline fits against actual members.",
-        "textCount": 52
+        "textCount": 47
       },
       {
         "id": "the-power-of-thought",
         "summary": "The role of thought, belief, imagination, and mental framing in shaping understanding, motivation, and what people create or do.",
         "boundary": "Focus on thought as a formative force. Use knowledge-and-action for applying knowledge, and understanding-spiritual-reality for spiritual claims about reality.",
-        "textCount": 7
+        "textCount": 14
       },
       {
         "id": "the-strength-of-love-or-weapons",
         "summary": "Love, sacrifice, and moral resistance can transform or oppose injustice more deeply than intimidation or weapons.",
         "boundary": "Focus on love as an alternative to force. Use warmth-and-coldness for everyday interpersonal warmth and mercy-and-justice for responses to wrongdoing.",
-        "textCount": 5
+        "textCount": 9
       },
       {
         "id": "the-world-is-cursed",
         "summary": "The world and its institutions are imperfect and cannot be made wholly righteous by human plans; the texts contrast worldly conditions with spiritual values.",
         "boundary": "This is a religious and social critique, not a general bucket for political opinions or hardship. Compare each candidate with the group's actual spiritual framing.",
-        "textCount": 18
-      },
-      {
-        "id": "this-world-or-the-next",
-        "summary": "Weigh present worldly status, wealth, and ambition against spiritual value, eternal life, and the limits of what can be kept.",
-        "boundary": "Focus on the contrast between worldly and eternal priorities. Use fulfillment-in-gods-purpose for meaningful service in the present, and trusting-god-through-uncertainty for trust in outcomes.",
         "textCount": 19
       },
       {
         "id": "trusting-god-through-uncertainty",
         "summary": "Rely on God when plans, justice, safety, or the future are uncertain, while continuing to act faithfully in the present.",
         "boundary": "Focus on the response of trust. Use gods-ways-and-unexpected-meaning when interpreting why events happen, and strength-from-god when emphasizing divine empowerment.",
-        "textCount": 18
+        "textCount": 17
       },
       {
         "id": "uncomfortable-truth",
         "summary": "Face, accept, and communicate truth even when it is uncomfortable; honest criticism can support growth while flattery or denial can mislead.",
         "boundary": "Focus on the truth and how people receive it. Use gentle-and-harsh-words for delivery, or sincerity-of-speech for the speaker's authenticity.",
-        "textCount": 16
+        "textCount": 18
       },
       {
         "id": "uncovering-problems-early",
@@ -630,19 +618,19 @@
         "id": "understanding-before-acting",
         "summary": "Observe, investigate, clarify facts, consider alternatives, and understand complexity before committing to a decision or action.",
         "boundary": "Focus on analysis and preparation. Use giving-ideas-time for incubation and uncovering-problems-early for early warnings.",
-        "textCount": 40
+        "textCount": 45
       },
       {
         "id": "understanding-spiritual-reality",
         "summary": "Reflect on spiritual dimensions of reality, the limits of human or academic knowledge, and how faith can shape understanding of life and time.",
         "boundary": "This is a small, varied group. Use it for reflection on spiritual knowledge or realities, not simply because a text mentions God.",
-        "textCount": 14
+        "textCount": 24
       },
       {
         "id": "warmth-and-coldness",
         "summary": "How emotional warmth, affection, openness, and kindness create connection, while coldness or hostility creates distance.",
         "boundary": "Focus on relational warmth and its effects. Use gentle-and-harsh-words for verbal correction and priority-of-relationships for family obligations.",
-        "textCount": 12
+        "textCount": 21
       }
     ]
   }

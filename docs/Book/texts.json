@@ -63,7 +63,7 @@
   },
   {
     "id": "text-0007",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2022-07-31T00:00:00.000Z",
     "text": "Det er ikke til at sige, hvornår verden, som vi kender den, bryder sammen. Derfor tager både den fejl, som kun tænker på én dag ad gangen, og den, som har overdreven fokus på at samle formue og fast ejendom til fremtiden.\n\nDen ene kommer til at leve i fattigdom, hvis det ikke sker. Og sker det, har denne alligevel levet i frygt for, at det ikke ville ske.\n\nDen anden har brugt al sin tid og haft møjen med at skrabe sammen forgæves, hvis det sker. Og sker det ikke, har denne alligevel levet i frygt for, at det ville ske.\n\nFor ingen ved, hvornår tiden kommer. Arbejd derfor på, at dit arbejde bærer frugt, sørg for din familie, og tænk langt frem i tiden. Men vær samtidig bevidst om, at det hele kan ramle og gå tabt, og at du alligevel har gjort, hvad du kunne, for at opfylde de livsmål, der er til behag for Gud, og har taget del i livets mangfoldighed.",
     "coreMessage": "Since the timing of collapse is unknown, plan productively for your family's future without hoarding or short-term fatalism, accepting possible loss while pursuing God-pleasing goals and life's richness.",
@@ -231,7 +231,7 @@
   },
   {
     "id": "text-0023",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2022-05-31T00:00:00.000Z",
     "text": "Ingen kan nogensinde fortjene en position som kongefamiliens. Den gives kun af Guds nåde. Der vil nemt kunne findes en anden familie til en lignende position, som måske har tjent sig vejen dertil. Mange ville nok give deres højre arm for sådan en position og måske opnå den gennem tvivlsomme forretninger. Og så er vi ligevidt, bare uden den mening og det indhold som kongehuset trods alt står for.",
     "coreMessage": "The author defends monarchy as a position conferred by God's grace, arguing that replacing royalty with an ambitious family could preserve privilege while losing inherited meaning.",
@@ -449,7 +449,7 @@
     "id": "text-0044",
     "groupId": "gentle-and-harsh-words",
     "date": "2022-01-31T00:00:00.000Z",
-    "text": "Man kan ikke byde et dannet og velbevandret menneske en plump og simpel kritik eller mistænkeliggørelse. Det høje skal mødes med højværdighed. Det lave med opdragelse.",
+    "text": "Man kan ikke byde et dannet og velbevandret menneske en plump og simpel kritik eller mistænkeliggørelse. Det høje skal mødes med værdighed. Det lave med opdragelse.",
     "coreMessage": "Meet cultivated understanding with dignity rather than crude suspicion or criticism, and respond to coarseness with corrective education.",
     "similarityClusterId": "gentle-and-harsh-words--tone-and-tact",
     "orderWithinCluster": 7,
@@ -731,7 +731,7 @@
   },
   {
     "id": "text-0072",
-    "groupId": "flesh-or-spirit",
+    "groupId": "the-power-of-thought",
     "date": "2021-07-31T00:00:00.000Z",
     "text": "Ikke dit spejlbillede. Se efter den sindstilstand du har ledt dig selv hen i.",
     "coreMessage": "Examine the state of mind your choices have produced rather than your outward appearance.",
@@ -783,7 +783,7 @@
   },
   {
     "id": "text-0077",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2021-06-30T00:00:00.000Z",
     "text": "Verdens rigeste person eller mest velansete leder behøver ikke have Guds visdom. Guds rige er ikke af denne verden. Man kan være stor i denne verden og lille i den næste, og man kan være lille i denne verden, men værdig i Guds øjne.",
     "coreMessage": "Worldly wealth and esteem do not establish divine wisdom or standing in the next world; someone insignificant here may be worthy in God's eyes.",
@@ -853,7 +853,7 @@
   },
   {
     "id": "text-0084",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2021-05-31T00:00:00.000Z",
     "text": "For at kunne føle den sande mening med livet, er det nødvendigt at give slip på trangen til personlig sikkerhed.",
     "coreMessage": "Experiencing life's true meaning requires relinquishing the craving for personal security.",
@@ -1047,10 +1047,10 @@
     "id": "text-0103",
     "groupId": "understanding-spiritual-reality",
     "date": "2020-12-31T00:00:00.000Z",
-    "text": "Nogle af dine mange akademiske observationer er interessante nok, især hvis fortegnet er rigtigt. Det er det ikke her. Og sandheden er jo nok at sandheden ikke skal findes inden for det akademiske. Sidstnævnte kan kun indeholde fragmenter af sandhed - da det jo er et forsøg på at underlægge virkeligheden menneskets begrænsede dømmekraft. \"Jeg ved kun at jeg ikke ved\". Derfor rammer man bedre bulls eye ved at stå ved sine grundlæggende antagelser og basere sine holdninger i højere grad på tro. Tro har altid virket - før og efter videnskabens indtog. Måske ville du få en bedre kontakt til dig selv og vække lidt større begejstring på den måde. Det er bare et råd.",
-    "coreMessage": "The author regards academic knowledge as fragmented by human limitations and recommends greater reliance on basic convictions and faith for truth, self-connection, and enthusiasm.",
+    "text": "Tro har altid virket, før og efter videnskabens indtog. Videnskaben er derimod et forsøg på at underlægge virkeligheden menneskets begrænsede tankekraft. Derfor ser man stadig en større sandhed og rammer mere præcist ved at stå ved sine grundlæggende antagelser og basere sine holdninger på tro. Troen vækker større begejstring og giver os en bedre kontakt til os selv end videnskabens fragmenterede sandhed.",
+    "coreMessage": "The author presents faith as an enduring route to greater truth, accuracy, enthusiasm, and self-connection than science, which is portrayed as fragmented by limited human reasoning.",
     "translations": {
-      "english": "Some of your many academic observations are interesting enough, especially if the sign is right. It is not right here. And the truth is probably that truth is not to be found within academia. The latter can contain only fragments of truth, since it is an attempt to subject reality to human beings’ limited judgment. “I know only that I do not know.” So you are more likely to hit the bull’s-eye by standing by your basic assumptions and basing your views more on faith. Faith has always worked—before and after the advent of science. Perhaps that way you would connect better with yourself and inspire a little more enthusiasm. It is just advice."
+      "english": "Faith has always worked, before and after the advent of science. Science, by contrast, is an attempt to subject reality to humanity's limited powers of thought. Thus, one still perceives a greater truth and comes closer to the mark by standing by one's fundamental assumptions and basing one's views on faith. Faith inspires greater enthusiasm and brings us into closer contact with ourselves than the fragmented truth of science."
     }
   },
   {
@@ -1117,12 +1117,12 @@
     "id": "text-0110",
     "groupId": "gentle-and-harsh-words",
     "date": "2020-11-30T00:00:00.000Z",
-    "text": "Den, som påtager sig at skabe store forandringer, har vanskeligt ved at undgå at slippe stødende bemærkninger ud i kampens hede.",
-    "coreMessage": "People pursuing major change find it difficult to avoid offensive remarks in the heat of the struggle.",
+    "text": "Den, som påtager sig at skabe store forandringer, kan vanskeligt undgå at komme med stødende bemærkninger i kampens hede. De bør vises særlig overbærenhed.",
+    "coreMessage": "People pursuing major change can hardly avoid offensive remarks in the heat of the struggle and should be shown particular forbearance.",
     "similarityClusterId": "gentle-and-harsh-words--power-and-context",
     "orderWithinCluster": 1,
     "translations": {
-      "english": "Anyone who takes on the task of creating major change will find it difficult to avoid making offensive remarks in the heat of the struggle."
+      "english": "Anyone who takes on the task of creating major change will find it difficult to avoid making offensive remarks in the heat of the struggle. They should be shown particular forbearance."
     }
   },
   {
@@ -1147,7 +1147,7 @@
   },
   {
     "id": "text-0113",
-    "groupId": "knowledge-and-action",
+    "groupId": "balancing-care-for-self-and-others",
     "date": "2020-11-30T00:00:00.000Z",
     "text": "Ved du ikke, hvilken pris du skal sætte for dit arbejde, så kræv ikke noget, for så ved du formodentlig endnu ikke nok om det.",
     "coreMessage": "If you cannot price your work, refrain from charging yet, because you probably lack sufficient understanding of it.",
@@ -1272,16 +1272,6 @@
     }
   },
   {
-    "id": "text-0125",
-    "groupId": "gods-ways-and-unexpected-meaning",
-    "date": "2020-09-30T00:00:00.000Z",
-    "text": "Mennesket ser det, det som det vil, i sin historie. Men det mest interessante, er ofte det man ikke ser.",
-    "coreMessage": "People interpret their past selectively, while its most interesting aspects often remain outside their awareness.",
-    "translations": {
-      "english": "People see what they want to see in their own history. But often the most interesting things are what they do not see."
-    }
-  },
-  {
     "id": "text-0126",
     "groupId": "growth-through-trials",
     "date": "2020-09-30T00:00:00.000Z",
@@ -1317,7 +1307,7 @@
   },
   {
     "id": "text-0129",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2020-09-30T00:00:00.000Z",
     "text": "Nuet rummer også hele fortiden så for at have det godt, må man kommer overens med den og prøve at tænke ærligt.",
     "coreMessage": "Because the past remains part of the present, well-being requires making peace with it and thinking honestly.",
@@ -1481,10 +1471,10 @@
     "id": "text-0145",
     "groupId": "the-power-of-thought",
     "date": "2020-06-30T00:00:00.000Z",
-    "text": "En dybfølt grundtanke rummer ligelig inspiration til at finde en melodi.",
-    "coreMessage": "A deeply felt central idea can itself provide inspiration for discovering a melody.",
+    "text": "En dybfølt grundtanke rummer rigelig inspiration til at finde en melodi.",
+    "coreMessage": "A deeply felt central idea provides ample inspiration for discovering a melody.",
     "translations": {
-      "english": "A deeply felt guiding idea can be an equally powerful inspiration for finding a melody."
+      "english": "A deeply felt guiding idea provides ample inspiration for finding a melody."
     }
   },
   {
@@ -1739,7 +1729,7 @@
   },
   {
     "id": "text-0171",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2020-01-31T00:00:00.000Z",
     "text": "Det eneste vi kan tage med os fra dette liv er vores værdi for Gud. Alt andet er distraktioner.",
     "coreMessage": "Only your worth to God survives this life; everything else distracts from what endures.",
@@ -1791,10 +1781,10 @@
     "id": "text-0176",
     "groupId": "counsel-and-involvement-in-change",
     "date": "2019-12-31T00:00:00.000Z",
-    "text": "En vellykket bygning er ikke som nogen anden, men ser ud som om den altid har været der eller hører til der.",
-    "coreMessage": "A successful building combines distinctiveness with such a natural fit that it seems always to have belonged in its setting.",
+    "text": "Et vellykket nybyggeri er ikke som noget andet, men ser ud som om det altid har været der eller hører til der.",
+    "coreMessage": "A successful new development combines distinctiveness with such a natural fit that it seems always to have belonged in its setting.",
     "translations": {
-      "english": "A successful building is unlike any other, yet looks as though it has always been there or belongs in that place."
+      "english": "A successful new development is unlike anything else, yet looks as though it has always been there or belongs in that place."
     }
   },
   {
@@ -1809,9 +1799,9 @@
   },
   {
     "id": "text-0178",
-    "groupId": "the-people-around-you",
+    "groupId": "uncomfortable-truth",
     "date": "2019-12-31T00:00:00.000Z",
-    "text": "Hellere søge tilgivelse for ar opføre sig forkert og og have ret en opføre sig korrekt og tage fejl.",
+    "text": "Hellere søge tilgivelse for at opføre sig forkert og have ret end opføre sig korrekt og tage fejl.",
     "coreMessage": "It is better to be right despite improper conduct and seek forgiveness than to behave properly while remaining wrong.",
     "translations": {
       "english": "Better to ask forgiveness for acting wrongly while being right than to act correctly and be wrong."
@@ -1819,7 +1809,7 @@
   },
   {
     "id": "text-0179",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2019-11-30T00:00:00.000Z",
     "text": "Snart skal vi til Guds rige. Hæng dig ikke i verdslige ambitioner.",
     "coreMessage": "The anticipated nearness of God's kingdom makes attachment to worldly ambition misplaced.",
@@ -1849,12 +1839,10 @@
   },
   {
     "id": "text-0182",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "folly-and-entertainment",
     "date": "2019-11-30T00:00:00.000Z",
     "text": "Tåber skændes over alt det, som gik galt.",
     "coreMessage": "Quarreling over everything that went wrong is a foolish response to setbacks.",
-    "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
-    "orderWithinCluster": 1,
     "translations": {
       "english": "Fools argue about everything that went wrong."
     }
@@ -1901,7 +1889,7 @@
   },
   {
     "id": "text-0187",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2019-11-30T00:00:00.000Z",
     "text": "Elsker du denne verden, vil du blive ledt bort fra Guds lige vej.",
     "coreMessage": "Love of the world draws you away from God's straight path.",
@@ -2869,12 +2857,12 @@
   },
   {
     "id": "text-0282",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2018-06-30T00:00:00.000Z",
-    "text": "Hellere nyde en smuk have og være parat til at ofre den end at kede sig over en trøsteløst tilværelse og leve i fejhed for at opnå et trygt liv.",
+    "text": "Hellere nyde en smuk have og være parat til at ofre den end at kede sig i en trøstesløs tilværelse og leve i fejhed for at opnå tryghed.",
     "coreMessage": "A beautiful life enjoyed with willingness to lose it is preferable to a bleak, cowardly existence organized around security.",
     "translations": {
-      "english": "Better to enjoy a beautiful garden and be prepared to sacrifice it than to be bored with a bleak existence and live in cowardice for the sake of a secure life."
+      "english": "Better to enjoy a beautiful garden and be prepared to sacrifice it than to be bored in a bleak existence and live in cowardice to attain security."
     }
   },
   {
@@ -2891,12 +2879,12 @@
     "id": "text-0284",
     "groupId": "grace-and-trust",
     "date": "2018-05-31T00:00:00.000Z",
-    "text": "Venskabelighed hjælper til at overkomme politiske uenigheder.",
-    "coreMessage": "Friendliness helps bridge political disagreements.",
+    "text": "Venlighed hjælper til at overkomme politiske uenigheder.",
+    "coreMessage": "Kindness helps bridge political disagreements.",
     "similarityClusterId": "grace-and-trust--cooperation-across-differences",
     "orderWithinCluster": 6,
     "translations": {
-      "english": "Friendliness helps people overcome political disagreements."
+      "english": "Kindness helps people overcome political disagreements."
     }
   },
   {
@@ -3051,12 +3039,10 @@
   },
   {
     "id": "text-0300",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "uncomfortable-truth",
     "date": "2018-03-31T00:00:00.000Z",
     "text": "Hellere en til tider ubehagelig opdragelse end at lære tingene på den  hårde måde.",
     "coreMessage": "Occasionally uncomfortable correction is preferable to learning through painful consequences.",
-    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
-    "orderWithinCluster": 1,
     "translations": {
       "english": "Better to receive uncomfortable correction at times than to learn things the hard way."
     }
@@ -3073,12 +3059,10 @@
   },
   {
     "id": "text-0302",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "mercy-and-justice",
     "date": "2018-03-31T00:00:00.000Z",
     "text": "Er man sin opgave voksen straffer man ikke unge mennesker for deres forseelser uden først at have set dem i øjnene og givet klar besked.",
     "coreMessage": "Responsible discipline requires addressing young people face-to-face and clearly explaining their wrongdoing before imposing punishment.",
-    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
-    "orderWithinCluster": 2,
     "translations": {
       "english": "A person who is equal to their responsibility does not punish young people for their misdeeds without first speaking to them face-to-face and giving them a clear explanation."
     }
@@ -3157,7 +3141,7 @@
   },
   {
     "id": "text-0310",
-    "groupId": "the-people-around-you",
+    "groupId": "husband-and-wife",
     "date": "2017-12-31T00:00:00.000Z",
     "text": "Når skønheden blegner, bliver tilbage den evige charme, som er evnen til at øve godhed.",
     "coreMessage": "The capacity to do good provides an enduring charm that remains when physical beauty fades.",
@@ -3259,10 +3243,10 @@
     "id": "text-0320",
     "groupId": "understanding-spiritual-reality",
     "date": "2017-11-30T00:00:00.000Z",
-    "text": "Jo ældre man bliver, des mere finder man ud af, hvor lidt tingene forandrer sig tiden betyder. 30 år synes som en kort stund.",
-    "coreMessage": "Growing older reveals how little things change and makes even thirty years seem brief.",
+    "text": "Jo ældre man bliver, des mere indser man, hvor lidt tingene forandrer sig, og hvor lidt tiden betyder. 30 år synes som en kort stund.",
+    "coreMessage": "Growing older reveals how little things change and how little time matters, making even thirty years seem brief.",
     "translations": {
-      "english": "The older you get, the more you realize how little things change. Time takes on a different meaning; thirty years seems like a short time."
+      "english": "The older you get, the more you realize how little things change and how little time matters. Thirty years seems like a brief moment."
     }
   },
   {
@@ -3277,7 +3261,7 @@
   },
   {
     "id": "text-0322",
-    "groupId": "the-people-around-you",
+    "groupId": "dangerous-love",
     "date": "2017-09-30T00:00:00.000Z",
     "text": "Er man partner med en uforstandig person, \nville denne før eller siden være overladt til sin egen dømmekraft og beslutte ting, \nsom vil være dig til skade.",
     "coreMessage": "Partnering with an unwise person exposes you to harm when they inevitably have to make decisions independently.",
@@ -3535,7 +3519,7 @@
   },
   {
     "id": "text-0347",
-    "groupId": "knowledge-and-action",
+    "groupId": "understanding-before-acting",
     "date": "2017-05-31T00:00:00.000Z",
     "text": "Man må have gnist nok til a handle, men samtidig besindighed nok til at undgå de værste faldgruber i livet.",
     "coreMessage": "Combine the energy to act with enough composure to avoid life's most serious pitfalls.",
@@ -3760,7 +3744,7 @@
     "text": "Den, som tiltaler sin næste med samme nænsomme indstilling som var det hans eget dyrebare lille barn, nyder størst lydhørhed.",
     "coreMessage": "Addressing others with the tenderness you would show your own beloved child makes them most receptive.",
     "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
-    "orderWithinCluster": 4,
+    "orderWithinCluster": 2,
     "translations": {
       "english": "Those who address their neighbors with the same gentleness they would show their own precious little child are listened to most readily."
     }
@@ -3891,12 +3875,10 @@
   },
   {
     "id": "text-0382",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "mercy-and-justice",
     "date": "2017-02-28T00:00:00.000Z",
     "text": "Jeg har svært ved at fordømme andre, når jeg tænker på, hvor dum jeg selv har været. Ligesom jeg sætter pris på at have fået en blid behandling, vil jeg også give folk tid til at tage imod stille hentydninger.",
     "coreMessage": "Remembering one's own foolishness and the gentleness received encourages patience with others as they respond to subtle correction.",
-    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 2,
     "translations": {
       "english": "I find it hard to condemn others when I think of how foolish I have been myself. Just as I appreciate having been treated gently, I will give people time to take in quiet hints."
     }
@@ -3945,12 +3927,12 @@
   },
   {
     "id": "text-0387",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2017-01-31T00:00:00.000Z",
-    "text": "Man kan tabe livet i den næste verden ved at redde det i denne, og man kan vinde livet i den næste ved at tabe det i denne.",
+    "text": "Man kan vinde livet i den næste verden ved at tabe det i denne, og man kan tabe livet i den næste verden ved at redde det i denne.",
     "coreMessage": "Preserving life in this world can cost life in the next, while losing worldly life can secure life beyond it.",
     "translations": {
-      "english": "You can lose your life in the next world by saving it in this one, and you can gain life in the next by losing it in this one."
+      "english": "You can gain life in the next world by losing it in this one, and you can lose life in the next world by saving it in this one."
     }
   },
   {
@@ -4027,10 +4009,10 @@
     "id": "text-0395",
     "groupId": "prudence",
     "date": "2016-12-31T00:00:00.000Z",
-    "text": "Oprydning er for tåber. Den vise holder orden.",
+    "text": "Oprydning er for rodehoveder. Den vise holder orden.",
     "coreMessage": "Wisdom maintains order continuously instead of allowing disorder that later requires cleanup.",
     "translations": {
-      "english": "Cleaning up is for fools. The wise keep things in order."
+      "english": "Tidying up is for messy people. The wise keep things in order."
     }
   },
   {
@@ -4152,7 +4134,7 @@
     "text": "Den som taler alvorligt og fast til sit barn og hjælper sit barn til at forstå livets forhold, kendes for at være et sødt og klogt menneske.",
     "coreMessage": "Kind, wise parenting includes speaking seriously and firmly to help children understand life's realities.",
     "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
-    "orderWithinCluster": 3,
+    "orderWithinCluster": 1,
     "translations": {
       "english": "Someone who speaks seriously and firmly to their child and helps them understand the realities of life is known as a kind and wise person."
     }
@@ -4301,7 +4283,7 @@
   },
   {
     "id": "text-0422",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2016-11-30T00:00:00.000Z",
     "text": "Der gives ikke nogen belønning på jorden eller i himlen for det du har skrabet sammen til dig selv.",
     "coreMessage": "Accumulating possessions for yourself earns no reward either on earth or in Heaven.",
@@ -4331,7 +4313,7 @@
   },
   {
     "id": "text-0425",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2016-11-30T00:00:00.000Z",
     "text": "Den, som vil opnå en position med status, må være indstillet på en beskidt magtkamp.",
     "coreMessage": "Seeking a high-status position requires readiness for a dirty struggle over power.",
@@ -4453,7 +4435,7 @@
   },
   {
     "id": "text-0437",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "Vi skal alle miste livet på et tidspunkt. Det afgørende er ikke, hvornår vi skal dø, men hvordan.",
     "coreMessage": "Because death is inevitable, the manner of dying matters more than its timing.",
@@ -4463,7 +4445,7 @@
   },
   {
     "id": "text-0438",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "En død kan forekomme under kummerlige og grusomme forhold, men giver den mening kan den være til desto større ære. Blandt de mest glorværdige måder at dø på er de 10 apostles henrettelser foruden Herrens egen.",
     "coreMessage": "Meaning can give a cruel death exceptional honor, with the author presenting the executions of the Lord and ten apostles as supremely glorious examples.",
@@ -4755,7 +4737,7 @@
   },
   {
     "id": "text-0467",
-    "groupId": "knowledge-and-action",
+    "groupId": "understanding-before-acting",
     "date": "2016-06-30T00:00:00.000Z",
     "text": "En stor virksomhed kan være sen til at omstille sig og foretage forbedringer. Men når den først har udset sig et mål og har kørt sine ressourcer i stilling, så er ingen bedre til at gennemføre ændringer, som er baseret på de rette teknikker og praksisser og dermed gennemtænkte og holdbare.",
     "coreMessage": "Large companies may adapt slowly, but once goals and resources align, they excel at implementing well-designed, durable changes.",
@@ -4925,7 +4907,7 @@
   },
   {
     "id": "text-0484",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "folly-and-entertainment",
     "date": "2016-04-30T00:00:00.000Z",
     "text": "Den, som mangler viden kan ikke se nogen grund til at andre ikke skulle dele deres mest værdifulde viden, men ville aldrig gøre det selv.",
     "coreMessage": "People lacking knowledge may expect others to share valuable expertise freely while being unwilling to offer the same generosity themselves.",
@@ -5303,7 +5285,7 @@
   },
   {
     "id": "text-0521",
-    "groupId": "knowledge-and-action",
+    "groupId": "clear-and-concise-communication",
     "date": "2016-01-31T00:00:00.000Z",
     "text": "Hvem kan have tillid til at tvivlsomme ord kan føre til effektiv handling.",
     "coreMessage": "Questionable words provide little basis for trusting that effective action will follow.",
@@ -5365,12 +5347,12 @@
     "id": "text-0527",
     "groupId": "grace-and-trust",
     "date": "2016-01-31T00:00:00.000Z",
-    "text": "Der findes en god og en dårlig tolerance.",
-    "coreMessage": "Tolerance can be either beneficial or harmful; it is not inherently good.",
+    "text": "Der findes en god og en dårlig tolerance. Den gode bevarer skelnen mellem godt og ondt, men viser overbærenhed med menneskers svagheder. Den dårlige viser fejhed ved at undlade at tage stilling.",
+    "coreMessage": "Good tolerance preserves the distinction between good and evil while showing forbearance toward human weaknesses; bad tolerance shows cowardice by failing to take a stand.",
     "similarityClusterId": "grace-and-trust--cooperation-across-differences",
     "orderWithinCluster": 5,
     "translations": {
-      "english": "There is good tolerance and bad tolerance."
+      "english": "There is good tolerance and bad tolerance. The good kind maintains the distinction between good and evil, but shows forbearance toward people's weaknesses. The bad kind shows cowardice by failing to take a stand."
     }
   },
   {
@@ -5407,7 +5389,7 @@
   },
   {
     "id": "text-0531",
-    "groupId": "knowledge-and-action",
+    "groupId": "gods-and-mans-teachings",
     "date": "2015-12-31T00:00:00.000Z",
     "text": "En akademiker har det ikke let. Den akademiske tilgang kan let blive for kompleks og for forenklet på samme tid. Når hele den akademiske viden skal foldes ud og forholdes til en problemstilling begrænser den iagttageren fra at benytte andre synsvinkler. Vil man anvende sin viden i virkeligheden, må man først fralære sig alt, hvad man har lært. Ellers risikerer man aldrig at få overblikket tilbage, men i stedet blive ensidig og trist at lytte til. Der er ikke én problemstilling af menneskelig eller samfundsmæssig karakter, som den, der ikke har livsklogskab, kan forstå ret og påvirke udfaldet af tilfredsstillende.",
     "coreMessage": "The author argues that academic frameworks can obscure perspective and must be unlearned for real-world application, where practical wisdom is indispensable.",
@@ -5479,12 +5461,10 @@
   },
   {
     "id": "text-0538",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "mercy-and-justice",
     "date": "2015-11-30T00:00:00.000Z",
     "text": "Det er vanskeligt at sige om skældud eller skamros er mest nytteløst for et barn. Hvad børn har brug for er forståelse.",
     "coreMessage": "Children need understanding rather than either scolding or excessive praise, both of which the text regards as unhelpful.",
-    "similarityClusterId": "gentle-and-harsh-words--care-discipline-understanding",
-    "orderWithinCluster": 5,
     "translations": {
       "english": "It is hard to say whether scolding or shaming praise is more useless to a child. What children need is understanding."
     }
@@ -5683,12 +5663,10 @@
   },
   {
     "id": "text-0558",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "counsel-and-involvement-in-change",
     "date": "2015-09-30T00:00:00.000Z",
     "text": "Vent med at påtale en fejl hos en anden, indtil du ved om personen allerede selv har set fejlen og tager hånd om den.",
     "coreMessage": "Before pointing out another person's mistake, establish whether they have already recognized it and begun addressing it.",
-    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 1,
     "translations": {
       "english": "Wait to point out someone else’s mistake until you know whether they have already noticed it and are addressing it themselves."
     }
@@ -5717,7 +5695,7 @@
     "id": "text-0561",
     "groupId": "prudence",
     "date": "2015-08-31T00:00:00.000Z",
-    "text": "Det hører med til opdragelse at lære at holde orden, ikke spise for mange søde sager, passe på sine ting og spare på sine penge. Den, som har lært dette er nemmere at dele hus med.",
+    "text": "Det hører med til opdragelsen at lære at holde orden, ikke spise for mange søde sager, passe på sine ting og spare på sine penge. Den, der har lært dette, er nemmere at dele hus med.",
     "coreMessage": "Teaching tidiness, moderation in sweets, care for belongings, and saving money prepares children to become easier people to share a home with.",
     "translations": {
       "english": "Part of a good upbringing is learning to keep things tidy, avoid eating too many sweets, take care of your belongings, and save money. People who have learned these things are easier to share a home with."
@@ -5737,10 +5715,10 @@
     "id": "text-0563",
     "groupId": "prudence",
     "date": "2015-08-31T00:00:00.000Z",
-    "text": "Brug kun penge på det der er nødvendigt.",
-    "coreMessage": "Restrict spending to necessities.",
+    "text": "Brug kun penge på det der er vigtigt.",
+    "coreMessage": "Restrict spending to what is important.",
     "translations": {
-      "english": "Spend money only on what is necessary."
+      "english": "Spend money only on what is important."
     }
   },
   {
@@ -5760,7 +5738,7 @@
     "text": "Den, som straks giver ondt af sig, når han ikke får sin vilje med andre mennesker, opnår intet. Den, som gør opmærksom på sin opfattelse og søger at forlige synspunkter, får imødekommet sine ønsker.",
     "coreMessage": "Explaining your perspective and reconciling differences achieves more than immediately reacting angrily when others resist your wishes.",
     "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
-    "orderWithinCluster": 5,
+    "orderWithinCluster": 3,
     "translations": {
       "english": "Those who immediately take offense when they cannot get their way with others achieve nothing. Those who explain their point of view and seek to reconcile differences are more likely to get what they want."
     }
@@ -5812,7 +5790,7 @@
     "text": "Vær opmærksom på, om du i en samtale er på vej ind i en konflikt. \nEr du det, så hold inde og skift fokus hen på dette, \nda konflikten ellers kan blive større end stridspunktet i sig selv.",
     "coreMessage": "When conversation begins turning into conflict, pause and address that development before the dispute grows beyond the original issue.",
     "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
-    "orderWithinCluster": 4,
+    "orderWithinCluster": 2,
     "translations": {
       "english": "Pay attention to whether a conversation is heading toward conflict. If it is, pause and shift the focus, so the conflict does not grow larger than the issue itself."
     }
@@ -5839,12 +5817,12 @@
   },
   {
     "id": "text-0573",
-    "groupId": "trusting-god-through-uncertainty",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2015-07-31T00:00:00.000Z",
-    "text": "Man kan tabe i denne verden, men vinde i Guds rige. Man kan være fattig, men have en skat i himlen. For Gud er alting muligt. Han ophøjer hvem han vil.",
-    "coreMessage": "Worldly poverty or defeat need not prevent heavenly treasure or victory, since God can elevate whomever he chooses.",
+    "text": "Man kan være fattig på jorden, men have en skat i himlen. Man kan tabe i denne verden, men vinde i Guds rige.",
+    "coreMessage": "Earthly poverty or worldly defeat need not prevent heavenly treasure or victory in God's kingdom.",
     "translations": {
-      "english": "You can lose in this world but win in God’s kingdom. You can be poor yet have treasure in Heaven. For all things are possible with God. He exalts whomever he wishes."
+      "english": "You can be poor on earth yet have treasure in Heaven. You can lose in this world but win in God’s kingdom."
     }
   },
   {
@@ -6027,7 +6005,7 @@
   },
   {
     "id": "text-0591",
-    "groupId": "the-people-around-you",
+    "groupId": "gods-recognition-or-mans",
     "date": "2015-06-30T00:00:00.000Z",
     "text": "Hellere skulle minde sig om at overholde regler end at lade regler, skabt af mennesker, være styrende for sit liv.",
     "coreMessage": "Consciously remembering to observe rules is preferable to allowing human-made rules to govern your life.",
@@ -6169,12 +6147,10 @@
   },
   {
     "id": "text-0605",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "warmth-and-coldness",
     "date": "2015-04-30T00:00:00.000Z",
     "text": "Det er forfærdelig frugtesløst at have en ukærlig eller aggressiv indgangsvinkel til andre mennesker.",
     "coreMessage": "Approaching others with aggression or a lack of love is profoundly unproductive.",
-    "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
-    "orderWithinCluster": 3,
     "translations": {
       "english": "It is terribly fruitless to approach other people with unkindness or aggression."
     }
@@ -6223,7 +6199,7 @@
   },
   {
     "id": "text-0610",
-    "groupId": "the-journey-of-our-life",
+    "groupId": "heaven-or-hell",
     "date": "2015-04-30T00:00:00.000Z",
     "text": "Det er ret simpelt. Du er fuldkommen magtesløs, når din sidste tid kommer. Som en, der intet har, og som mangler alt. Åbnede man sit hjerte for Jesus og var kærlig mod sin næste, så kommer man i sikkerhed. Så har man velbehag hos Gud. Gjorde man det ikke, så får man at føle, hvad det vil sige. Det, man ikke forstod, kommer man til at forstå fuldt ud. Den smerte, man overlod andre til, får man at mærke på sin egen krop. Det man trænger til, skal man ikke få. Det, man beder om, skal ikke blive hørt. Der, hvor man håber at blive modtaget med kærlighed, får man ikke adgang. Der vil være som en ørkesløs evighed til erkendelse. På dette sted  der være jammer og gråd og fortrydelse, indtil alle de troløse til sidst skal kastes i den evige ild.",
     "coreMessage": "At death, love for Jesus and one's neighbor brings safety, while faithlessness brings abandonment, firsthand knowledge of others' suffering, remorse, and eventual eternal fire.",
@@ -6260,7 +6236,7 @@
     "text": "It is time to stop trying to look like everyone else and stop trying to become materially more successful than them. Start being original. Would it not not be refreshing to see an individual whose ultimate goal is not to beat his peers and subordinates in collecting wealth. Would you not love an individual who actually believes in something. I would. That would be very interesting. The love of money has been seen so much and it is a dead end. Nothing interesting there. Move on. I believe the moment you do move on and try to find another meaning in life, that is when you discover love. And it is a more fulfilling meaning. It can make you genuinely happy. Like if someone smiles at you for no material reason. That is joyful. Makes you feel safe and an integral part of of society, encouraged to do your thing and go through the day with a lifted spirit. And if you don't already dismiss the kind of flirting smile from someone who thinks you make a lot, powerful and all (men and women alike), start doing it. Question what people see in you. And accept nothing but interest devoid of material striving and looking up. Don't glorify something that is really not glorious. Be real. Don't prolonge the life of a lie. If money made you lonely, don't try to fix it by being materially attractive to other people. You Are admittedly, guaranteed success in making acquaintances, but it is fake. We are on our way, and I look forward to the day when it is no longer possible to deceive people with money and there is little to be gained from piling cash because everyone is smart enough to see right through you. Stop dreaming about your own castle and start sharing love (and money for that matter with those you love).",
     "coreMessage": "Abandon competitive wealth-seeking and materially motivated admiration in favor of authentic convictions, genuine love, and sharing with loved ones.",
     "translations": {
-      "english": "It is time to stop trying to look like everyone else and stop trying to become materially more successful than them. Start being original. Would it not not be refreshing to see an individual whose ultimate goal is not to beat his peers and subordinates in collecting wealth. Would you not love an individual who actually believes in something. I would. That would be very interesting. The love of money has been seen so much and it is a dead end. Nothing interesting there. Move on. I believe the moment you do move on and try to find another meaning in life, that is when you discover love. And it is a more fulfilling meaning. It can make you genuinely happy. Like if someone smiles at you for no material reason. That is joyful. Makes you feel safe and an integral part of of society, encouraged to do your thing and go through the day with a lifted spirit. And if you don't already dismiss the kind of flirting smile from someone who thinks you make a lot, powerful and all (men and women alike), start doing it. Question what people see in you. And accept nothing but interest devoid of material striving and looking up. Don't glorify something that is really not glorious. Be real. Don't prolonge the life of a lie. If money made you lonely, don't try to fix it by being materially attractive to other people. You Are admittedly, guaranteed success in making acquaintances, but it is fake. We are on our way, and I look forward to the day when it is no longer possible to deceive people with money and there is little to be gained from piling cash because everyone is smart enough to see right through you. Stop dreaming about your own castle and start sharing love (and money for that matter with those you love)."
+      "danish": "Det er på tide at holde op med at prøve at ligne alle andre og forsøge at få større materiel succes end dem. Begynd at være dig selv. Ville det ikke være forfriskende at se et menneske, hvis højeste mål ikke er at overgå sine ligemænd og underordnede i at samle rigdom? Ville du ikke holde af et menneske, som faktisk tror på noget? Det ville jeg. Det ville være meget interessant. Kærligheden til penge har vi set så meget til, og den fører ingen vegne. Der er intet interessant i den. Kom videre. Jeg tror, at det øjeblik, hvor du kommer videre og prøver at finde en anden mening med livet, er det øjeblik, hvor du opdager kærligheden. Og den giver en mere tilfredsstillende mening. Den kan gøre dig oprigtigt glad. Som når nogen smiler til dig uden nogen materiel bagtanke. Det er glædeligt. Det får dig til at føle dig tryg og som en naturlig del af fællesskabet, opmuntret til at gøre dit og gå gennem dagen med løftet sind. Og hvis du ikke allerede afviser den slags flirtende smil fra nogen, der tror, at du tjener meget og er magtfuld og alt det der, så begynd på det. Det gælder både mænd og kvinder. Spørg dig selv, hvad folk ser i dig. Og accepter kun interesse uden materielle ambitioner og uden at blive sat op på en piedestal. Gør ikke noget til noget stort, som i virkeligheden ikke er det. Vær ægte. Forlæng ikke en løgns levetid. Hvis penge har gjort dig ensom, så prøv ikke at løse det ved at gøre dig materielt attraktiv for andre. Du er ganske vist sikker på at kunne stifte bekendtskaber på den måde, men det er falsk. Vi er på vej, og jeg glæder mig til den dag, hvor man ikke længere kan narre folk med penge, og hvor der ikke er meget at vinde ved at skrabe penge sammen, fordi alle er kloge nok til at gennemskue dig. Hold op med at drømme om dit eget slot, og begynd at dele kærlighed med dem, du elsker - og for den sags skyld også penge."
     }
   },
   {
@@ -6270,27 +6246,17 @@
     "text": "I believe the reason many people find it hard to make the first steps in changing is that they Are afraid that noone will like them. Well, I do and so do many others. Money may be like an ever returning fashion, but clearly there are many who can see beyond that. Our hope lies with them.",
     "coreMessage": "Fear of rejection may obstruct personal change, but people who value more than money offer acceptance and hope.",
     "translations": {
-      "english": "I believe the reason many people find it hard to make the first steps in changing is that they Are afraid that noone will like them. Well, I do and so do many others. Money may be like an ever returning fashion, but clearly there are many who can see beyond that. Our hope lies with them."
-    }
-  },
-  {
-    "id": "text-0616",
-    "groupId": "the-strength-of-love-or-weapons",
-    "date": "2015-03-31T00:00:00.000Z",
-    "text": "Jesus absolutely put up the best fight the world has ever seen against greed an injustice. The means he used are the most interesting. He did not set up an intimidating force of arms. He did it throug resitance to temptation, obedience (to God), passionate love for mankind, and sacrifice. Think about these values for a moment. Thinking about what he had to go through completely humbles me. And it was so powerful that noone ever has to go through the same again. He obviously changed the world (and still in progress). He did what had to be done. All we have to do is make our small contribution.",
-    "coreMessage": "Jesus transformed the struggle against greed and injustice through obedience, resisted temptation, love, and unique sacrifice rather than weapons, leaving us smaller contributions to make.",
-    "translations": {
-      "english": "Jesus absolutely put up the best fight the world has ever seen against greed an injustice. The means he used are the most interesting. He did not set up an intimidating force of arms. He did it throug resitance to temptation, obedience (to God), passionate love for mankind, and sacrifice. Think about these values for a moment. Thinking about what he had to go through completely humbles me. And it was so powerful that noone ever has to go through the same again. He obviously changed the world (and still in progress). He did what had to be done. All we have to do is make our small contribution."
+      "danish": "Jeg tror, at grunden til, at mange har svært ved at tage de første skridt mod forandring, er, at de er bange for, at ingen vil kunne lide dem. Men det kan jeg, og det kan mange andre også. Penge er måske som en mode, der bliver ved med at vende tilbage, men der er tydeligvis mange, som kan se ud over det. Vores håb ligger hos dem."
     }
   },
   {
     "id": "text-0617",
     "groupId": "understanding-spiritual-reality",
     "date": "2015-03-31T00:00:00.000Z",
-    "text": "God is the only source of real magic, but of course He is magic.",
+    "text": "God is the only source of real magic. He Himself is magic.",
     "coreMessage": "God is portrayed as both the sole source and the embodiment of real magic.",
     "translations": {
-      "english": "God is the only source of real magic, but of course He is magic."
+      "danish": "Gud er den eneste kilde til ægte magi. Han er selv magi."
     }
   },
   {
@@ -6300,7 +6266,7 @@
     "text": "Remember to feel small no matter how big you are. That is when you are most powerful.",
     "coreMessage": "Retaining a sense of smallness despite your stature is the source of your greatest power.",
     "translations": {
-      "english": "Remember to feel small no matter how big you are. That is when you are most powerful."
+      "danish": "Husk at føle dig lille, uanset hvor stor du er. Det er dér, du er stærkest."
     }
   },
   {
@@ -6435,7 +6401,7 @@
   },
   {
     "id": "text-0632",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "understanding-before-acting",
     "date": "2015-01-31T00:00:00.000Z",
     "text": "En mand kan kun håbe, at han ikke når at ødelægge for meget for sig selv og smide for meget af sit liv ud, inden han møder Gud.",
     "coreMessage": "The speaker hopes a man encounters God before wasting too much life or causing too much damage to himself.",
@@ -6572,7 +6538,7 @@
     "text": "Indgå ikke i en uværdig strid. Lad dig ikke provokere, så du spilder din tid. Vælg dine kampe.",
     "coreMessage": "Choose your battles rather than wasting time on undignified quarrels provoked by others.",
     "similarityClusterId": "gentle-and-harsh-words--conflict-and-deescalation",
-    "orderWithinCluster": 2,
+    "orderWithinCluster": 1,
     "translations": {
       "english": "Do not get into an undignified quarrel. Do not let yourself be provoked into wasting your time. Choose your battles."
     }
@@ -6772,16 +6738,6 @@
     }
   },
   {
-    "id": "text-0665",
-    "groupId": "sincerity-of-speech",
-    "date": "2014-09-30T00:00:00.000Z",
-    "text": "Overvej, hvordan du skal udlægge et budskab, for at modtageren vil reagere, sådan som du ønsker, inden du taler.",
-    "coreMessage": "Before speaking, consider how to frame your message to elicit the response you intend.",
-    "translations": {
-      "english": "Before you speak, consider how to present a message so that the recipient will react the way you want."
-    }
-  },
-  {
     "id": "text-0666",
     "groupId": "grace-and-trust",
     "date": "2014-09-30T00:00:00.000Z",
@@ -6815,10 +6771,10 @@
     "id": "text-0669",
     "groupId": "gods-ways-and-unexpected-meaning",
     "date": "2014-09-30T00:00:00.000Z",
-    "text": "Bedøm ikke om hændelser giver mening ud fra, om de tifører dig, hvad du begærer. Søg meningen i alt, hvad hændelserne berører.",
+    "text": "Bedøm ikke, om hændelser giver mening, ud fra, om de tilfører dig det, du begærer, men ud fra alt det, de berører.",
     "coreMessage": "Seek meaning across everything an event affects rather than judging it only by whether it fulfills your desires.",
     "translations": {
-      "english": "Do not judge whether events make sense by whether they give you what you desire. Look for meaning in everything the events touch."
+      "english": "Judge whether events make sense not by whether they give you what you desire, but by everything they affect."
     }
   },
   {
@@ -6873,7 +6829,7 @@
   },
   {
     "id": "text-0675",
-    "groupId": "flesh-or-spirit",
+    "groupId": "the-power-of-thought",
     "date": "2014-09-30T00:00:00.000Z",
     "text": "Vil du yde dit bedste, så tænk ikke over hvad det er, du føler, men over, hvordan du føler. Din sindstilstand skal føles rolig og fattet, for at du kan udtrykke dig klart.",
     "coreMessage": "To perform and communicate clearly, attend to whether your mental state is calm and composed rather than focusing on the content of your feelings.",
@@ -6923,7 +6879,7 @@
   },
   {
     "id": "text-0680",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2013-12-31T00:00:00.000Z",
     "text": "Det folk, som værdsætter og støtter sin konge, er ikke klogt og ansvarligt nok til at undvære denne. Det er det folk, som ringeagter sin konge, heller ikke.",
     "coreMessage": "The author argues that neither a people who support their king nor those who despise him possess enough wisdom and responsibility to dispense with him.",
@@ -6933,7 +6889,7 @@
   },
   {
     "id": "text-0681",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "leadership-and-humility",
     "date": "2013-12-31T00:00:00.000Z",
     "text": "En stærk leder giver svage medarbejdere.\nEn svag leder giver stærke medarbejdere.\nEn leder, som motiverer sine medarbejdere, udnytter deres styrke.",
     "coreMessage": "The text contrasts controlling strength that weakens employees with weakness that strengthens them, favoring motivating leadership that draws on employees' own strengths.",
@@ -6973,12 +6929,10 @@
   },
   {
     "id": "text-0685",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "appearance-and-reputation",
     "date": "2013-12-31T00:00:00.000Z",
     "text": "I et samfund eller i en gruppe mennesker kan der være en indestængt vrede, som gældende magtforhold ikke tillader kommer til udtryk. Giver man nogen anledning til at tage anstød af ens adfærd, kan man blive mål for aggressioner fra steder, man ikke havde ventet.",
     "coreMessage": "Where power suppresses collective anger, conduct that causes offense can make you the target of aggression from unexpected people.",
-    "similarityClusterId": "gentle-and-harsh-words--power-and-context",
-    "orderWithinCluster": 4,
     "translations": {
       "english": "In a society or group, anger may be pent up because the existing power relations do not allow it to be expressed. If your behavior gives someone cause for offense, you may become a target for aggression from unexpected quarters."
     }
@@ -7347,7 +7301,7 @@
   },
   {
     "id": "text-0722",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "leadership-and-humility",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "En svag leder viger tilbage fra at implementere de rigtige beslutninger i sin stræben efter at behage sine medarbejdere.",
     "coreMessage": "Weak leaders sacrifice implementation of correct decisions in order to please their employees.",
@@ -7562,7 +7516,7 @@
     "text": "Konfrontation er ikke motiverende.",
     "coreMessage": "Confrontation does not motivate people.",
     "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 3,
+    "orderWithinCluster": 1,
     "translations": {
       "english": "Confrontation is not motivating."
     }
@@ -7641,12 +7595,10 @@
   },
   {
     "id": "text-0751",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "counsel-and-involvement-in-change",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Undgå konfrontration ved at holde igen med de rigtige svar, og giv personen en chance for at gøre erkendelsen.",
     "coreMessage": "Avoid confrontation by withholding ready-made answers and allowing others to reach the realization themselves.",
-    "similarityClusterId": "gentle-and-harsh-words--timing-and-readiness",
-    "orderWithinCluster": 4,
     "translations": {
       "english": "Avoid confrontation by holding back the right answers, and give the person a chance to come to the realization themselves."
     }
@@ -7673,7 +7625,7 @@
   },
   {
     "id": "text-0754",
-    "groupId": "suitable-burdens-and-capacity",
+    "groupId": "knowledge-and-action",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Værdier alene nytter ikke med mindre folk har forudsætninger for at forstå hvilken konkret adfærd der skal til for at efterleve dem i praksis.",
     "coreMessage": "Values have little practical effect unless people can understand the specific actions required to live by them.",
@@ -7897,7 +7849,7 @@
   },
   {
     "id": "text-0776",
-    "groupId": "the-power-of-thought",
+    "groupId": "understanding-before-acting",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Man kan somme tider komme længere med en opgave ved at holde tænkepause. Løsninger som er gennemtænkte lader sig hurtigere udføre og giver færre fejltrin.",
     "coreMessage": "Pausing to think can accelerate progress because well-considered solutions execute faster and produce fewer mistakes.",
@@ -8440,7 +8392,7 @@
     "text": "The best moments are often the poorest ones,\nthe moments when you manage\nto keep your joy in life\ndespite difficult circumstances.\n\nYou carry on,\nand though you are nearly exhausted,\nyou still find enough strength\nto notice the beauty around you.\n\nLooking back and seeing\nthat everything turned out well,\nyou realize there was a path through it all,\neven when it seemed narrow,\nand you are grateful that you trusted it,\nfinding along the way\nthose moments\nof spiritual nourishment.\n\n(Ester and Benjamin, many years ago)",
     "coreMessage": "Maintaining joy and noticing beauty amid exhausting hardship can provide spiritual nourishment, with hindsight revealing a trustworthy path through seemingly narrow circumstances.",
     "translations": {
-      "danish": "De bedste øjeblikke er ofte dem, hvor du har mindst,\nde øjeblikke, hvor det lykkes dig\nat bevare glæden ved livet\ntrods vanskelige omstændigheder.\n\nDu fortsætter,\nog selv om du næsten er udmattet,\nfinder du stadig styrke nok\ntil at lægge mærke til skønheden omkring dig.\n\nNår du ser tilbage og opdager,\nat alt endte godt,\nindser du, at der var en vej gennem det hele,\nselv når den syntes smal,\nog du er taknemmelig for, at du stolede på den.\nUndervejs fandt du\ndisse øjeblikke\naf åndelig næring.\n\n(Ester og Benjamin, for mange år siden)"
+      "danish": "De bedste øjeblikke er ofte dem, hvor du har mindst,\nde øjeblikke, hvor det lykkes dig\nat bevare glæden ved livet\ntrods vanskelige omstændigheder.\n\nDu fortsætter,\nog selv om du næsten er udmattet,\nfinder du stadig styrke nok\ntil at lægge mærke til skønheden omkring dig.\n\nNår du ser tilbage og opdager,\nat alt endte godt,\nindser du, at der var en vej gennem det hele,\nselv når den syntes smal,\nog du er taknemmelig for, at du stolede på den\n og undervejs fandt disse øjeblikke\naf åndelig næring.\n\n(Ester og Benjamin, for mange år siden)"
     }
   },
   {
@@ -8507,10 +8459,10 @@
     "id": "text-0836",
     "groupId": "gods-ways-and-unexpected-meaning",
     "date": "2026-09-16T10:08:17.000Z",
-    "text": "I had a dream last night. I drove my Tesla down a dead‑end alley, and it was torn apart. The place felt frightening. When I finally got out, I ended up roller‑skating away while people judged me for my mediocre skills.\n\nPower and control are just a shell. Who remains when the shell is gone?\n\nI interpret the dream like this: pay more attention and sharpen up! 😅\n\nBy the way, I’ve seen time and time again that whatever plateau you reach, the inner road ahead is always longer than you expect.",
-    "coreMessage": "A dream of losing material control prompts the speaker to question identity beneath power, sharpen attention, and recognize continuing inner development beyond each achievement.",
+    "text": "I had a dream last night. I drove my Tesla down a dead‑end alley, and it was torn apart. The place felt frightening. When I finally got out, I ended up roller‑skating away while people judged me for my mediocre skills.\n\nPower and control are just a shell. Who remains when the shell is gone?\n\nBefore God, we are all small. Whatever level we have reached in life, the inner road ahead is often longer than we think.",
+    "coreMessage": "Power and control are only a shell; before God, everyone is small, and further inner growth often extends beyond what their achievements lead them to expect.",
     "translations": {
-      "danish": "Jeg havde en drøm i nat. Jeg kørte min Tesla ned ad en blindgyde, og den blev smadret. Stedet føltes skræmmende. Da jeg endelig kom ud, endte jeg med at rulleskøjte væk, mens folk dømte mig for mine middelmådige evner.\n\nMagt og kontrol er blot en skal. Hvem er tilbage, når skallen er væk?\n\nJeg tolker drømmen sådan: Vær mere opmærksom, og stram op! 😅\n\nFor resten har jeg gang på gang set, at uanset hvilket plateau du når, er den indre vej videre altid længere, end du tror."
+      "danish": "Jeg havde en drøm i nat. Jeg kørte min Tesla ned ad en blindgyde, og den blev smadret. Stedet føltes skræmmende. Da jeg endelig kom ud, endte jeg med at rulleskøjte væk, mens folk dømte mig for mine middelmådige evner.\n\nMagt og kontrol er blot en skal. Hvem er tilbage, når skallen er væk?\n\nFor Gud er vi alle små. Uanset hvilket niveau vi har nået i livet, er den indre vej videre ofte længere, end vi tror."
     }
   },
   {
@@ -8595,7 +8547,7 @@
   },
   {
     "id": "text-0845",
-    "groupId": "trusting-god-through-uncertainty",
+    "groupId": "understanding-spiritual-reality",
     "date": "2026-06-22T08:23:49.000Z",
     "text": "An intuitive truth is like\nthe crown of a tree:\ncomplex, impossible to untangle,\nand beyond full description\nwhen it’s out of sight.\nWe simply know it is there,\nswaying in the wind.",
     "coreMessage": "Intuitive truth can be known as present even when its complexity resists complete description or analysis.",
@@ -8715,7 +8667,7 @@
   },
   {
     "id": "text-0857",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2026-04-10T14:21:52.000Z",
     "text": "Don’t be impressed or intimidated\nby a domineering person.\nAnyone, big or small, will act domineering\nwhen they’re under a false sense of security.",
     "coreMessage": "Do not feel impressed or intimidated by domineering behavior, which the text attributes to a false sense of security rather than genuine stature.",
@@ -8745,7 +8697,7 @@
   },
   {
     "id": "text-0860",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2026-04-08T14:18:54.000Z",
     "text": "In this life you can borrow, steal, harm,\nor abuse what belongs to God,\nand it may secure you plenty of resources.\nBut every wound you lay upon His creation\nis a wound laid upon Him.\nAnd when this life ends,\ndon’t expect to be counted among His own.",
     "coreMessage": "Exploiting God's creation may bring earthly resources, but harming it wounds God and leaves no basis to expect acceptance among His own after death.",
@@ -8855,7 +8807,7 @@
   },
   {
     "id": "text-0871",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2026-03-09T13:04:13.000Z",
     "text": "I used to seek relationships\nand things that would last,\nbelieving I could build an ever-better future.\nBut I found that few\nof the things I held onto would last,\ndespite my efforts.\n\nNow I understand I was mistaken,\nand that such striving only leads\nto increasingly high costs\nof maintenance, attention, and worry.\n\nYet my instinct was never wrong.\nThe change of perspective\nthat had to be made\nwas realizing that we are not building for this life,\nbut for the next.\nEverything we build here\nwill be lost and should only serve\nto keep us productive and on track\nin creating real and lasting value.\n\nSo now I only own\nessential things that help me —\nmany of which are of high quality —\nbut it's a simpler way of life.\n\nAnd I know now\nthat many people cannot be saved\nor will not walk beside me forever.\nMany of our paths may separate\nin the turbulence of life.\nI only hope to leave an impression\nthat encourages their journey as well.\nAnd for a few of them,\nI still feel a responsibility\nto make it together\nto that blessed place.",
     "coreMessage": "Recognizing that earthly possessions and relationships cannot all endure, the speaker embraces essential living and helping others while building lasting value for the next life.",
@@ -8955,7 +8907,7 @@
   },
   {
     "id": "text-0881",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "stubbornness-and-condemnation",
     "date": "2026-02-07T00:31:56.000Z",
     "text": "You would think that sins\nare the main damning barrier\nkeeping people out of heaven.\nBut they aren’t -\nwe have all committed sins.\nIt is the denial and refusal\nto acknowledge those sins\nthat cause people to lock themselves\nout of God’s grace.\nWe were never expected\nto be flawless,\nbut there was always the hope\nthat we would grow past our failings,\nrelease the past,\nstop being defensive,\nand look at ourselves\nfrom a fresh perspective.",
     "coreMessage": "Refusing to acknowledge sin, rather than imperfect conduct itself, shuts people out of God's grace; growth requires honesty, openness, and relinquishing defensiveness.",
@@ -8970,7 +8922,7 @@
     "text": "Be careful whom you allow past your boundaries. They may bring themselves to your level by compromising you.",
     "coreMessage": "Guard your boundaries because people admitted into your life may compromise you to bring you down to their level.",
     "translations": {
-      "danish": "Vær forsigtig med, hvem du lukker ind over dine grænser. De kan trække dig ned på deres niveau ved at få dig til at gå på kompromis."
+      "danish": "Vær forsigtig med, hvem du lader komme tæt på dig. De kan trække dig ned på deres niveau ved at kompromittere dig."
     }
   },
   {
@@ -9125,7 +9077,7 @@
   },
   {
     "id": "text-0898",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2025-12-01T20:50:38.000Z",
     "text": "Don’t tell us of reality,\nof earthly life and human nature.\nWe seek the dreams\nthat glimpse the divine.\nWe have acquired a taste\nfor Heaven’s life.\nNo truth on earth can take us\nwhere we long to go.\nOur home is not here,\nbut where our spirits\nlove to dwell.",
     "coreMessage": "Longing for divine life makes heavenly dreams, rather than earthly realism, the speaker's spiritual home and destination.",
@@ -9185,7 +9137,7 @@
   },
   {
     "id": "text-0904",
-    "groupId": "gods-ways-and-unexpected-meaning",
+    "groupId": "knowledge-and-action",
     "date": "2025-11-15T18:35:15.000Z",
     "text": "It is sometimes better\nto jump into things\nbecause it feels right,\nrather than having a complete plan.\n\nThe excitement of the unknown\nhelps get a job done\nthat might otherwise seem\ntoo overwhelming.",
     "coreMessage": "Sometimes acting on a strong feeling before forming a complete plan lets the excitement of uncertainty carry you through otherwise overwhelming work.",
@@ -9275,7 +9227,7 @@
   },
   {
     "id": "text-0913",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2025-10-25T19:47:51.000Z",
     "text": "It is okay to love something in this world - in fact, your presence may even grow stronger - when you are ready at any moment to say goodbye to it for the sake of a higher purpose.",
     "coreMessage": "Loving something in this world can deepen your presence when you remain ready to let it go at any moment for a higher purpose.",
@@ -9295,7 +9247,7 @@
   },
   {
     "id": "text-0915",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2025-10-25T19:25:10.000Z",
     "text": "What we are really doing  \nin this life  \nis building a treasure  \nto enjoy in the next.  \nIf not, all good things  \ncome to a stop with death -  \nand that will be the last  \nwe see of them.  \n\nHow we build that treasure  \nis the pertinent question -  \none we should ponder  \nin our everyday choices.  \n\nThough our own needs and wants  \nmay seem like life’s main necessities,  \nbuilding that higher treasure  \nis the real necessity.  \n\nOne day we’ll look back  \non the craziness and pitfalls  \nof this life with a smile,  \nknowing it didn’t get the best of us.",
     "coreMessage": "Daily choices should build treasure for the next life, the true necessity that preserves good beyond death rather than ending with earthly desires.",
@@ -9335,7 +9287,7 @@
   },
   {
     "id": "text-0919",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "a-pure-heart",
     "date": "2025-10-18T14:15:14.000Z",
     "text": "While we’re busy\nelevating ourselves\nand chasing life’s treasures,\nthe greatest dream\nis to return to innocence -\na return that only One\ncan lead us to.",
     "coreMessage": "Beyond self-advancement and worldly treasures lies the deeper longing to regain innocence, a return only the One can guide.",
@@ -9507,7 +9459,7 @@
   },
   {
     "id": "text-0936",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "the-strength-of-love-or-weapons",
     "date": "2025-09-20T08:33:26.000Z",
     "text": "If you win the spiritual battle,\nno physical battle will be necessary.\nThere will be no casualties -\nonly the gaining or losing of souls.\n\nFighting on the side of good\ndoes not harm anyone.\nYet the outcome of a spiritual fight\nis far more significant\nthan that of a physical one -\nfor better or worse,\nfor eternal life or damnation.\n\nFor the believer, victory is not survival,\nbut faithfulness: doing what is right\nto be united with God\nbefore the great Day of Judgment,\nwhen the spiritual war becomes physical,\nand God's angels bring it to an end.",
     "coreMessage": "Spiritual victory makes physical conflict unnecessary; faithfulness rather than survival secures union with God and eternal life before angels end the conflict at Judgment.",
@@ -9527,7 +9479,7 @@
   },
   {
     "id": "text-0938",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2025-09-14T21:14:37.000Z",
     "text": "Security is knowing you can't lose -\nnot because you control the world,\nbut because every scenario\nholds a win designed for you.\nYour good work is not in vain.\nDon't give up!\nGod will reward it -\nwhichever way it goes.",
     "coreMessage": "True security comes from trusting that God will reward good work through any outcome, not from controlling circumstances; therefore, keep going.",
@@ -9614,7 +9566,7 @@
     "text": "When you see a man with a paradise,\nthere's often a personal tragedy behind it,\nwhich it is designed to outweigh.\nThat kind of purity and quality\nmakes it an attractive grab\none would be wise not to pass up\nif given the opportunity.",
     "coreMessage": "A man's personal paradise often compensates for tragedy, and its purity and quality make it an opportunity worth seizing if offered.",
     "translations": {
-      "danish": "Når du ser en mand, der har et paradis,\nligger der ofte en personlig tragedie bag,\nsom paradiset skal opveje.\nDen slags renhed og kvalitet\ngør ham til et godt parti,\nsom man ville være klog ikke at lade gå fra sig,\nhvis muligheden bød sig."
+      "danish": "Når du ser en mand, der har et paradis,\nligger der ofte en personlig tragedie bag,\nsom paradiset skal opveje.\nDen slags renhed og kvalitet\ngør dets besiddelse til et eftertragtet gode,\nsom man gør klogt i ikke at lade gå fra sig,\nhvis muligheden byder sig."
     }
   },
   {
@@ -9681,20 +9633,20 @@
     "id": "text-0953",
     "groupId": "understanding-spiritual-reality",
     "date": "2025-08-10T21:52:33.000Z",
-    "text": "God was not created,\nis unchanged by time,\nand is not defined\nrelative to anything else. \nWhen asked, He says, “I am who I am.” \nAny explanation using time and place\nwould falter,\nas He is the source of everything -\nnot a part of the universe,\nbut the essence behind it.\nHe lacks nothing and has no dependencies.\nAll existence, on the other hand,\nis only a partial reflection of His fullness.\n\nHe often appears nowhere to the human eye,\nand everywhere at once,\ninvisible, yet always at work.\nQuiet, yet decisive in all things.\n\nHe, who created form, matter, sequence, rhythm,\nand set time in motion,\nis therefore the trustworthy one\nwho can fill us in times of need,\nlend us grace\nwhen we need someone to turn to,\nand draw us from time\ninto eternal life\nand a greater reality.",
-    "coreMessage": "God's uncreated, timeless, self-sufficient nature as the source of all existence makes Him trustworthy for grace, help, and passage into eternal life.",
+    "text": "God was not created,\nis unchanged by time,\nand is not defined\nrelative to anything else. \nWhen asked, He says, “I am who I am.” \nAny explanation using time and place\nwould falter,\nas He is the source of everything -\nnot a part of the universe,\nbut the essence behind it.\nHe lacks nothing and has no dependencies.\nAll existence, on the other hand,\nis only a partial reflection of His fullness.\n\nHe often appears nowhere to the human eye,\nand everywhere at once,\ninvisible, yet always at work.\nQuiet, yet decisive in all things.\n\nHe who created form, matter, sequence, and rhythm\nand set time in motion\nis also the one we can retreat to,\nwho can fill us and grant us grace\nwhen we need someone to turn to,\nand who can lead us out of time\nand into a greater reality,\neternal life.",
+    "coreMessage": "God is the uncreated, timeless, self-sufficient source of all existence, to whom we can retreat for fullness and grace and who can lead us beyond time into eternal life and a greater reality.",
     "translations": {
-      "danish": "Gud blev ikke skabt,\npåvirkes ikke af tiden\nog defineres ikke i forhold til noget andet.\nNår Han bliver spurgt, siger Han: \"Jeg er den, jeg er.\"\nEnhver forklaring med udgangspunkt i tid og sted\nville komme til kort,\nfor Han er kilden til alting -\nikke en del af universet,\nmen dets inderste væsen.\nHan mangler intet og er ikke afhængig af noget.\nAlt andet, der eksisterer,\ner kun en delvis afspejling af Hans fylde.\n\nHan er ofte usynlig for det menneskelige øje\nog samtidig overalt,\nusynlig, men altid virksom.\nStille, men afgørende i alt.\n\nHan, der skabte form, materie, rækkefølge og rytme\nog satte tiden i bevægelse,\ner derfor den, man kan stole på,\nsom kan fylde os, når vi er i nød,\nskænke os nåde,\nnår vi har brug for én at vende os til,\nog føre os ud af tiden\nind i det evige liv\nog en større virkelighed."
+      "danish": "Gud blev ikke skabt,\npåvirkes ikke af tiden\nog defineres ikke i forhold til noget andet.\nNår Han bliver spurgt, siger Han: \"Jeg er den, jeg er.\"\nEnhver forklaring med udgangspunkt i tid og sted\nville komme til kort,\nfor Han er kilden til alting -\nikke en del af universet,\nmen dets inderste væsen.\nHan mangler intet og er ikke afhængig af noget.\nAlt andet, der eksisterer,\ner kun en delvis afspejling af Hans fylde.\n\nHan er ofte usynlig for det menneskelige øje\nog samtidig overalt,\nusynlig, men altid virksom.\nStille, men afgørende i alt.\n\nHan, der skabte form, materie, rækkefølge og rytme\nog satte tiden i bevægelse,\ner også den, man kan trække sig tilbage til,\nsom kan fylde os og skænke os nåde,\nnår vi har brug for én at vende os til,\nog som kan føre os ud af tiden\nog ind i en større virkelighed,\ndet evige liv."
     }
   },
   {
     "id": "text-0954",
     "groupId": "the-people-around-you",
     "date": "2025-08-10T12:28:10.000Z",
-    "text": "If the thought of a specific person being in Hell\nhurts your soul unbearably -\nif, at a deep instinctive level,\nyour very fibers recoil,\nrefusing to acknowledge it,\nshunning the idea entirely -\nthen they probably aren't.\nThey may be a sinner -\nas we all are -\nbut not beyond good faith.\nThese are not the ones we care about,\nyet deep down suspect are in trouble.",
-    "coreMessage": "The author interprets an instinctively unbearable rejection of someone's damnation as suggesting that, despite sin, they probably retain good faith and are not in Hell.",
+    "text": "If the thought of a specific person being in Hell\nhurts your soul unbearably,\nif, at a deep instinctive level,\nyour very fibers recoil,\nrefusing to acknowledge it,\nshunning the idea entirely,\nthen they probably aren't.\n\nThey may be a sinner,\nas we all are,\nbut not beyond the reach of hope.\n\nThey must not be confused with those we worry about,\nbut whom we deep down suspect\nare in danger.",
+    "coreMessage": "The author interprets an instinctively unbearable rejection of someone's damnation as suggesting they are probably not in Hell and remain within hope's reach, distinguishing them from people one worries about and inwardly suspects are in danger.",
     "translations": {
-      "danish": "Hvis tanken om, at en bestemt person skulle være i Helvede,\ngør uudholdeligt ondt i din sjæl -\nhvis du på et dybt, instinktivt plan\nmærker, at hele din krop stritter imod,\nnægter at acceptere det\nog helt afviser tanken -\nså er vedkommende det sandsynligvis ikke.\nPersonen kan være en synder -\nsom vi alle er -\nmen ikke uden for håbets rækkevidde.\nDet er ikke dem, vi bekymrer os om,\nmen dem, vi inderst inde mistænker\nfor at være i fare."
+      "danish": "Hvis tanken om, at en bestemt person skulle være i Helvede,\ngør uudholdeligt ondt i din sjæl,\nhvis du på et dybt, instinktivt plan\nmærker, at hele din krop stritter imod,\nnægter at acceptere det\nog helt afviser tanken,\nså er vedkommende det sandsynligvis ikke.\n\nPersonen kan være en synder,\nsom vi alle er,\nmen ikke uden for håbets rækkevidde.\n\nDe må ikke forveksles med dem, vi bekymrer os om,\nmen som vi inderst inde mistænker\nfor at være i fare."
     }
   },
   {
@@ -10115,10 +10067,10 @@
     "id": "text-0996",
     "groupId": "the-strength-of-love-or-weapons",
     "date": "2025-04-01T18:09:15.000Z",
-    "text": "Impressed.\n\nPeace through strength. Strength through love.",
-    "coreMessage": "Peace depends on strength, and love is the source of that strength.",
+    "text": "Peace through strength. Strength through love. Weakness invites conflict, while strength deters others from attacking. A society's strength is built through its members' love for their neighbors and internal solidarity.",
+    "coreMessage": "Strength deters conflict and sustains peace; a society builds that strength through its members' love for their neighbors and internal solidarity.",
     "translations": {
-      "danish": "Imponeret.\n\nFred gennem styrke. Styrke gennem kærlighed."
+      "danish": "Fred gennem styrke. Styrke gennem kærlighed. Svaghed inviterer til konflikt, mens styrke afholder andre fra at angribe. Et samfunds styrke opbygges gennem dets medlemmers næstekærlighed og indre sammenhold."
     }
   },
   {
@@ -10275,7 +10227,7 @@
   },
   {
     "id": "text-1012",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "trusting-god-through-uncertainty",
     "date": "2025-03-07T10:46:24.000Z",
     "text": "Your best moment with someone\ncould be on an average day,\nin a time of suffering,\nuncertainty, and discomfort.\nRemember to appreciate\nwhat is in front of you.\nNothing on this earth lasts,\nbut it can leave traces in eternity.\n(Benjamin years ago)",
     "coreMessage": "Treasure the people and moments before you even amid suffering, since ordinary, fleeting experiences can be your best and leave eternal traces.",
@@ -10555,7 +10507,7 @@
   },
   {
     "id": "text-1040",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2025-01-17T23:53:36.000Z",
     "text": "As a believer, if you are busy advising against and disapproving of controversial individuals assuming positions of national power, please understand that although power comes from God, it doesn't mean they were not chosen. They are among the few available who stand a chance to win such positions. The uncompromised, highly qualified candidate who moved up the ranks and whom the people will elect doesn't exist. So you have little choice and might as well come to terms with it. There will be a savior on a white horse coming, but it will not be to save the world as we know it. That is for people like these men.\n\nYou can identify several traits these men possess that may separate them from God's kingdom. Some of the greatest leaders in history are in Hell. However, try to understand the deeper implications of what they will do with their power. Are they fighting on the right side? Is there a transformation or a truth in their heart? If so, you can allow yourself to appreciate that. If God can, so can you. @conservmillen @Liz_Wheeler",
     "coreMessage": "Believers should assess what compromised but electable leaders accomplish and appreciate genuine truth or right-sided action, rather than demand nonexistent purity or equate political usefulness with salvation.",
@@ -10867,10 +10819,10 @@
     "id": "text-1071",
     "groupId": "gentle-and-harsh-words",
     "date": "2024-12-03T20:21:47.000Z",
-    "text": "The person you are mean to\nwhile having their best interests at heart\nmay very well like you less\nthan someone who does nice things\nwith selfish and evil intentions.",
-    "coreMessage": "People may prefer self-serving kindness to cruelty delivered with their best interests in mind.",
+    "text": "The person you are harsh with\nwhile having their best interests at heart\nmay very well like you less\nthan someone who does nice things\nwith selfish and evil intentions.",
+    "coreMessage": "People may prefer self-serving kindness to harshness delivered with their best interests in mind.",
     "translations": {
-      "danish": "Personen, du er led imod,\nselv om du har vedkommendes bedste for øje,\nkan sagtens bryde sig mindre om dig\nend om en, der gør gode ting\nmed selviske og onde hensigter."
+      "danish": "Personen, du er hård imod,\nselv om du har vedkommendes bedste for øje,\nkan sagtens bryde sig mindre om dig\nend om en, der gør gode ting\nmed selviske og onde hensigter."
     }
   },
   {
@@ -10945,7 +10897,7 @@
   },
   {
     "id": "text-1079",
-    "groupId": "one-last-chance",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2024-11-22T23:03:27.000Z",
     "text": "Christ would never make you suffer,\nbut He will let you suffer if need be,\nso you have a chance to move closer to God\nbefore it is too late.",
     "coreMessage": "Christ does not cause suffering but may allow it when needed to give someone an opportunity to approach God before it is too late.",
@@ -11027,10 +10979,10 @@
     "id": "text-1087",
     "groupId": "grace-and-trust",
     "date": "2024-11-17T19:46:12.000Z",
-    "text": "Don't spoil a good moment\nby saying something that brings embarrassment.\nTrust in the things that are unsaid\nand in the good things\nthat are here to replace them.\nSeize the opportunity\nto move on in good spirits.",
+    "text": "Don't spoil a good moment\nby saying something that brings embarrassment.\nTrust in the things that are unsaid\nand in the good things\nthat can replace them.\nSeize the opportunity\nto move on in good spirits.",
     "coreMessage": "Preserve a good moment by leaving embarrassing matters unsaid and embracing the chance to move forward positively.",
     "translations": {
-      "danish": "Ødelæg ikke et godt øjeblik\nved at sige noget, der gør situationen pinlig.\nStol på det, der ikke bliver sagt,\nog på de gode ting,\nder kan tage deres plads.\nGrib muligheden\nfor at komme videre med godt humør."
+      "danish": "Ødelæg ikke et godt øjeblik\nved at sige noget, der gør situationen pinlig.\nStol på det, der ikke bliver sagt,\nog på de gode ting,\nder kan sættes i stedet.\nGrib muligheden\nfor at komme videre med godt humør."
     }
   },
   {
@@ -11311,7 +11263,7 @@
   },
   {
     "id": "text-1115",
-    "groupId": "one-last-chance",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2024-09-30T12:29:14.000Z",
     "text": "You can only confess and repent\nto achieve forgiveness\nwhile you are still alive.\nDon’t bring unacknowledged sins with you\ninto the realm of the dead,\nwhere you will face judgment.\nIt will be too late then.\nReconcile with as many people as possible,\nand bring your life in order.",
     "coreMessage": "Confess, repent, and reconcile while alive, because after death judgment replaces the opportunity to obtain forgiveness.",
@@ -11405,10 +11357,10 @@
     "id": "text-1124",
     "groupId": "trusting-god-through-uncertainty",
     "date": "2024-09-18T12:13:58.000Z",
-    "text": "I am not very bothered\nby whatever happens in my life.\nI trust it must be so.\nUsually, it is regrettable actions\nresulting from doubts and uncertainties\nthat cause anguish.\nTo be bold in the Lord, therefore,\nadhering to His teachings\nand setting clear standards\nis a prerequisite.",
-    "coreMessage": "Trusting life's course reduces distress, while doubt can provoke regrettable actions; bold adherence to the Lord's teachings and clear standards is therefore essential.",
+    "text": "I am not very bothered\nby whatever happens in my life.\nI trust it must be so.\nUsually, it is regrettable actions\nresulting from doubts and uncertainties\nthat cause anguish.\nTherefore, a prerequisite\nfor being bold in the Lord\nis to stand firm in faith,\nhold fast to His teachings\nand set clear standards.",
+    "coreMessage": "Trusting life's course reduces distress, while doubt can provoke regrettable actions; boldness in the Lord requires standing firm in faith, holding fast to His teachings, and setting clear standards.",
     "translations": {
-      "danish": "Jeg lader mig ikke gå så meget på\naf det, der sker i mit liv.\nJeg har tillid til, at det må være sådan.\nDet er som regel beklagelige handlinger,\nder udspringer af tvivl og usikkerhed,\nsom skaber sjælekvaler.\nDerfor er det en forudsætning\nat være frimodig i Herren,\nholde fast ved Hans lære\nog sætte klare standarder."
+      "danish": "Jeg lader mig ikke gå så meget på\naf det, der sker i mit liv.\nJeg har tillid til, at det må være sådan.\nDet er som regel beklagelige handlinger,\nder udspringer af tvivl og usikkerhed,\nsom skaber sjælekvaler.\nDerfor er det en forudsætning\nfor at være frimodig i Herren,\nat man står fast i troen,\nholder fast ved Hans lære\nog sætter klare standarder."
     }
   },
   {
@@ -11475,7 +11427,7 @@
   },
   {
     "id": "text-1131",
-    "groupId": "one-last-chance",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2024-09-13T09:24:44.000Z",
     "text": "Someone who has never felt stuck in life\nis unlikely to take advice from anyone\non achieving greatness.\nMotivation itself is harder to come by\nthan the right preparation and exercise.\nAt some point, everyone will come around.\nHowever, the biggest risk in life\nis being too late.",
     "coreMessage": "Feeling stuck makes people more receptive to guidance; motivation is harder to gain than preparation, and the greatest danger is awakening to it too late.",
@@ -11675,7 +11627,7 @@
   },
   {
     "id": "text-1151",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2024-08-04T23:21:00.000Z",
     "text": "Where would you rather receive your reward:\nIn this life or in the hereafter?\nBoth the Lord and the Devil\ncan bless you in this world.\nBut in the next life, only one of them\nwill grant their blessings.",
     "coreMessage": "Prefer eternal reward over earthly blessings, since both God and the Devil can enrich this life but only God blesses the next.",
@@ -11739,7 +11691,7 @@
   },
   {
     "id": "text-1157",
-    "groupId": "one-last-chance",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2024-07-25T15:55:44.000Z",
     "text": "If people were aware\nof the consequences of rejecting God,\neveryone would comply.\nHowever, God doesn't desire fools\nroaming around everywhere,\nmaking their decisions\nentirely based on fear.\nInstead, we usually have to\nfigure things out for ourselves\nbased on our own experiences.",
     "coreMessage": "God leaves people to learn through experience rather than exposing rejection's full consequences and obtaining obedience based solely on fear.",
@@ -11909,7 +11861,7 @@
   },
   {
     "id": "text-1174",
-    "groupId": "searching-for-safety",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2024-06-26T12:03:21.000Z",
     "text": "While you may be looking for ways\nto reach security for yourself\nthrough worldly possessions,\nThe Lord is instead showing you\na path to safety.\nWhat this world can do to your body\npales in comparison with\nwhat your soul\nmay experience in the afterlife.",
     "coreMessage": "The Lord offers safety for the soul beyond death rather than merely the worldly security of possessions or bodily protection.",
@@ -12321,7 +12273,7 @@
   },
   {
     "id": "text-1215",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2024-04-11T16:00:08.000Z",
     "text": "I grew up on a large estate.\nMy close family lost its wealth and broke apart.\nIt is not worth having wealth\nif it outshines your faith,\nwields power over you\nand becomes your master.\nIt is better to ride a donkey in this life\nand a white horse in the next.\n(mom+me at our mansion)",
     "coreMessage": "Having witnessed family wealth disappear and relationships fracture, the speaker prefers earthly humility and future glory to riches that overpower faith.",
@@ -12393,7 +12345,7 @@
   },
   {
     "id": "text-1222",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2024-03-31T18:40:18.000Z",
     "text": "He went on to create\na beautiful garden on earth\nwhere people grow and learn\nto live a life of freedom and love.\nThese people can jump for joy,\nknowing that their faith\nand obedience to his commands\nkeep them safe\nuntil he returns to collect the harvest\nand establish his kingdom.",
     "coreMessage": "An earthly garden lets people grow in freedom and love, while faith and obedience keep them safe until its creator returns to gather the harvest and establish his kingdom.",
@@ -12403,7 +12355,7 @@
   },
   {
     "id": "text-1223",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2024-03-31T09:58:16.000Z",
     "text": "As he was about to depart,\nthe crowds yearned and begged\nto accompany him.\nHe assured them\nthat their time would come as well,\nand that he would go ahead\nto prepare a new kingdom.\nThe righteous would return to life\nand be given new bodies\nthat mirrored their spiritual brilliance.",
     "coreMessage": "A departing figure promises followers a future kingdom, where the righteous will rise again in bodies reflecting their spiritual radiance.",
@@ -12455,7 +12407,7 @@
   },
   {
     "id": "text-1228",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2024-03-26T11:01:17.000Z",
     "text": "If fame matters more to you than your salvation or doing God's will, you will not attain fame in God's kingdom.",
     "coreMessage": "Valuing fame above salvation or doing God's will prevents attaining fame in His kingdom.",
@@ -12505,7 +12457,7 @@
   },
   {
     "id": "text-1233",
-    "groupId": "this-world-or-the-next",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2024-03-20T22:33:07.000Z",
     "text": "If you let your mind drift with the masses and believe what the world's leaders say, you will not make it. First, your mind fills with average thoughts, and your standards are diluted. Then you are lured into the darkness and watch helplessly as your life is laid to ruin.",
     "coreMessage": "The author warns that following mass opinion and world leaders weakens thought and standards, ultimately leading to helpless personal ruin.",
@@ -12555,7 +12507,7 @@
   },
   {
     "id": "text-1238",
-    "groupId": "knowledge-and-action",
+    "groupId": "understanding-before-acting",
     "date": "2024-03-05T21:17:53.000Z",
     "text": "If you can only perform well\nwhen exerting the utmost effort,\nyou may lack knowledge.\nSuch an approach entails the stress of pressure,\nuncertainty, and fear of severe consequences.\nOne day results will be unsatisfactory.\nAnalyze everything you do,\nto perform with peace of mind.",
     "coreMessage": "Dependence on maximum effort may reveal inadequate knowledge and lead to stressful, unreliable performance; analyze your work to perform with peace of mind.",
@@ -12705,7 +12657,7 @@
   },
   {
     "id": "text-1253",
-    "groupId": "the-journey-of-our-life",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2024-02-05T10:06:21.000Z",
     "text": "It is a mistake to go all in on things that are not 100% you - like education or a job. If you see a detour that is more you, take it. You might think that it is not worth while, but it is. You'd be surprised at what you can achieve if you focus on the thing that intrigues you.",
     "coreMessage": "Choose work or study that genuinely fits you, even through an apparently unpromising detour, because focused enthusiasm can produce surprising achievement.",
@@ -12805,12 +12757,12 @@
   },
   {
     "id": "text-1263",
-    "groupId": "knowledge-and-action",
+    "groupId": "the-power-of-thought",
     "date": "2024-01-11T23:57:00.000Z",
-    "text": "The greatest talent a person can have \nis his imagination.\nThe most effective way to bring it to life\nis to keep your word.",
-    "coreMessage": "Imagination is the greatest talent, and keeping your word is the most effective way to realize it.",
+    "text": "The greatest talent a person can have \nis his imagination.\nThe most effective way to bring it to life\nis to put it to action.",
+    "coreMessage": "Imagination is the greatest talent, and putting it into action is the most effective way to bring it to life.",
     "translations": {
-      "danish": "Et menneskes største talent\ner dets fantasi.\nDen mest effektive måde at bringe den til live på\ner at holde sit ord."
+      "danish": "Et menneskes største talent\ner dets fantasi.\nDen mest effektive måde at bringe den til live på\ner at omsætte den til handling."
     }
   },
   {
@@ -13085,7 +13037,7 @@
   },
   {
     "id": "text-1291",
-    "groupId": "the-people-around-you",
+    "groupId": "husband-and-wife",
     "date": "2023-11-10T09:38:01.000Z",
     "text": "Even a woman who is an exceptional queen,  \nwill likely hate making decisions \nand will want a man or other athority to make them\nprovided that he is a capable leader.",
     "coreMessage": "The author claims that even exceptional women generally prefer a capable man or another authority to make decisions for them.",
@@ -13257,12 +13209,12 @@
   },
   {
     "id": "text-1308",
-    "groupId": "searching-for-safety",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2023-10-20T14:17:41.000Z",
-    "text": "The most frantic speaker on neglected virtues and the betterment of society often does so from a place of bad conscience. Even though he can be useful in fighting wars, his redemption would be more secure, if he simply gave back with dividend. That is the harder thing to do.",
-    "coreMessage": "Frantic advocacy of virtue and social improvement may stem from guilt; the author presents repayment with added compensation as a harder, surer path to redemption.",
+    "text": "The most frantic speaker on neglected virtues and the betterment of society often does so from a place of bad conscience. Even though he can be useful in fighting wars, his redemption would be more secure if he simply returned what he had taken, with interest. That is the harder thing to do.",
+    "coreMessage": "Frantic advocacy of virtue and social improvement may stem from guilt; the author presents returning what one has taken, with interest, as a harder, surer path to redemption.",
     "translations": {
-      "danish": "Den, der råber højest om forsømte dyder\nog om at forbedre samfundet,\ngør det ofte med dårlig samvittighed.\nSelv om han kan være nyttig i krig,\nville hans frelse være sikrere,\nhvis han blot gav tilbage med renter.\nDet er sværere at gøre."
+      "danish": "Den, der råber højest om forsømte dyder\nog om at forbedre samfundet,\ngør det ofte med dårlig samvittighed.\nSelv om han kan være nyttig i krig,\nville hans frelse være sikrere,\nhvis han blot gav det tilbage, han havde taget, med renter.\nDet er sværere at gøre."
     }
   },
   {
@@ -13307,7 +13259,7 @@
   },
   {
     "id": "text-1313",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2023-10-15T19:01:19.000Z",
     "text": "One person can be dead\nand still walking among us.\nAnother could have lost his life years ago\nbut is now living his best years.",
     "coreMessage": "Outward existence need not correspond to genuine life: someone walking among us may be dead, while someone who lost his life may now flourish.",
@@ -13738,7 +13690,7 @@
     "text": "It is likely a sign from God, if you think a few more plants could fit in a corner of your amazing garden and suddenly you get the right plants for free. But worry and search yourself, if things go wrong, not because of the pain, but because of the possible loss of favor.",
     "coreMessage": "Timely gifts may signal God's favor, while setbacks call for self-examination over possible lost favor rather than concern merely about pain.",
     "translations": {
-      "danish": "Det er sandsynligvis et tegn fra Gud,\nhvis du tænker, at der måske er plads\ntil et par planter mere i et hjørne af din fantastiske have,\nog du pludselig får de helt rigtige planter gratis.\nMen hvis noget går galt,\nså bekymr dig og ransag dig selv -\nikke på grund af smerten,\nmen på grund af muligheden for at miste Guds gunst."
+      "danish": "Det er sandsynligvis et tegn fra Gud,\nhvis du tænker, at der måske er plads\ntil et par planter mere i et hjørne af din fantastiske have,\nog du pludselig får de helt rigtige planter gratis.\nMen hvis noget går galt,\nså bekymr dig og ransag dig selv -\nikke på grund af smerten,\nmen på grund af muligheden for tab af Guds gunst."
     }
   },
   {
@@ -13914,12 +13866,12 @@
   },
   {
     "id": "text-1373",
-    "groupId": "the-journey-of-our-life",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2023-08-22T17:47:11.000Z",
-    "text": "Life is not about achieving a high age.\nThe sooner you die, the better \nif you have reached completion\nand God found pleasure in your soul.",
-    "coreMessage": "The author values spiritual completion and God's approval over longevity, regarding earlier death as preferable only once that fulfillment has been reached.",
+    "text": "Life is not about reaching old age.\nAn early death may be better,\nif your work is complete,\nand God has found pleasure in your soul.",
+    "coreMessage": "The author values completed work and God's approval over longevity, suggesting that an early death may be preferable when those conditions are met.",
     "translations": {
-      "danish": "Livet handler ikke om at opnå en høj alder.\nJo før du dør, desto bedre,\nhvis dit arbejde er fuldbragt,\nog Gud har fundet behag i din sjæl."
+      "danish": "Livet handler ikke om at opnå en høj alder.\nEn tidlig død kan være bedre,\nhvis dit arbejde er fuldbragt,\nog Gud har fundet behag i din sjæl."
     }
   },
   {
@@ -13970,6 +13922,36 @@
     "coreMessage": "Forming a new habit sometimes requires acting despite not feeling like it.",
     "translations": {
       "english": "To form a new habit, you sometimes have to do something you do not feel like doing."
+    }
+  },
+  {
+    "id": "text-1379",
+    "groupId": "personal-renewal-and-forgiveness",
+    "date": "2026-12-12T00:00:00.000Z",
+    "text": "Sandheden har ingen pli eller høflighed og tager ikke hensyn til skam og ærgrelse. Den indretter sig i det hele taget ikke efter, hvad du har brug for, at den er. Selv mange års forsøg på at indpasse den i dine betragtninger får den ikke til at give sig en millimeter. Den står ufortrødent frem og blotlægger dine fejl.",
+    "coreMessage": "Truth remains unyielding to personal needs, shame, discomfort, or years of rationalization and persistently exposes one's errors.",
+    "translations": {
+      "english": "Truth has neither tact nor courtesy and takes no account of shame or frustration. It does not adapt itself in any way to what you need it to be. Even years of trying to fit it into your thinking will not make it budge a millimeter. It stands undeterred and exposes your mistakes."
+    }
+  },
+  {
+    "id": "text-1380",
+    "groupId": "balancing-care-for-self-and-others",
+    "date": "2026-12-12T00:00:00.000Z",
+    "text": "Inden du taler, så overvej, hvordan du skal udlægge dit budskab, så det viser, at du har taget højde for modtagerens forhold.",
+    "coreMessage": "Before speaking, frame your message to show consideration for the recipient's circumstances.",
+    "translations": {
+      "english": "Before you speak, consider how to present your message so that it shows you have taken the recipient's circumstances into account."
+    }
+  },
+  {
+    "id": "text-1381",
+    "groupId": "the-world-is-cursed",
+    "date": "2026-12-14T00:00:00.000Z",
+    "text": "Det er ikke nogen særlig bedrift at møde verdens forbandelse med frygt og slidsomt møje alene.\nDet er en større bedrift at vise omsorg og kærlighed under disse vilkår.",
+    "coreMessage": "Showing care and love under the world's cursed conditions is a greater achievement than responding with fear and arduous toil alone.",
+    "translations": {
+      "english": "It is no particular achievement to face the world's curse with fear and arduous toil alone.\nIt is a greater achievement to show care and love under these conditions."
     }
   }
 ]
