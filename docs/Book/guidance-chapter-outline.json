@@ -53,7 +53,7 @@
         "id": "appearance-and-reputation",
         "summary": "How a person's conduct, status, discretion, and self-presentation affect how others perceive and treat them.",
         "boundary": "Focus on visibility and others' impressions. Use selfish-motives-and-behavior when the central issue is manipulation or self-interest behind the appearance.",
-        "textCount": 45
+        "textCount": 44
       },
       {
         "id": "balancing-care-for-self-and-others",
@@ -71,7 +71,7 @@
         "id": "clear-and-concise-communication",
         "summary": "Communicate clearly, briefly, relevantly, and within the limits of what one knows.",
         "boundary": "Focus on clarity and economy. Use sincerity-of-speech for authenticity, uncomfortable-truth for receiving difficult truth, and gentle-and-harsh-words for tone.",
-        "textCount": 20
+        "textCount": 21
       },
       {
         "id": "confidence-in-victory",
@@ -83,7 +83,7 @@
         "id": "counsel-and-involvement-in-change",
         "summary": "Bring people into decisions and changes through consultation, shared influence, clear aims, and attention to their concerns.",
         "boundary": "Focus on participation and securing workable involvement. Use fresh-perspectives-and-change for reconsidering methods or the merits of change itself.",
-        "textCount": 25
+        "textCount": 26
       },
       {
         "id": "encouraging-and-developing-others",
@@ -120,19 +120,19 @@
         "id": "flesh-or-spirit",
         "summary": "The struggle between bodily impulses, desires, habits, or states of mind and a morally or spiritually directed life.",
         "boundary": "Focus on inner self-command and temptation. Use the-evil-within for concealed or deceptive evil in people or situations.",
-        "textCount": 54
+        "textCount": 52
       },
       {
         "id": "folly-and-entertainment",
         "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
         "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention.",
-        "textCount": 34
+        "textCount": 35
       },
       {
         "id": "fresh-perspectives-and-change",
         "summary": "Questioning stale assumptions and routines, finding better approaches, and handling the risks and resistance that accompany change.",
         "boundary": "Focus on the need, design, or consequences of change. Use counsel-and-involvement-in-change when participation and buy-in are central.",
-        "textCount": 23
+        "textCount": 27
       },
       {
         "id": "friendship-and-chosen-connection",
@@ -144,7 +144,7 @@
         "id": "fulfillment-in-gods-purpose",
         "summary": "Find meaning in serving God's purpose, doing what is right without seeking reward, and trusting that one's needs and place in life are provided for.",
         "boundary": "Focus on purpose and meaningful service. Use trusting-god-through-uncertainty when trust amid uncertain outcomes is the main point.",
-        "textCount": 27
+        "textCount": 28
       },
       {
         "id": "generosity-and-gratitude",
@@ -355,7 +355,7 @@
         "id": "leadership-and-humility",
         "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
         "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions.",
-        "textCount": 21
+        "textCount": 20
       },
       {
         "id": "horse-wisdom",
@@ -468,13 +468,13 @@
         "id": "prioritizing-what-matters",
         "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
         "boundary": "Focus on the importance of what one chooses. Use suitable-burdens-and-capacity for whether a particular workload or demand is manageable.",
-        "textCount": 54
+        "textCount": 49
       },
       {
         "id": "priority-of-relationships",
         "summary": "Treat family, partners, children, and close responsibilities as more important than career, wealth, or convenience.",
         "boundary": "Focus on enduring family obligations and presence. Use husband-and-wife for marriage as an institution and the roles and relationship between a husband and wife; use friendship-and-chosen-connection for freely chosen friendship and companionship.",
-        "textCount": 21
+        "textCount": 37
       },
       {
         "id": "husband-and-wife",
@@ -486,7 +486,7 @@
         "id": "dangerous-love",
         "summary": "Warnings about investing love, trust, and resources in a woman who cannot reciprocate genuine love or commitment, including deceptive, transactional, or destructive relationship patterns.",
         "boundary": "Use for texts centered on engaging with or navigating a romantic relationship with a woman unable to offer genuine love or commitment, and the risks of investing affection, trust, or resources in it. Do not use for general marital roles, ordinary relationship expectations, or judgments of women's character without this relationship dynamic.",
-        "textCount": 36
+        "textCount": 38
       },
       {
         "id": "prudence",
@@ -504,7 +504,7 @@
         "id": "seeking-safety-in-this-world-or-the-next",
         "summary": "Examine where people seek safety: in worldly possessions, status, rulers, dominance, or control, or in God and eternal life. Weigh earthly security, ambition, and reward against lasting spiritual value and the willingness to risk worldly loss.",
         "boundary": "Include false security in kings and dominance as well as the costs of making earthly safety one's highest aim and the contrast between worldly and eternal priorities. Texts need not explicitly mention the afterlife. Use fulfillment-in-gods-purpose for meaningful service in the present, trusting-god-through-uncertainty for the posture of trust in uncertain outcomes, and the-journey-of-our-life for spiritual formation toward God's Kingdom.",
-        "textCount": 32
+        "textCount": 33
       },
       {
         "id": "seeking-and-giving-guidance",
@@ -546,7 +546,7 @@
         "id": "suitable-burdens-and-capacity",
         "summary": "Match work, pressure, responsibility, and criticism to a person's capacity, preparation, time, and available resources.",
         "boundary": "Focus on whether a demand is proportionate and actionable. Use setting-boundaries for the person's response to a demand, and perseverance-and-diligence for sustained effort.",
-        "textCount": 14
+        "textCount": 15
       },
       {
         "id": "the-evil-within",
@@ -564,7 +564,7 @@
         "id": "the-good-and-the-bad-servant",
         "summary": "The conduct and value of a subordinate, assistant, or employee: competence, loyal service, honest judgment, and freedom from empty flattery.",
         "boundary": "Focus on the person serving and the quality of that service. Use leadership-and-humility for the conduct and responsibilities of the leader.",
-        "textCount": 6
+        "textCount": 12
       },
       {
         "id": "the-journey-of-our-life",
@@ -576,7 +576,7 @@
         "id": "the-people-around-you",
         "summary": "Judge, choose, and respond to the people and social environments around you, including their influence, character, and compatibility.",
         "boundary": "The group is varied and includes trust, influence, and social judgments. Use husband-and-wife for marriage-specific relationship themes, friendship-and-chosen-connection for mutual friendship, and validate borderline fits against actual members.",
-        "textCount": 47
+        "textCount": 48
       },
       {
         "id": "the-power-of-thought",

@@ -343,7 +343,7 @@
   },
   {
     "id": "text-0034",
-    "groupId": "priority-of-relationships",
+    "groupId": "the-evil-within",
     "date": "2022-03-31T00:00:00.000Z",
     "text": "Det er mere afskyeligt at blive ledt på afveje af nogen, som er betroet til at inspirere og retlede end af nogen, som aldrig har vedkendt sig noget ansvar.",
     "coreMessage": "Misguidance is especially abhorrent when it comes from someone entrusted to inspire and guide others.",
@@ -479,7 +479,7 @@
   },
   {
     "id": "text-0047",
-    "groupId": "flesh-or-spirit",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2021-11-30T00:00:00.000Z",
     "text": "Den, der er ikke er på en mission for Gud, viser ved sin gøren og laden den menneskelige ondskab og fejlbarlighed.",
     "coreMessage": "The author holds that actions not directed toward God's mission expose human evil and fallibility.",
@@ -1389,10 +1389,10 @@
     "id": "text-0137",
     "groupId": "flesh-or-spirit",
     "date": "2020-08-31T00:00:00.000Z",
-    "text": "Det følges ikke altid ad, at være  kropsligt udmattet og mentalt udkørt. Den sidste bør du især tage hensyn til.",
-    "coreMessage": "Physical exhaustion and mental depletion do not always coincide, and mental depletion deserves particular attention.",
+    "text": "Der findes to former for træthed: kropslig og mental udmattelse. Den sidste bør du især være påpasselig med.",
+    "coreMessage": "Distinguish physical from mental exhaustion, and be especially cautious about the latter.",
     "translations": {
-      "english": "Being physically exhausted and mentally drained do not always go together. You should pay particular attention to the latter."
+      "english": "There are two forms of fatigue: physical and mental exhaustion. You should be especially careful about the latter."
     }
   },
   {
@@ -1909,12 +1909,12 @@
   },
   {
     "id": "text-0189",
-    "groupId": "the-evil-within",
+    "groupId": "dangerous-love",
     "date": "2019-10-31T00:00:00.000Z",
-    "text": "En smuk ulykke er behagelig på overfladen, men indebærer en ulykke.",
-    "coreMessage": "An appealing surface does not prevent something from bringing misfortune.",
+    "text": "En smuk personlig ulykke er behagelig på overfladen, men indebærer stadig en ulykke.",
+    "coreMessage": "An appealing surface does not prevent a personal misfortune from remaining a misfortune.",
     "translations": {
-      "english": "A beautiful misfortune is pleasant on the surface, but it still involves misfortune."
+      "english": "A beautiful personal misfortune is pleasant on the surface, but it still involves misfortune."
     }
   },
   {
@@ -2011,7 +2011,7 @@
   },
   {
     "id": "text-0199",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "gods-recognition-or-mans",
     "date": "2019-09-30T00:00:00.000Z",
     "text": "Vær ligeglad med andres meninger, med mindre du har en tydelig grund til ikke at være det.",
     "coreMessage": "Disregard other people's opinions unless you have a clear reason to take them seriously.",
@@ -2075,7 +2075,7 @@
   },
   {
     "id": "text-0205",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "folly-and-entertainment",
     "date": "2019-09-30T00:00:00.000Z",
     "text": "Tåben bruger sin tid på at danne sig mange meninger, men ikke har forstand på noget brugbart.",
     "coreMessage": "Forming numerous opinions without acquiring useful understanding is presented as a foolish use of time.",
@@ -2247,10 +2247,10 @@
     "id": "text-0222",
     "groupId": "flesh-or-spirit",
     "date": "2019-04-30T00:00:00.000Z",
-    "text": "Lyt ikke til dem, som siger, at det er et livsprincip at følge sine lyster. For det er forbundet med megen ondskab. Lad dig på den anden side ikke frarøve din livsglæde, sæt ikke andres over din egen og overlad den ikke til andre.  Gør som du har lyst, med mindre der er en god grund til ikke at gøre det, og lad være med at gøre noget du ikke har lyst til, med mindre der er en gyldig grund til at gøre det.",
+    "text": "Lyt ikke til dem, som siger, at det er et livsprincip at følge sine lyster. For hjertet kan være ondt. Lad dig på den anden side ikke frarøve din livsglæde, sæt ikke andres over din egen, og overlad den ikke til andre. Gør, som du har lyst, medmindre der er en god grund til ikke at gøre det, og lad være med at gøre noget, du ikke har lyst til, medmindre der er en gyldig grund til at gøre det.",
     "coreMessage": "Neither unprincipled desire nor surrendering your happiness to others should govern life; follow your preferences unless sound reasons justify restraint or unwanted action.",
     "translations": {
-      "english": "Do not listen to those who say that following your desires is a principle of life, for it is connected with much evil. On the other hand, do not let anyone rob you of your joy in life. Do not put others before yourself or hand your happiness over to them. Do what you want unless there is a good reason not to, and do not do what you do not want unless there is a valid reason to do it."
+      "english": "Do not listen to those who say that following your desires is a principle of life. For the heart can be evil. On the other hand, do not let anyone rob you of your joy in life. Do not put others' joy above your own or hand it over to others. Do what you want unless there is a good reason not to, and do not do what you do not want unless there is a valid reason to do it."
     }
   },
   {
@@ -2799,10 +2799,10 @@
     "id": "text-0276",
     "groupId": "the-good-and-the-bad-servant",
     "date": "2018-06-30T00:00:00.000Z",
-    "text": "En berømt arbejdsgivers medarbejdere tænker ofte mere på at bevare deres stole end på, hvad der bliver bedrevet. De anser det vigtigste formål for at være dem selv og bruger dette som målestok for din indsats.",
-    "coreMessage": "Employees of prominent employers may prioritize protecting their positions over results, judging your contribution by its usefulness to their own interests.",
+    "text": "En berømt arbejdsgivers medarbejdere tænker ofte mere på at bevare deres stole end på, hvad der bliver bedrevet. De anser det vigtigste formål for at være dem selv og bruger dette som målestok for enhver indsats.",
+    "coreMessage": "Employees of prominent employers may prioritize protecting their positions over results, judging every effort by its usefulness to their own interests.",
     "translations": {
-      "english": "The employees of a famous employer often think more about keeping their positions than about what is being accomplished. They see themselves as the most important purpose and use that as the measure of your performance."
+      "english": "The employees of a famous employer often think more about keeping their positions than about what is being accomplished. They see themselves as the most important purpose and use that as the measure of every effort."
     }
   },
   {
@@ -3081,10 +3081,10 @@
     "id": "text-0304",
     "groupId": "priority-of-relationships",
     "date": "2018-02-28T00:00:00.000Z",
-    "text": "En ny sjæl har set dagens lys i vort hjem. Det er vi meget taknemmelige over i betragtning af vores alder. Jeg sagde en dag lidt i spøg, at det var blevet en livsstil at have børn. Men det er jo sådan set mere end det. Det er en naturlig del af livet. Jeg er stadig ved at vænne mig til hans navn. I starten kunne jeg dårligt nok tage det i min mund. Især børnene og jeg var helt enige om et andet navn. Men da vi søgte Gud på det fik vi alle, den ene efter den anden, det samme svar. Så det blev ikke som vi ville, men som Gud ville. Hans navn er Daniel. Med til en begyndelse hører nyt håb og optimisme. Det er nærliggende at ønske at give det bedste videre til sine børn og skabe en bedre version af sig selv med et endnu bedre liv. Børneopdragelse er en af de vigtigste og største ting i livet.",
-    "coreMessage": "The birth of Daniel, named through perceived divine guidance despite the family's initial preferences, inspires gratitude, renewed hope, and reflection on raising children for a better life.",
+    "text": "Da den tredje nye sjæl indfandt sig i vores familie, tog det mig tid at vænne mig til hans navn. I starten kunne jeg dårligt nok tage det i min mund. Hans ældre søskende og jeg var helt enige om et andet navn. Men da vi hver især søgte Gud om det, fik vi alle, den ene efter den anden, det samme svar. Så det blev ikke, som vi ville, men som Gud ville. Hans navn blev Daniel.",
+    "coreMessage": "The family named their third child Daniel after independently receiving what they understood as the same divine guidance, setting aside their shared preference for another name.",
     "translations": {
-      "english": "A new soul has come into our home. We are very grateful, especially considering our age. One day I joked that having children had become a way of life. But it is really more than that: it is a natural part of life. I am still getting used to his name. At first, I could barely bring myself to say it. The children and I, especially, all agreed on another name. But when we asked God about it, each of us received the same answer, one after another. So it did not happen the way we wanted, but the way God wanted. His name is Daniel. A new beginning brings new hope and optimism. It is natural to want to pass the best on to your children and create a better version of yourself, with an even better life. Raising children is one of life’s most important and significant responsibilities."
+      "english": "When the third new soul joined our family, it took me time to get used to his name. At first, I could barely bring myself to say it. His older siblings and I all agreed on another name. But when we each sought God about it, we all received the same answer, one after another. So it was not as we wanted, but as God wanted. He was named Daniel."
     }
   },
   {
@@ -3263,10 +3263,10 @@
     "id": "text-0322",
     "groupId": "dangerous-love",
     "date": "2017-09-30T00:00:00.000Z",
-    "text": "Er man partner med en uforstandig person, \nville denne før eller siden være overladt til sin egen dømmekraft og beslutte ting, \nsom vil være dig til skade.",
-    "coreMessage": "Partnering with an unwise person exposes you to harm when they inevitably have to make decisions independently.",
+    "text": "Lever man sammen med en uforstandig person,\nvil denne før eller siden være overladt til sin egen dømmekraft og træffe beslutninger,\nsom vil være én til skade.",
+    "coreMessage": "Living with an unwise person exposes you to harm when they inevitably have to make decisions independently.",
     "translations": {
-      "english": "If you are partnered with an unwise person, sooner or later they will be left to their own judgment and make decisions that will harm you."
+      "english": "If you live with an unwise person, sooner or later they will be left to their own judgment and make decisions that will harm you."
     }
   },
   {
@@ -4151,7 +4151,7 @@
   },
   {
     "id": "text-0409",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "appearance-and-reputation",
     "date": "2016-12-31T00:00:00.000Z",
     "text": "Mange vil ikke behandle dig efter indsats eller fortjeneste, men efter, hvilken position du har tilkæmpet dig.",
     "coreMessage": "Many people accord treatment based on the position you have secured rather than on effort or merit.",
@@ -4305,10 +4305,10 @@
     "id": "text-0424",
     "groupId": "dangerous-love",
     "date": "2016-11-30T00:00:00.000Z",
-    "text": "Gifter du dig med en menneskelig ruin, kan du bruge mange år på at udskifte og genopbygge.",
-    "coreMessage": "Marrying a deeply damaged person may commit you to many years of trying to rebuild their life.",
+    "text": "Gifter du dig med en menneskelig ruin, kan du bruge resten af dit liv på at udskifte og genopbygge.",
+    "coreMessage": "Marrying a deeply damaged person may commit you to spending the rest of your life trying to rebuild their life.",
     "translations": {
-      "english": "If you marry a human wreck, you may spend many years replacing and rebuilding."
+      "english": "If you marry a human wreck, you may spend the rest of your life replacing and rebuilding."
     }
   },
   {
@@ -4999,7 +4999,7 @@
     "id": "text-0493",
     "groupId": "the-evil-within",
     "date": "2016-04-30T00:00:00.000Z",
-    "text": "Forstå fuldt og helt hvad nogen siger til dig, inden du reagerer, for at du ikke upåagtet skal godtage afsporende fordrejninger, som åbner en lem for større onder. Et lille vellykket angreb på din selvforståelse kan gøre større skade på sigt.",
+    "text": "Forstå fuldt og helt, hvad nogen siger til dig, inden du reagerer, for at du ikke upåagtet skal godtage afsporende fordrejninger, som åbner en lem for større onder. Et lille vellykket angreb på din selvforståelse kan volde større skade på sigt.",
     "coreMessage": "Understand others' statements fully before responding, since accepting subtle distortions can undermine your self-understanding and enable increasingly serious harm.",
     "translations": {
       "english": "Make sure you fully understand what someone is saying to you before you react, so that you do not unknowingly accept misleading distortions that open the door to greater evils. A small, successful attack on your sense of self can cause greater harm over time."
@@ -5059,7 +5059,7 @@
   },
   {
     "id": "text-0499",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "the-good-and-the-bad-servant",
     "date": "2016-03-31T00:00:00.000Z",
     "text": "Den, som har travlt med at skabe et resultat, går lige til sagen. Den, der ikke har gavn og nytte på sinde, har travlt med at gøre ting sværere end de er, for at få dem til at se ud af mere.",
     "coreMessage": "Result-oriented people get to the point, while those unconcerned with usefulness manufacture complexity to make their work appear substantial.",
@@ -5297,10 +5297,10 @@
     "id": "text-0522",
     "groupId": "priority-of-relationships",
     "date": "2016-01-31T00:00:00.000Z",
-    "text": "Det er motiverende for et menneske, når nogle følger med i dets gøremål.",
-    "coreMessage": "Other people's sustained interest in what someone does can strengthen that person's motivation.",
+    "text": "Det er motiverende for et menneske, når nogle på afstand følger med i dets gøremål.",
+    "coreMessage": "Other people's sustained interest from a distance in what someone does can strengthen that person's motivation.",
     "translations": {
-      "english": "People are motivated when others take an interest in what they do."
+      "english": "People are motivated when others follow what they do from a distance."
     }
   },
   {
@@ -5643,12 +5643,12 @@
   },
   {
     "id": "text-0556",
-    "groupId": "leadership-and-humility",
+    "groupId": "clear-and-concise-communication",
     "date": "2015-09-30T00:00:00.000Z",
-    "text": "Er sandheden indlysende, behøver man ikke gøre sin vilje gældende.",
-    "coreMessage": "When truth is self-evident, imposing one's personal will becomes unnecessary.",
+    "text": "Gør man sandheden indlysende, behøver man ikke gøre sin vilje gældende.",
+    "coreMessage": "Making the truth obvious removes the need to impose one's personal will.",
     "translations": {
-      "english": "If the truth is obvious, there is no need to assert your will."
+      "english": "If you make the truth obvious, there is no need to assert your will."
     }
   },
   {
@@ -6178,16 +6178,6 @@
     }
   },
   {
-    "id": "text-0608",
-    "groupId": "flesh-or-spirit",
-    "date": "2015-04-30T00:00:00.000Z",
-    "text": "-risiko ved tom mave og søvnmangel\n-plan med andet menneske for åbenhed",
-    "coreMessage": "The notes identify hunger and sleep deprivation as risks and propose planning openness with another person, without specifying the underlying situation.",
-    "translations": {
-      "english": "- risks of an empty stomach and sleep deprivation\n- a plan with another person for openness"
-    }
-  },
-  {
     "id": "text-0609",
     "groupId": "balancing-care-for-self-and-others",
     "date": "2015-04-30T00:00:00.000Z",
@@ -6231,22 +6221,12 @@
   },
   {
     "id": "text-0614",
-    "groupId": "appearance-and-reputation",
+    "groupId": "the-people-around-you",
     "date": "2015-03-31T00:00:00.000Z",
-    "text": "It is time to stop trying to look like everyone else and stop trying to become materially more successful than them. Start being original. Would it not not be refreshing to see an individual whose ultimate goal is not to beat his peers and subordinates in collecting wealth. Would you not love an individual who actually believes in something. I would. That would be very interesting. The love of money has been seen so much and it is a dead end. Nothing interesting there. Move on. I believe the moment you do move on and try to find another meaning in life, that is when you discover love. And it is a more fulfilling meaning. It can make you genuinely happy. Like if someone smiles at you for no material reason. That is joyful. Makes you feel safe and an integral part of of society, encouraged to do your thing and go through the day with a lifted spirit. And if you don't already dismiss the kind of flirting smile from someone who thinks you make a lot, powerful and all (men and women alike), start doing it. Question what people see in you. And accept nothing but interest devoid of material striving and looking up. Don't glorify something that is really not glorious. Be real. Don't prolonge the life of a lie. If money made you lonely, don't try to fix it by being materially attractive to other people. You Are admittedly, guaranteed success in making acquaintances, but it is fake. We are on our way, and I look forward to the day when it is no longer possible to deceive people with money and there is little to be gained from piling cash because everyone is smart enough to see right through you. Stop dreaming about your own castle and start sharing love (and money for that matter with those you love).",
-    "coreMessage": "Abandon competitive wealth-seeking and materially motivated admiration in favor of authentic convictions, genuine love, and sharing with loved ones.",
+    "text": "When money has made someone lonely, it is not because they lack opportunities to make acquaintances, but because they lack deeper connections. This can be hard to change because they fear that no one will love them without their material comforts. Yet it is precisely the shell they have built that prevents them from forming deeper connections. They must dare to shed it and meet others without their material advantages, so they can rediscover themselves and let others choose them for who they are underneath.",
+    "coreMessage": "Fear of rejection without a material facade can perpetuate loneliness despite wealth; shedding that facade allows deeper connections, self-rediscovery, and acceptance for one's true self.",
     "translations": {
-      "danish": "Det er på tide at holde op med at prøve at ligne alle andre og forsøge at få større materiel succes end dem. Begynd at være dig selv. Ville det ikke være forfriskende at se et menneske, hvis højeste mål ikke er at overgå sine ligemænd og underordnede i at samle rigdom? Ville du ikke holde af et menneske, som faktisk tror på noget? Det ville jeg. Det ville være meget interessant. Kærligheden til penge har vi set så meget til, og den fører ingen vegne. Der er intet interessant i den. Kom videre. Jeg tror, at det øjeblik, hvor du kommer videre og prøver at finde en anden mening med livet, er det øjeblik, hvor du opdager kærligheden. Og den giver en mere tilfredsstillende mening. Den kan gøre dig oprigtigt glad. Som når nogen smiler til dig uden nogen materiel bagtanke. Det er glædeligt. Det får dig til at føle dig tryg og som en naturlig del af fællesskabet, opmuntret til at gøre dit og gå gennem dagen med løftet sind. Og hvis du ikke allerede afviser den slags flirtende smil fra nogen, der tror, at du tjener meget og er magtfuld og alt det der, så begynd på det. Det gælder både mænd og kvinder. Spørg dig selv, hvad folk ser i dig. Og accepter kun interesse uden materielle ambitioner og uden at blive sat op på en piedestal. Gør ikke noget til noget stort, som i virkeligheden ikke er det. Vær ægte. Forlæng ikke en løgns levetid. Hvis penge har gjort dig ensom, så prøv ikke at løse det ved at gøre dig materielt attraktiv for andre. Du er ganske vist sikker på at kunne stifte bekendtskaber på den måde, men det er falsk. Vi er på vej, og jeg glæder mig til den dag, hvor man ikke længere kan narre folk med penge, og hvor der ikke er meget at vinde ved at skrabe penge sammen, fordi alle er kloge nok til at gennemskue dig. Hold op med at drømme om dit eget slot, og begynd at dele kærlighed med dem, du elsker - og for den sags skyld også penge."
-    }
-  },
-  {
-    "id": "text-0615",
-    "groupId": "appearance-and-reputation",
-    "date": "2015-03-31T00:00:00.000Z",
-    "text": "I believe the reason many people find it hard to make the first steps in changing is that they Are afraid that noone will like them. Well, I do and so do many others. Money may be like an ever returning fashion, but clearly there are many who can see beyond that. Our hope lies with them.",
-    "coreMessage": "Fear of rejection may obstruct personal change, but people who value more than money offer acceptance and hope.",
-    "translations": {
-      "danish": "Jeg tror, at grunden til, at mange har svært ved at tage de første skridt mod forandring, er, at de er bange for, at ingen vil kunne lide dem. Men det kan jeg, og det kan mange andre også. Penge er måske som en mode, der bliver ved med at vende tilbage, men der er tydeligvis mange, som kan se ud over det. Vores håb ligger hos dem."
+      "danish": "Når penge har gjort nogen ensom, skyldes det ikke mangel på muligheder for bekendtskaber, men mangel på dybere forbindelser. Det kan være svært at ændre, fordi de frygter, at ingen vil holde af dem uden deres goder. Men det er netop den skal, de har opbygget, der forhindrer dem i at skabe dybere forbindelser. De må turde slippe den og møde andre uden deres materielle fordele, så de kan genfinde sig selv og lade andre vælge dem for dem, de er inde under."
     }
   },
   {
@@ -7655,7 +7635,7 @@
   },
   {
     "id": "text-0757",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "suitable-burdens-and-capacity",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Den der driver en opgave fremad ved hjælp af en systematik, kan påtage sig mere ansvar uden at pådrage sig ondt som resultat af overbebebyrdelse. Forsøg ikke at rumme alle sagsforhold i hovedet.",
     "coreMessage": "Systematic task management enables greater responsibility without overload; do not try to hold every detail in your head.",
@@ -7805,16 +7785,6 @@
     "coreMessage": "Avoid spending time now on matters that are better resolved later.",
     "translations": {
       "english": "Do not waste time on things that can best be resolved later."
-    }
-  },
-  {
-    "id": "text-0772",
-    "groupId": "prioritizing-what-matters",
-    "date": "2011-12-31T00:00:00.000Z",
-    "text": "Begynd med de nødvendige aktiviteter og inddrag derefter flere og flere aspekter.",
-    "coreMessage": "Begin with what is necessary, then progressively incorporate additional aspects of the work.",
-    "translations": {
-      "english": "Begin with the necessary activities, then gradually include more and more aspects."
     }
   },
   {
@@ -8033,7 +8003,7 @@
   },
   {
     "id": "text-0794",
-    "groupId": "appearance-and-reputation",
+    "groupId": "counsel-and-involvement-in-change",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Klarhed om rolle- og opgavefordeling mindsker rivaliseren og modarbejdelse af hinanden.",
     "coreMessage": "Clear divisions of roles and responsibilities reduce rivalry and mutual obstruction.",
@@ -9059,20 +9029,20 @@
     "id": "text-0896",
     "groupId": "dangerous-love",
     "date": "2025-12-04T14:07:56.000Z",
-    "text": "Character is best judged\nwhen there is a risk of scarcity.\nWhat do women choose then?\nDo they hold to love\nunder the shadow of scarcity?\nThat is the great test of life.\nOr do they betray the man they love,\nwho cannot promise security,\nor betray the man of wealth\nthey do not love?\nAll strength of character is good.\nAll betrayal is evil.\nThe women who choose love only\nwhen it carries no risk\nare not necessarily good,\nfor it may be\nthat they chose money first\nand love second,\nand their love stood no true test.",
-    "coreMessage": "The author treats threatened scarcity as a test of women's loyalty, distinguishing steadfast love from financially safe attachment and condemning betrayal in either direction.",
+    "text": "Character shows itself most clearly\nwhen there is a risk of scarcity.\nWhat does a woman choose then?\nDoes she hold fast to love\nin the shadow of scarcity?\nThat is love's great test.\n\nDoes she betray the man she loves\nbecause he cannot promise her security?\nOr does she rule out love from the start\nby choosing a wealthy man\nwhom she does not love,\nonly to end up betraying him too?\n\nA woman who chooses love only\nwhen it carries no risk\nhas not necessarily shown strength of character.\nPerhaps she chose money first\nand love second,\nso her love was never put\nto a real test.\n\nA woman who lacks the strength of character\nto put love first\nwill end up betraying.",
+    "coreMessage": "The author presents the risk of scarcity as a test of a woman's commitment to love, arguing that financially safe attachment does not prove strength of character and that failing to put love first leads to betrayal.",
     "translations": {
-      "danish": "Karakteren viser sig tydeligst,\nnår der er risiko for knaphed.\nHvad vælger kvinder da?\nHolder de fast i kærligheden\ni knaphedens skygge?\nDet er livets store prøve.\nEller svigter de den mand, de elsker,\nog som ikke kan love dem tryghed,\neller svigter de den velhavende mand,\nsom de ikke elsker?\nAl karakterstyrke er god.\nAlt svigt er ondt.\nKvinder, der kun vælger kærligheden,\nnår den ikke indebærer nogen risiko,\ner ikke nødvendigvis gode,\nfor måske valgte de\npengene først\nog kærligheden bagefter,\nså deres kærlighed aldrig blev sat på en virkelig prøve."
+      "danish": "Karakteren viser sig tydeligst,\nnår der er risiko for knaphed.\nHvad vælger en kvinde da?\nHolder hun fast i kærligheden\ni knaphedens skygge?\nDet er kærlighedens store prøve.\n\nSvigter hun den mand, hun elsker,\nfordi han ikke kan love hende tryghed?\nEller udelukker hun kærligheden fra starten\nved at vælge en velhavende mand,\nsom hun ikke elsker,\nog ender med også at svigte ham?\n\nEn kvinde, der kun vælger kærligheden,\nnår den ikke indebærer nogen risiko,\nhar ikke nødvendigvis vist karakterstyrke.\nMåske valgte hun pengene først\nog kærligheden bagefter,\nså hendes kærlighed aldrig blev sat\npå en virkelig prøve.\n\nDen kvinde, som ikke har karakterstyrke\ntil at sætte kærligheden højest,\nkommer til at svigte."
     }
   },
   {
     "id": "text-0897",
     "groupId": "dangerous-love",
     "date": "2025-12-04T12:43:19.000Z",
-    "text": "A woman may rightly assert\nthe strength of her character\nand dismiss notions of weakness\nor lower animalistic nature.\nYet if she is disloyal or promiscuous,\nher actions betray that claim.\nAnd if she calls the constant pursuit\nof a better man “strength,”\nshe confuses reliance and deep insecurity\nwith true character.",
+    "text": "A woman may rightly assert\nthe strength of her character\nand dismiss notions of weakness\nor of giving in to a lower nature.\nYet if she is disloyal or promiscuous,\nher actions betray that claim.\nAnd if she calls the constant pursuit\nof a better man “strength,”\nshe confuses reliance and deep insecurity\nwith true character.",
     "coreMessage": "The author argues that disloyalty, promiscuity, and continually seeking a better man contradict claims of strong character and can reflect deep insecurity.",
     "translations": {
-      "danish": "En kvinde kan med rette hævde sin karakterstyrke og afvise forestillinger om svaghed eller en lavere, dyrisk natur. Men hvis hun er illoyal eller promiskuøs, modsiger hendes handlinger den påstand. Og hvis hun kalder den konstante jagt på en bedre mand for »styrke«, forveksler hun afhængighed og dyb usikkerhed med ægte karakter."
+      "danish": "En kvinde kan med rette hævde sin karakterstyrke og afvise forestillinger om svaghed eller om at give efter for en lavere natur. Men hvis hun er illoyal eller promiskuøs, modsiger hendes handlinger den påstand. Og hvis hun kalder den konstante jagt på en bedre mand for »styrke«, forveksler hun afhængighed og dyb usikkerhed med ægte karakter."
     }
   },
   {
@@ -9209,10 +9179,10 @@
     "id": "text-0911",
     "groupId": "dangerous-love",
     "date": "2025-10-27T10:03:53.000Z",
-    "text": "If you’ve had a beautiful young woman\nand grown saturated by it,\nthe spell will break -\nand women will forever\nhave lost their magic over you.\nYou begin to see them\nfor what they truly are.\nAs a woman,\nyou’re free to live for yourself -\njust don’t expect any man\nto love or reward you for it.",
+    "text": "If you’ve had a beautiful young woman\nand grown saturated by it,\nthe spell will break -\nand women will forever\nhave lost their magic over you.\nYou begin to see them\nfor what they truly are.\nAs a woman,\nyou’re free to live for your own sake,\njust don’t expect any man\nto love or reward you for it.",
     "coreMessage": "The author claims becoming sated with youthful female beauty permanently breaks its spell and warns women not to expect love as a reward for self-interest.",
     "translations": {
-      "danish": "Hvis du har haft en smuk ung kvinde\nog efterhånden er blevet mæt af det,\nhæves fortryllelsen –\nog kvinder vil for altid have mistet deres magi over dig.\nDu begynder at se dem,\nsom de virkelig er.\nSom kvinde\ner du fri til at leve for dig selv –\ndu skal bare ikke forvente, at nogen mand\nvil elske eller belønne dig for det."
+      "danish": "Hvis du har haft en smuk ung kvinde\nog efterhånden er blevet mæt af det,\nhæves fortryllelsen –\nog kvinder vil for altid have mistet deres magi over dig.\nDu begynder at se dem,\nsom de virkelig er.\nSom kvinde\ner du fri til at leve for din egen skyld,\ndu skal bare ikke forvente, at nogen mand\nvil elske eller belønne dig for det."
     }
   },
   {
@@ -9541,12 +9511,12 @@
   },
   {
     "id": "text-0944",
-    "groupId": "priority-of-relationships",
+    "groupId": "dangerous-love",
     "date": "2025-08-30T21:34:39.000Z",
-    "text": "My thought process\nif I were younger and looking for a woman:\n\nIf she doesn’t want to be with me\nfor the rest of her life - no matter what -\nI’m not interested.\nWe’d have to be on the same team,\nworking toward the lasting good\nof each other.\nWalking away from the closest,\nmost invested person in your life\nis a damning thing to do.\n\nI have a great life.\nWhy would I invest time and energy\nin someone who can’t be counted on,\nwho has one foot out the door,\nand brings stress and drama?\nThat’s a self-defeating waste,\nthat serves no purpose.\nIt’s ridiculous.\nIf I’m going to build something with her,\nshe’d better be loyal.\nAnd I can sense that from afar.\n\nToday, as an older man,\nI can say with certainty:\nif you had connected with me back then,\nstood by me,\nand supported me all the way to now -\nyou’d be living a very good life.\nFew would have done that.\nBut it would have been well worth it.",
-    "coreMessage": "The author insists on unconditional lifelong romantic loyalty and mutual commitment, rejects unreliable partnerships, and believes steadfast support of him would have yielded a very good life.",
+    "text": "If a woman does not want to be with her husband\nfor the rest of her life - no matter what -\nshe should not be his wife.\nPartners must be on the same team\nand work for each other's lasting good.\nIt is a condemnable act\nto leave the person closest to you\nand most invested in your life.\n\nWhy should a capable and upright man\ninvest time and energy\nin someone he cannot count on,\nwho already has one foot out the door\nand brings stress and drama?\nIt is a self-destructive waste\nthat serves no purpose.\nIt is absurd.\nTo build something with her,\nshe must be loyal.\n\nThis entails understanding\nthat the path to a good life is\nto stand by the man\nshe commits herself to\nand support him all the way.\nMany will not hold fast to this,\nbut it will all be worth it\nin the end.",
+    "coreMessage": "The author presents unconditional lifelong marital loyalty and working for each other's lasting good as essential, arguing that a woman's steadfast support of a capable, upright husband leads to a good life.",
     "translations": {
-      "danish": "Sådan ville jeg tænke,\nhvis jeg var yngre og ledte efter en kvinde:\n\nHvis hun ikke vil være sammen med mig\nresten af livet - uanset hvad -\ner jeg ikke interesseret.\nVi skulle være på samme hold\nog arbejde for hinandens varige bedste.\nDet er en fordømmelig handling\nat forlade den person, der står dig nærmest\nog er mest engageret i dit liv.\n\nJeg har et fantastisk liv.\nHvorfor skulle jeg investere tid og energi\ni en, jeg ikke kan regne med,\nsom allerede har det ene ben ude ad døren\nog bringer stress og drama med sig?\nDet er et selvdestruktivt spild,\nder intet formål tjener.\nDet er absurd.\nHvis jeg skal bygge noget sammen med hende,\nskal hun være loyal.\nOg det kan jeg mærke på lang afstand.\n\nI dag, som ældre mand,\nkan jeg sige med sikkerhed:\nHvis du havde knyttet dig til mig dengang,\nstået ved min side\nog støttet mig hele vejen frem til nu,\nville du leve et rigtig godt liv.\nDet er der få, der ville have gjort.\nMen det ville have været det hele værd."
+      "danish": "Vil en kvinde ikke være sammen med sin mand\nresten af livet - uanset hvad -\nbør hun ikke være hans hustru.\nMan skal være på samme hold\nog arbejde for hinandens varige bedste.\nDet er en fordømmelig handling\nat forlade den person, der står én nærmest\nog er mest engageret i ens liv.\n\nHvorfor skulle en dygtig og retskaffen mand\ninvestere tid og energi\ni en, han ikke kan regne med,\nsom allerede har det ene ben ude ad døren\nog bringer stress og drama med sig?\nDet er et selvdestruktivt spild,\nder intet formål tjener.\nDet er absurd.\nFor at kunne bygge noget sammen med hende,\nskal hun være loyal.\n\nDet indebærer en forståelse af,\nat vejen til et godt liv er\nat blive ved siden af ham,\nhun knytter sig til,\nog støtte ham hele vejen.\nMange vil ikke holde fast ved det,\nmen det vil være det hele værd\ni sidste ende."
     }
   },
   {
@@ -9887,10 +9857,10 @@
     "id": "text-0978",
     "groupId": "gods-recognition-or-mans",
     "date": "2025-05-26T17:40:45.000Z",
-    "text": "The wise believer knows:\nGod is not here to control our thoughts,\nnor is His patience without end.\nIt is up to us to seek Him and love Him\nwith all our heart, mind and soul,\nif we desire His blessings.\nHe longs to shower us with good things -\nif only we choose to walk in His ways.",
+    "text": "The wise believer knows:\nGod is not here to control our thoughts,\nbut His patience is not endless either.\nIt is up to us to seek Him and love Him\nwith all our heart, mind and soul,\nif we desire His blessings.\nHe longs to shower us with good things,\nif only we choose to walk in His ways.",
     "coreMessage": "God does not control our thoughts or wait indefinitely; receiving His desired blessings requires freely seeking, loving, and following Him wholeheartedly.",
     "translations": {
-      "danish": "Den vise troende ved:\nGud er ikke her for at kontrollere vores tanker,\nog Hans tålmodighed varer heller ikke evigt.\nDet er op til os at søge Ham og elske Ham\naf hele vores hjerte, sind og sjæl,\nhvis vi ønsker Hans velsignelser.\nHan længes efter at overøse os med gode ting -\nhvis vi blot vælger at følge Hans veje."
+      "danish": "Den vise troende ved:\nGud er ikke her for at kontrollere vores tanker,\nmen Hans tålmodighed varer heller ikke evigt.\nDet er op til os at søge Ham og elske Ham\naf hele vores hjerte, sind og sjæl,\nhvis vi ønsker Hans velsignelser.\nHan længes efter at overøse os med gode ting,\nhvis vi blot vælger at følge Hans veje."
     }
   },
   {
@@ -10259,10 +10229,10 @@
     "id": "text-1015",
     "groupId": "dangerous-love",
     "date": "2025-03-02T12:17:00.000Z",
-    "text": "If a woman in her mid-thirties\nsuddenly becomes very Christian,\nit is almost certainly false virtue.\nIf it happened earlier, it could be genuine.\nBut now, she is no longer attractive\nand doesn't fare well in the streets anymore.\nSo, she does it to attract someone\nto at least create a mundane lifestyle with.\nThe man is not the love of her life\nbut someone who is tolerated\nas long as she needs him\nto pay the bills and share his savings with her.\nHer chaotic and destructive approach\nto sharing life together\nreveals her character early on.\nAnd she will discard him\nby the time she sees her financial exit.",
-    "coreMessage": "The author portrays sudden Christian devotion in women in their mid-thirties as almost certainly a financial marriage strategy, anticipating exploitation and eventual abandonment.",
+    "text": "When a woman in her mid-thirties\nsuddenly becomes very Christian,\nit is most often false piety.\nHad it happened earlier,\nit would probably have been more sincere.\nBut now, she is no longer attractive\nand doesn't fare well in the streets anymore.\nSo, she does it to attract someone\nto at least create a mundane lifestyle with.\nThe man is not the love of her life\nbut someone who is tolerated\nas long as she needs him\nto pay the bills and share his savings with her.\nHer chaotic and destructive approach\nto sharing life together\nreveals her character early on.\nAnd she will discard him\nby the time she sees her financial exit.",
+    "coreMessage": "The author portrays sudden Christian devotion in women in their mid-thirties as most often a financial marriage strategy, suggesting earlier devotion would probably have been more sincere and anticipating exploitation and eventual abandonment.",
     "translations": {
-      "danish": "Hvis en kvinde i midten af trediverne\npludselig bliver meget kristen,\ner det næsten helt sikkert falsk fromhed.\nHvis det skete tidligere, kunne det være oprigtigt.\nMen nu er hun ikke længere attraktiv\nog klarer sig ikke længere godt på datingmarkedet.\nDerfor gør hun det for at tiltrække en,\nhun i det mindste kan skabe en almindelig hverdag med.\nManden er ikke hendes livs kærlighed,\nmen en, hun tolererer,\nså længe hun har brug for ham\ntil at betale regningerne og dele sin opsparing med hende.\nHendes kaotiske og destruktive tilgang\ntil at dele livet med en anden\nafslører tidligt hendes karakter.\nOg hun vil skille sig af med ham,\nså snart hun får øje på sin økonomiske udvej."
+      "danish": "Når en kvinde i midten af trediverne\npludselig bliver meget kristen,\ner det oftest falsk fromhed.\nVar det sket tidligere,\nhavde det nok været mere oprigtigt.\nMen nu er hun ikke længere attraktiv\nog klarer sig ikke længere godt på datingmarkedet.\nDerfor gør hun det for at tiltrække en,\nhun i det mindste kan skabe en almindelig hverdag med.\nManden er ikke hendes livs kærlighed,\nmen en, hun tolererer,\nså længe hun har brug for ham\ntil at betale regningerne og dele sin opsparing med hende.\nHendes kaotiske og destruktive tilgang\ntil at dele livet med en anden\nafslører tidligt hendes karakter.\nOg hun vil skille sig af med ham,\nså snart hun får øje på sin økonomiske udvej."
     }
   },
   {
@@ -10749,10 +10719,10 @@
     "id": "text-1064",
     "groupId": "dangerous-love",
     "date": "2024-12-13T14:17:04.000Z",
-    "text": "Men tend to think that women bond deeply.\nHowever, this is just a projection,\nbecause men want them to\nin order to not waste resources\non provisioning and children.\nWomen actually prefer\nwhoever provides best for them,\nand switching loyalty quickly\nfeels natural to them.\nWhat women don't want\nis to be abandoned without resources.\nYou can imagine what culture\nwould look like without religion:\nNo loyal wife, no children.\nNo loyal man, no children.",
-    "coreMessage": "The author claims women prioritize provision over lasting attachment and presents religion as necessary to sustain mutual loyalty and family formation.",
+    "text": "Men tend to think that forming deep bonds is part of women's instinctive nature.\nHowever, this is just a projection,\nbecause men want them to\nin order to not waste resources\non provisioning and children.\nWomen actually prefer\nwhoever provides best for them,\nand switching loyalty quickly\nfeels natural to them.\nWhat women don't want\nis to be abandoned without resources.\nYou can imagine what culture\nwould look like without faith and cultural formation:\nWithout a faithful wife, a man would not want children.\nWithout a faithful husband, a woman would not want children.",
+    "coreMessage": "The author disputes that deep attachment is instinctive for women, claims they prioritize provision, and presents faith and cultural formation as sustaining the mutual fidelity on which willingness to have children depends.",
     "translations": {
-      "danish": "Mænd har en tendens til at tro, at kvinder knytter sig dybt.\nMen det er blot en projektion,\nfordi mænd ønsker, at de gør det,\nfor ikke at spilde ressourcer på forsørgelse og børn.\nKvinder foretrækker i virkeligheden\nden, der forsørger dem bedst,\nog det føles naturligt for dem\nhurtigt at skifte loyalitet.\nDet, kvinder ikke ønsker,\ner at blive forladt uden ressourcer.\nMan kan forestille sig, hvordan kulturen\nville se ud uden religion:\nIngen trofast hustru, ingen børn.\nIngen trofast mand, ingen børn."
+      "danish": "Mænd har en tendens til at tro, at det ligger i kvinders umiddelbare natur at knytte sig dybt.\nMen det er blot en projektion,\nfordi mænd ønsker, at de gør det,\nfor ikke at spilde ressourcer på forsørgelse og børn.\nKvinder foretrækker i virkeligheden\nden, der forsørger dem bedst,\nog det føles naturligt for dem\nhurtigt at skifte loyalitet.\nDet, kvinder ikke ønsker,\ner at blive forladt uden ressourcer.\nMan kan forestille sig, hvordan kulturen\nville se ud uden tro og kulturel dannelse:\nUden en trofast hustru ville manden ikke ønske sig børn.\nUden en trofast mand ville kvinden ikke ønske sig børn."
     }
   },
   {
@@ -10909,10 +10879,10 @@
     "id": "text-1080",
     "groupId": "dangerous-love",
     "date": "2024-11-22T22:45:10.000Z",
-    "text": "Even the most conservative wife\nwill leave you if she feels like it\nand act manipulatively\nby making up false stories, \ntrying to drain your finances\nand playing the victim card\nin the divorce legal system.\nThis behavior is about character,\nnot political or religious affiliation.",
+    "text": "Even the most conservative wife\nmay choose to leave you if she feels like it\nand act manipulatively\nby making up false stories, \ntrying to drain your finances\nand playing the victim card\nin the divorce legal system.\nThis behavior is about character,\nnot political or religious affiliation.",
     "coreMessage": "The author warns that even conservative wives may abandon and financially exploit husbands through false claims, because character matters more than political or religious affiliation.",
     "translations": {
-      "danish": "Selv den mest konservative hustru\nvil forlade dig, hvis hun har lyst til det,\nog opføre sig manipulerende\nved at finde på falske historier,\nprøve at lænse din økonomi\nog spille offerkortet\ni skilsmissesystemet.\nDenne adfærd handler om karakter,\nikke om politisk eller religiøst tilhørsforhold."
+      "danish": "Selv den mest konservative hustru\nkan finde på at forlade dig, hvis hun har lyst til det,\nog opføre sig manipulerende\nved at finde på falske historier,\nprøve at lænse din økonomi\nog spille offerkortet\ni skilsmissesystemet.\nDenne adfærd handler om karakter,\nikke om politisk eller religiøst tilhørsforhold."
     }
   },
   {
@@ -10989,10 +10959,10 @@
     "id": "text-1088",
     "groupId": "dangerous-love",
     "date": "2024-11-15T20:51:28.000Z",
-    "text": "If something is a bit off with your bed,\nyour potential spouse, or anything else\nthat you will depend on every day,\nremove it from your life.\nIt is only fair to make the right choice\nwith something important in your life.\nIf it doesn't begin right,\nit will certainly not end well.",
-    "coreMessage": "Reject early signs of unsuitability in a prospective spouse or anything relied on daily; the author treats a bad beginning as foretelling a bad outcome.",
+    "text": "If something is a bit off with your bed,\nyour potential spouse, or anything else\nthat you will depend on every day,\nremove it from your life.\nIt is only fair to make the right choice\nwith something important in your life.\nIf it doesn't begin right,\nit probably won't end well either.",
+    "coreMessage": "Reject early signs of unsuitability in a prospective spouse or anything relied on daily; the author regards a bad beginning as indicating a likely bad outcome.",
     "translations": {
-      "danish": "Hvis der er noget, der ikke helt fungerer ved din seng, en potentiel ægtefælle eller noget andet, du kommer til at være afhængig af hver dag, så fjern det fra dit liv. Det er kun rimeligt at træffe det rigtige valg, når det gælder noget så vigtigt i dit liv. Begynder det ikke godt, ender det bestemt heller ikke godt."
+      "danish": "Hvis der er noget, der ikke helt fungerer ved din seng, en potentiel ægtefælle eller noget andet, du kommer til at være afhængig af hver dag, så fjern det fra dit liv. Det er kun rimeligt at træffe det rigtige valg, når det gælder noget så vigtigt i dit liv. Begynder det ikke godt, ender det sikkert heller ikke godt."
     }
   },
   {
@@ -11079,10 +11049,10 @@
     "id": "text-1097",
     "groupId": "dangerous-love",
     "date": "2024-10-29T00:54:06.000Z",
-    "text": "As a grown, mature man,\nthere is no chance \nthat a woman you meet in her mid-thirties\nwill be able to bond with you\nor reciprocate true commitment,\ngiven her past.\nShe is set in her ways\nand will see you\nas little more than a pastime\nand a source of resources.",
-    "coreMessage": "The author claims women encountered in their mid-thirties cannot reciprocate mature commitment because their past leaves them treating men as entertainment and resources.",
+    "text": "As a grown, mature man,\nthere is little chance\nthat a woman you meet in her mid-thirties\nwill be able to bond with you\nor reciprocate true commitment\ngiven her past.\nShe is set in her ways\nand will see you\nas little more than a pastime\nand a source of resources.",
+    "coreMessage": "The author claims women encountered in their mid-thirties are unlikely to reciprocate mature commitment because their past leaves them treating men as entertainment and resources.",
     "translations": {
-      "danish": "Som voksen og moden mand\ner der ingen chance for,\nat en kvinde, du møder i midten af trediverne,\nvil kunne knytte sig til dig\neller gengælde et ægte engagement,\ni lyset af hendes fortid.\nHun er fastlåst i sine vaner\nog vil betragte dig\nsom lidt mere end et tidsfordriv\nog en kilde til ressourcer."
+      "danish": "Som voksen og moden mand\ner der ringe chance for,\nat en kvinde, du møder i midten af trediverne,\nvil kunne knytte sig til dig\neller gengælde et ægte engagement\ni lyset af hendes fortid.\nHun er fastlåst i sine vaner\nog vil betragte dig\nsom lidt mere end et tidsfordriv\nog en kilde til ressourcer."
     }
   },
   {
@@ -11161,10 +11131,10 @@
     "id": "text-1105",
     "groupId": "dangerous-love",
     "date": "2024-10-12T22:17:40.000Z",
-    "text": "One of the hardest things in life\nis realizing that people you love\nthink they are chasing their happiness,\nwhen in fact, they are headed\nfor eternal torment.\nUnknowingly, they are destroying their lives\nby not recognizing the true God.\nJustice is such a bitch.\nLord, let me save them.",
-    "coreMessage": "The speaker grieves loved ones unknowingly pursuing eternal torment rather than happiness through failure to recognize the true God, and asks to save them.",
+    "text": "One of the hardest things in life\nis realizing that people you love\nthink they are chasing their happiness,\nwhen in fact, they are headed\nfor eternal torment.\nUnknowingly, they are destroying their lives\nby not recognizing the true God.\nJustice can be merciless.\nLord, if only they could be saved.",
+    "coreMessage": "The speaker grieves loved ones unknowingly pursuing eternal torment rather than happiness through failure to recognize the true God, reflects that justice can be merciless, and longs for their salvation.",
     "translations": {
-      "danish": "Noget af det sværeste i livet er at indse, at mennesker, du elsker, tror, de søger lykken, mens de i virkeligheden er på vej mod evig pine. Uden at vide det ødelægger de deres liv ved ikke at anerkende den sande Gud. Retfærdigheden er fandeme ubarmhjertig. Herre, lad mig frelse dem."
+      "danish": "Noget af det sværeste i livet er at indse, at mennesker, du elsker, tror, de søger lykken, mens de i virkeligheden er på vej mod evig pine. Uden at vide det ødelægger de deres liv ved ikke at anerkende den sande Gud. Retfærdigheden kan være ubarmhjertig. Herre, bare de kunne frelses."
     }
   },
   {
@@ -11315,10 +11285,10 @@
     "id": "text-1120",
     "groupId": "dangerous-love",
     "date": "2024-09-21T21:02:02.000Z",
-    "text": "As a man, you should stay away\nfrom a strong woman,\nor you may risk your life\nor many years of it.\nHer pride and delusion will prevent her\nfrom seeing that her man is superior to her\nin every aspect required for leadership.\nHer essence is a deception.\nShe doesn’t even exist.",
+    "text": "As a man, you should stay away\nfrom a strong woman,\nor you may risk your life\nor many years of it.\nHer pride and delusion will prevent her\nfrom seeing that you are superior to her\nin the areas necessary for leadership.\nHer essence is a deception.\nShe doesn’t even exist.",
     "coreMessage": "The author urges men to avoid strong women as potentially life-destroying, claiming their pride prevents recognition of male superiority in leadership.",
     "translations": {
-      "danish": "Som mand bør du holde dig væk\nfra en stærk kvinde,\nellers risikerer du livet\neller mange år af det.\nHendes stolthed og vrangforestillinger vil forhindre hende\ni at se, at hendes mand er hende overlegen\npå alle områder, der er nødvendige for lederskab.\nHendes væsen er et bedrag.\nHun eksisterer ikke engang."
+      "danish": "Som mand bør du holde dig væk\nfra en stærk kvinde,\nellers risikerer du livet\neller mange år af det.\nHendes stolthed og vrangforestillinger vil forhindre hende\ni at se, at du er hende overlegen\npå de områder, der er nødvendige for lederskab.\nHendes væsen er et bedrag.\nHun eksisterer ikke engang."
     }
   },
   {
@@ -11753,10 +11723,10 @@
     "id": "text-1163",
     "groupId": "appearance-and-reputation",
     "date": "2024-07-11T10:44:10.000Z",
-    "text": "Youth carries much promise.\nOlder age reveals much of a character.\nBut a man is known by his end.",
-    "coreMessage": "Youth offers promise and age reveals character, but a person's end ultimately defines how they are known.",
+    "text": "Youth carries much promise.\nOlder age reveals much of a character.\nBut a man should be known by his end.",
+    "coreMessage": "Youth offers promise and age reveals character, but a person should ultimately be known by their end.",
     "translations": {
-      "danish": "Ungdommen rummer store potentialer.\nAlderdommen afslører meget om et menneskes karakter.\nMen et menneske kendes på sit endeligt."
+      "danish": "Ungdommen rummer store potentialer.\nAlderdommen afslører meget om et menneskes karakter.\nMen et menneske skal kendes på sit endeligt."
     }
   },
   {
@@ -12023,10 +11993,10 @@
     "id": "text-1190",
     "groupId": "dangerous-love",
     "date": "2024-05-21T09:48:06.000Z",
-    "text": "A father raising a daughter\ntoo much in his own masculine image\ncan be perilous.\nIt may lead to the creation\nof a rebellious woman\nwho is simultaneously\nnot competitive enough to succeed\nand not amenable enough to submit.",
-    "coreMessage": "The author warns that overly masculine upbringing can leave daughters rebellious, insufficiently competitive to succeed, and unwilling to submit.",
+    "text": "A father raising a daughter\ntoo much in his own masculine image\ncan be perilous.\nIt may lead to the creation\nof a rebellious woman\nwho is simultaneously\nnot strong enough to succeed\nand not amenable enough to submit.",
+    "coreMessage": "The author warns that overly masculine upbringing can leave daughters rebellious, insufficiently strong to succeed, and unwilling to submit.",
     "translations": {
-      "danish": "Det kan være farligt,\nhvis en far opdrager sin datter alt for meget\ni sit eget maskuline billede.\nDet kan føre til, at hun bliver en oprørsk kvinde,\nsom hverken er konkurrencedygtig nok til at få succes\neller føjelig nok til at underordne sig."
+      "danish": "Det kan være farligt,\nhvis en far opdrager sin datter alt for meget\ni sit eget maskuline billede.\nDet kan føre til, at hun bliver en oprørsk kvinde,\nsom hverken er stærk nok til at få succes\neller føjelig nok til at underordne sig."
     }
   },
   {
@@ -12043,10 +12013,10 @@
     "id": "text-1192",
     "groupId": "the-evil-within",
     "date": "2024-05-20T20:42:37.000Z",
-    "text": "Those who are smart enough to be evil\nbut too stupid to be good, \nwill typically justify their actions\nsaying that if someone\nis weak enough to follow them,\nit cannot be a good person, \nso they have a right\nto treat that person badly.",
+    "text": "Those who are smart enough to exploit others\nbut too stupid to be good, \nwill typically justify their actions\nsaying that if someone\nis weak enough to follow them,\nit cannot be a good person, \nso they have a right\nto treat that person badly.",
     "coreMessage": "Manipulators may justify mistreating followers by claiming that anyone weak enough to follow them cannot be good and therefore deserves abuse.",
     "translations": {
-      "danish": "De, der er kloge nok til at være onde, men for dumme til at være gode, vil typisk retfærdiggøre deres handlinger ved at sige, at hvis nogen er svag nok til at følge dem, kan vedkommende ikke være et godt menneske, og derfor har de ret til at behandle vedkommende dårligt."
+      "danish": "De, der er kloge nok til at udnytte andre, men for dumme til at være gode, vil typisk retfærdiggøre deres handlinger ved at sige, at hvis nogen er svag nok til at følge dem, kan vedkommende ikke være et godt menneske, og derfor har de ret til at behandle vedkommende dårligt."
     }
   },
   {
@@ -12499,10 +12469,10 @@
     "id": "text-1237",
     "groupId": "the-good-and-the-bad-servant",
     "date": "2024-03-07T22:14:25.000Z",
-    "text": "One of my first jobs\nincluded cleaning toilets.\nI would scrub them so clean\nthat people raced to use them\nafter I was done.\nLater in life, I realized\nthat nobody cleans toilets like that.\nI had been a fool.\nBut my conscientiousness meant\nthat I never had to clean a toilet again.",
-    "coreMessage": "The speaker's unusually conscientious toilet cleaning seemed naive in retrospect, yet that work ethic enabled advancement beyond ever needing to do it again.",
+    "text": "One of my first jobs\nincluded cleaning toilets.\nI would scrub them so clean\nthat people raced to use them\nafter I was done.\nLater in life, I realized\nthat nobody cleans toilets like that.\nI had been a fool.\nBut my conscientiousness meant\nthat I no longer had to clean toilets.",
+    "coreMessage": "The speaker's unusually conscientious toilet cleaning seemed naive in retrospect, yet that work ethic enabled advancement so that cleaning toilets was no longer necessary.",
     "translations": {
-      "danish": "Et af mine første job\nvar at gøre toiletter rene.\nJeg skrubbede dem så grundigt,\nat folk skyndte sig at bruge dem,\nså snart jeg var færdig.\nSenere i livet indså jeg,\nat ingen gør toiletter så rene.\nJeg havde været en nar.\nMen min samvittighedsfuldhed betød,\nat jeg aldrig behøvede at gøre rent på et toilet igen."
+      "danish": "Et af mine første job\nvar at gøre toiletter rene.\nJeg skrubbede dem så grundigt,\nat folk skyndte sig at bruge dem,\nså snart jeg var færdig.\nSenere i livet indså jeg,\nat ingen gør toiletter så rene.\nJeg havde været en nar.\nMen min samvittighedsfuldhed betød,\nat jeg ikke længere behøvede at gøre toiletter rene."
     }
   },
   {
@@ -12852,7 +12822,7 @@
     "text": "If someone needs to control \nthe narrative of all conversations,\nthe person is hiding a lot\nand would loose everything\nif the the lukewarm crap behind the varnish\nwas revealed.",
     "coreMessage": "Compulsive control over every conversation's narrative is portrayed as protecting extensive concealed failings whose exposure would destroy the person's position.",
     "translations": {
-      "danish": "Hvis nogen har behov for at kontrollere fortællingen i alle samtaler, skjuler personen meget og ville miste alt, hvis det lunkne sludder bag fernissen blev afsløret."
+      "danish": "Hvis nogen har behov for at kontrollere fortællingen i alle samtaler, skjuler personen meget og ville miste alt, hvis det lunkne møg bag fernissen blev afsløret."
     }
   },
   {
@@ -12969,10 +12939,10 @@
     "id": "text-1284",
     "groupId": "dangerous-love",
     "date": "2023-12-01T11:49:23.000Z",
-    "text": "A woman who is being a whore, is effectively broken inside. If it is bad, a walking dead.",
-    "coreMessage": "The author portrays female promiscuity as inner brokenness that, in severe cases, amounts to a living death.",
+    "text": "A woman who is being a whore, is effectively broken inside. If it is bad, she is like the living dead.",
+    "coreMessage": "The author portrays female promiscuity as inner brokenness that, in severe cases, resembles a living death.",
     "translations": {
-      "danish": "En kvinde, der opfører sig som en luder,\ner i praksis ødelagt indeni.\nHvis det er slemt, er hun en levende død."
+      "danish": "En kvinde, der opfører sig som en luder,\ner i praksis ødelagt indeni.\nEr det slemt, er hun som en levende død."
     }
   },
   {
@@ -12992,7 +12962,7 @@
     "text": "If you love someone you will try to prove the devil is wrong about them and support a brighter future for them - not the opposite.",
     "coreMessage": "Loving someone means challenging the devil's negative claims about them and supporting a brighter future rather than undermining it.",
     "translations": {
-      "danish": "Elsker du nogen, vil du forsøge\nat vise, at djævelen tager fejl om dem,\nog støtte en lysere fremtid for dem -\nikke gøre det modsatte."
+      "danish": "Elsker du nogen, vil du forsøge\nat vise, at djævelen tager fejl om dem,\nog støtte en lysere fremtid for dem,\nikke gøre det modsatte."
     }
   },
   {
@@ -13099,10 +13069,10 @@
     "id": "text-1297",
     "groupId": "dangerous-love",
     "date": "2023-11-01T08:55:39.000Z",
-    "text": "Lessons a dog can teach you (that you might not want to learn 😁) 1:\nIf you forget about your ego, \nand simply focus on the goal,\nand distinguish sharply between what serves it\nand what doesn't, \nthen pleasing and using your charm\ncan get you many privileges.",
-    "coreMessage": "Setting ego aside and focusing on what serves your goal reveals how pleasing behavior and charm can secure privileges.",
+    "text": "Lessons a dog can teach you (that you might not want to learn, but that some women practice) 1:\nIf you forget about your dignity, \nand simply focus on the goal,\nand distinguish sharply between what serves it\nand what doesn't, \nthen pleasing and using your charm\ncan get you many privileges.",
+    "coreMessage": "The author presents setting dignity aside and using pleasing behavior and charm to secure advantages as a goal-oriented strategy illustrated by dogs and practiced by some women.",
     "translations": {
-      "danish": "Lektioner, en hund kan lære dig (som du måske ikke har lyst til at lære 😁) 1:\nHvis du glemmer dit ego\nog blot fokuserer på målet\nog skelner skarpt mellem det, der hjælper dig med at nå det,\nog det, der ikke gør,\nså kan det at behage andre og bruge din charme\ngive dig mange fordele."
+      "danish": "Lektioner, en hund kan lære dig (som du måske ikke har lyst til at lære, men som nogle kvinder praktiserer) 1:\n\nHvis du glemmer din værdighed\n\nog blot fokuserer på målet\n\nog skelner skarpt mellem det, der hjælper dig med at nå det,\n\nog det, der ikke gør,\n\nså kan det at behage andre og bruge din charme\n\ngive dig mange fordele."
     }
   },
   {
@@ -13324,7 +13294,7 @@
     "text": "It is false virtue to spare animals' lives by not eating meet, if you put yourself way ahead of others in your dealings with people.",
     "coreMessage": "Avoiding meat to spare animals is portrayed as false virtue when accompanied by selfishly placing oneself far above others in human dealings.",
     "translations": {
-      "danish": "Det er falsk dyd at skåne dyrenes liv ved ikke at spise kød, hvis du i din omgang med andre sætter dig selv langt over dem."
+      "danish": "Det er falsk dyd at skåne dyrenes liv ved ikke at spise kød, hvis du i din omgang med andre mennesker sætter dig selv langt over dem."
     }
   },
   {
@@ -13737,10 +13707,10 @@
     "id": "text-1360",
     "groupId": "priority-of-relationships",
     "date": "2023-08-31T13:19:26.000Z",
-    "text": "Don't miss the great moments in your children's lives. Would you rather have a child with a larger inheritance or a child with more confidence.",
-    "coreMessage": "Being present for children's important moments and building their confidence matters more than leaving them a larger inheritance.",
+    "text": "Don't miss the great moments in your children's lives. Would you rather have a child with a larger inheritance or a child with greater self-worth?",
+    "coreMessage": "Being present for children's important moments and building their self-worth matters more than leaving them a larger inheritance.",
     "translations": {
-      "danish": "Gå ikke glip af de store øjeblikke\ni dine børns liv.\nVil du hellere have et barn med en større arv\neller et barn med mere selvtillid?"
+      "danish": "Gå ikke glip af de store øjeblikke\ni dine børns liv.\nVil du hellere have et barn med en større arv\neller et barn med mere selvværd?"
     }
   },
   {
@@ -13846,7 +13816,7 @@
   },
   {
     "id": "text-1371",
-    "groupId": "gods-recognition-or-mans",
+    "groupId": "seeking-safety-in-this-world-or-the-next",
     "date": "2023-08-24T09:02:58.000Z",
     "text": "No one cares about presidents, kings and famous or rich people when they are dead. They are not dearly missed. It literally doesn't count. How much did you love? You have to distinguish between this world and God's kingdom.",
     "coreMessage": "The author dismisses posthumous status and celebrity as spiritually meaningless, insisting that love, not worldly rank, counts in God's kingdom.",
@@ -13952,6 +13922,16 @@
     "coreMessage": "Showing care and love under the world's cursed conditions is a greater achievement than responding with fear and arduous toil alone.",
     "translations": {
       "english": "It is no particular achievement to face the world's curse with fear and arduous toil alone.\nIt is a greater achievement to show care and love under these conditions."
+    }
+  },
+  {
+    "id": "text-1382",
+    "groupId": "appearance-and-reputation",
+    "date": "2026-12-15T00:00:00.000Z",
+    "text": "Det er let at finde steder, hvor en smuk kvinde med en ringe karakter ikke får lov at træde frem, men svært at finde steder, hvor en smuk karakter ikke anses for værdig til det.",
+    "coreMessage": "Physical beauty does not guarantee being allowed to step forward when character is poor, whereas beautiful character is widely considered worthy of doing so.",
+    "translations": {
+      "english": "It is easy to find places where a beautiful woman of poor character is not allowed to step forward, but difficult to find places where a beautiful character is not considered worthy of doing so."
     }
   }
 ]
