@@ -323,7 +323,7 @@
   },
   {
     "id": "text-0032",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "generosity-and-gratitude",
     "date": "2022-03-31T00:00:00.000Z",
     "text": "Hold af det du har og det du står i, for ikke at blive led ved det. Og begær ikke andre ting, for ikke at føle at du mangler noget.",
     "coreMessage": "Appreciating your possessions and present circumstances prevents weariness, while resisting covetousness keeps you from feeling deprived.",
@@ -539,7 +539,7 @@
   },
   {
     "id": "text-0053",
-    "groupId": "strength-from-god",
+    "groupId": "leadership-and-humility",
     "date": "2021-10-31T00:00:00.000Z",
     "text": "Man kan ikke ikke som leder have højere tanker om sig selv end om sine ansatte uden samtidig at have lavere tanker om dem. En leder skal afstå fra dette hovmod ved at anskue sig selv som en tjener.",
     "coreMessage": "Leaders who elevate themselves above employees necessarily diminish them; viewing leadership as service counters that arrogance.",
@@ -1045,7 +1045,7 @@
   },
   {
     "id": "text-0103",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "gods-and-mans-teachings",
     "date": "2020-12-31T00:00:00.000Z",
     "text": "Tro har altid virket, før og efter videnskabens indtog. Videnskaben er derimod et forsøg på at underlægge virkeligheden menneskets begrænsede tankekraft. Derfor ser man stadig en større sandhed og rammer mere præcist ved at stå ved sine grundlæggende antagelser og basere sine holdninger på tro. Troen vækker større begejstring og giver os en bedre kontakt til os selv end videnskabens fragmenterede sandhed.",
     "coreMessage": "The author presents faith as an enduring route to greater truth, accuracy, enthusiasm, and self-connection than science, which is portrayed as fragmented by limited human reasoning.",
@@ -1199,7 +1199,7 @@
   },
   {
     "id": "text-0118",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "gods-and-mans-teachings",
     "date": "2020-11-30T00:00:00.000Z",
     "text": "Der er nogle, som går fra at være dumme uden uddannelse til at være uddannet dumme. Det er vanen med at tænke selv, som giver forstand.",
     "coreMessage": "Education alone cannot cure foolishness; understanding develops through the habit of independent thought.",
@@ -1569,12 +1569,12 @@
   },
   {
     "id": "text-0155",
-    "groupId": "friendship-and-chosen-connection",
+    "groupId": "prioritizing-what-matters",
     "date": "2020-03-31T00:00:00.000Z",
-    "text": "Sig farvel til hamsterhøjborgen, hvor man er adskilt fra naturen og fra hinanden og fra selve meningen med livet. Tag på landet, hvor man kender og hjælper hinanden og med opfindsomhed og arbejdsomhed definerer sin egen tilværelse.",
-    "coreMessage": "The author advocates leaving isolating urban life for rural community, mutual help, nature, and self-directed living through ingenuity and work.",
+    "text": "Et liv adskilt fra naturen, fra andre mennesker og fra muligheden for selv at forme sin tilværelse kan let miste sin mening. Hvor mennesker kender og hjælper hinanden og med opfindsomhed og arbejdsomhed skaber deres eget liv, findes noget af den mening, vi søger.",
+    "coreMessage": "Connection with nature and others, mutual help, and the freedom to shape one's life through ingenuity and hard work contribute to a meaningful life.",
     "translations": {
-      "english": "Say goodbye to the hamster high-rise, where people are separated from nature, from one another, and from the very meaning of life. Move to the countryside, where people know and help one another and shape their own lives through ingenuity and hard work."
+      "english": "A life separated from nature, from other people, and from the opportunity to shape one's own existence can easily lose its meaning. Where people know and help one another and create their own lives through ingenuity and hard work, some of the meaning we seek can be found."
     }
   },
   {
@@ -1789,7 +1789,7 @@
   },
   {
     "id": "text-0177",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "the-good-and-the-bad-servant",
     "date": "2019-12-31T00:00:00.000Z",
     "text": "Nogle mennesker passer deres job på overfladen, og tænker mindre på resultatet af deres arbejdsindsats.",
     "coreMessage": "Some people perform their jobs superficially without giving much thought to what their work actually achieves.",
@@ -1879,7 +1879,7 @@
   },
   {
     "id": "text-0186",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "the-journey-of-our-life",
     "date": "2019-11-30T00:00:00.000Z",
     "text": "Den vigtigste dag i dit liv er din dødsdag.",
     "coreMessage": "The author regards the day of one's death as life's most important day.",
@@ -3231,7 +3231,7 @@
   },
   {
     "id": "text-0319",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "generosity-and-gratitude",
     "date": "2017-11-30T00:00:00.000Z",
     "text": "Hellere have noget godt og ønske sig noget mere end at have noget og ønske sig noget andet.",
     "coreMessage": "Having something good and wanting more is preferable to possessing something you wish were different.",
@@ -3815,10 +3815,10 @@
     "id": "text-0376",
     "groupId": "generosity-and-gratitude",
     "date": "2017-02-28T00:00:00.000Z",
-    "text": "Benyt enhver lejlighed til at ytre taknemmelighed og gode ønsker og hensyn til andres interesser. For det kan falde på et tørst sted, og der kommer en dag, hvor du får brug for den gode vilje.",
+    "text": "Benyt enhver lejlighed til at ytre taknemmelighed og gode ønsker samt vise hensyn til andres interesser. For det kan falde på et tørt sted, og der kommer også en dag, hvor du selv får brug for den gode vilje.",
     "coreMessage": "Express gratitude, goodwill, and consideration whenever possible; these may meet real needs and foster goodwill you will later need yourself.",
     "translations": {
-      "english": "Take every opportunity to express gratitude, good wishes, and consideration for others’ interests. These gestures may be very welcome, and one day you may need their goodwill."
+      "english": "Take every opportunity to express gratitude and good wishes, as well as show consideration for others’ interests. These gestures may be very welcome, and a day will also come when you yourself need that goodwill."
     }
   },
   {
@@ -4019,10 +4019,10 @@
     "id": "text-0396",
     "groupId": "friendship-and-chosen-connection",
     "date": "2016-12-31T00:00:00.000Z",
-    "text": "Er der magt og penge på spil, findes der ingen venner, men kun allierede og fjender.",
-    "coreMessage": "The author asserts that when money and power are at stake, relationships divide into alliances and enmities rather than friendships.",
+    "text": "Hvor magt og penge er på spil, findes der få venner og mange allierede eller fjender.",
+    "coreMessage": "When power and money are at stake, genuine friends are few, while allies or enemies are plentiful.",
     "translations": {
-      "english": "When power and money are at stake, there are no friends, only allies and enemies."
+      "english": "Where power and money are at stake, there are few friends and many allies or enemies."
     }
   },
   {
@@ -4275,10 +4275,10 @@
     "id": "text-0421",
     "groupId": "generosity-and-gratitude",
     "date": "2016-11-30T00:00:00.000Z",
-    "text": "Hav ikke høj agtelse for den, som tjener en høj løn, for denne skylder blot mere. Det er ikke hvad man får, men hvad man giver, som betyder noget.",
-    "coreMessage": "Esteem should reflect what someone gives rather than a high salary, which increases obligations rather than personal worth.",
+    "text": "Hav ikke højere agtelse for den, som tjener en høj løn, for måske skylder denne blot mere. Det er ikke, hvad man får, men hvad man giver, som betyder noget.",
+    "coreMessage": "Greater esteem should reflect what someone gives rather than a high salary, which may simply entail greater obligations.",
     "translations": {
-      "english": "Do not hold someone in high esteem just because they earn a high salary, for they simply have greater obligations. What matters is not what you receive, but what you give."
+      "english": "Do not hold someone in higher esteem because they earn a high salary, for they may simply have greater obligations. What matters is not what you receive, but what you give."
     }
   },
   {
@@ -5473,10 +5473,10 @@
     "id": "text-0539",
     "groupId": "friendship-and-chosen-connection",
     "date": "2015-11-30T00:00:00.000Z",
-    "text": "Omstændigheder fører folk sammen i fællesskaber. Venskaber opstår, når folk vælger at tilbringe tid sammen på eget initiativ uafhængig af omstændighederne.",
+    "text": "Omstændigheder kan føre folk sammen i fællesskaber. Venskaber opstår derimod, når folk vælger at tilbringe tid sammen på eget initiativ, uafhængigt af omstændighederne.",
     "coreMessage": "Community may arise from circumstance, but friendship begins when people independently choose to spend time together beyond those circumstances.",
     "translations": {
-      "english": "Circumstances bring people together in communities. Friendships arise when people choose on their own initiative to spend time together, regardless of circumstances."
+      "english": "Circumstances can bring people together in communities. Friendships, by contrast, arise when people choose on their own initiative to spend time together, independently of circumstances."
     }
   },
   {
@@ -5683,7 +5683,7 @@
   },
   {
     "id": "text-0560",
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2015-08-31T00:00:00.000Z",
     "text": "Den største original er den, der er mest inspireret at Gud.",
     "coreMessage": "The most original person is the one most deeply inspired by God.",
@@ -5957,10 +5957,10 @@
     "id": "text-0586",
     "groupId": "generosity-and-gratitude",
     "date": "2015-06-30T00:00:00.000Z",
-    "text": "Som kristen er det ligeså vigtigt at give til gode formål som det er at være påholdende. Ellers lander pengene de forkerte steder. Det, der er nogen, som får, er der jo altid nogle andre som går glip af. Derfor hører gennemsigtighed og ansvarlighed med.",
-    "coreMessage": "Christian stewardship requires both frugality and giving to good causes, with transparency and accountability because allocating money to some deprives others of it.",
+    "text": "Som kristen er det lige så vigtigt at være påholdende som at give til gode formål. Ellers lander pengene de forkerte steder. Det, som nogle får, er der altid andre, som går glip af. Derfor hører ansvarlighed med.",
+    "coreMessage": "Christian stewardship requires both frugality and giving to good causes, with accountability because allocating money to some deprives others of it.",
     "translations": {
-      "english": "As a Christian, giving to good causes is just as important as being frugal. Otherwise, the money ends up in the wrong places. Whatever some people receive, others will inevitably miss out on. That is why transparency and accountability are necessary."
+      "english": "As a Christian, being frugal is just as important as giving to good causes. Otherwise, the money ends up in the wrong places. Whatever some people receive, others will inevitably miss out on. That is why accountability is necessary."
     }
   },
   {
@@ -6267,16 +6267,6 @@
     "coreMessage": "The speaker attributes past hardship to people's harshness and their own mistakes under poor guidance, rather than to God.",
     "translations": {
       "english": "When I look back, I cannot say that God has been harsh with me. People have been harsh with me. And poor or absent influence on me has led me to create difficulties for myself."
-    }
-  },
-  {
-    "id": "text-0621",
-    "groupId": "strength-from-god",
-    "date": "2015-03-31T00:00:00.000Z",
-    "text": "Husk på at føle dig lille uanset hvor stor du er. Det er dér du er mest magtfuld.",
-    "coreMessage": "Humility preserves your greatest power regardless of how important or influential you become.",
-    "translations": {
-      "english": "Remember to feel small no matter how great you are. That is when you are most powerful."
     }
   },
   {
@@ -7341,7 +7331,7 @@
   },
   {
     "id": "text-0728",
-    "groupId": "understanding-before-acting",
+    "groupId": "generosity-and-gratitude",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Sørg for at have flere gode alternativer til rådighed, så du derved vinder uanset udfaldet.",
     "coreMessage": "Keep several good alternatives available so that you can succeed whichever outcome occurs.",
@@ -7393,10 +7383,10 @@
     "id": "text-0733",
     "groupId": "generosity-and-gratitude",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Forspild ikke en chance for at opmuntre en person, som gør det godt, ved f.eks. at sige: Det et godt, det du gør, bliv ved med det. Den støtte kan give personen en endnu stærkere selvtillid og fremgang.",
-    "coreMessage": "Encourage people who are doing well, since explicit support can strengthen their confidence and further their progress.",
+    "text": "Forspild ikke en chance for at opmuntre en person, som gør det godt, ved eksempelvis at sige: »Det er godt, det du gør. Bliv ved med det.« Den støtte kan være med til at befæste personens selvtillid og fremgang.",
+    "coreMessage": "Encourage people who are doing well, since explicit support can help consolidate their confidence and progress.",
     "translations": {
-      "english": "Do not miss an opportunity to encourage someone who is doing well—for example, by saying, “What you are doing is good; keep it up.” That support can give them even greater confidence and help them succeed."
+      "english": "Do not miss an opportunity to encourage someone who is doing well—for example, by saying, “What you are doing is good. Keep it up.” That support can help consolidate their confidence and progress."
     }
   },
   {
@@ -8827,7 +8817,7 @@
   },
   {
     "id": "text-0876",
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "folly-and-entertainment",
     "date": "2026-02-16T17:43:55.000Z",
     "text": "Imagination goes in circles,\nand when it has gone around long enough,\nnothing new comes from it.\nBut the truth is so vast\nthat such a feeling never sets in.",
     "coreMessage": "Imagination eventually exhausts itself through repetition, whereas truth is too vast to produce that sense of depletion.",
@@ -9149,10 +9139,10 @@
     "id": "text-0908",
     "groupId": "generosity-and-gratitude",
     "date": "2025-11-03T19:40:49.000Z",
-    "text": "God has everything.\nSo when He gives advice,\nHe’s not asking something from you -\nHe’s helping you.\nAnd He says that generosity\ntoward those doing good work\nis the right approach.\nDon’t give everyone a hard time.\nNeedless to say,\nGod doesn’t either.",
+    "text": "God has everything.\nSo when He gives advice,\nHe’s not asking you for anything.\nHe’s helping you.\nAnd He says that generosity\ntoward those doing good work\nis the right approach for you.\nDon’t give everyone a hard time.\nHe doesn’t do that Himself either.",
     "coreMessage": "God's advice benefits people rather than supplying His needs, and calls for generously supporting good work instead of making life unnecessarily difficult.",
     "translations": {
-      "danish": "Gud har alt. Når Han derfor giver råd, beder Han dig ikke om noget - Han hjælper dig. Og Han siger, at gavmildhed over for dem, der udfører et godt arbejde, er den rette tilgang. Lad være med at gøre det svært for alle. Det siger sig selv, at Gud heller ikke gør det."
+      "danish": "Gud har alt. Når Han derfor giver råd, beder Han dig ikke om noget. Han hjælper dig. Og Han siger, at gavmildhed over for dem, der udfører et godt arbejde, er den rette tilgang for dig. Lad være med at gøre det svært for alle. Det gør Han heller ikke selv."
     }
   },
   {
@@ -10339,10 +10329,10 @@
     "id": "text-1026",
     "groupId": "friendship-and-chosen-connection",
     "date": "2025-02-12T21:06:43.000Z",
-    "text": "Relatively few people are purely evil,\nbut all people are  evil.\nThe unsaved will face a dark destiny\nthat most of us wouldn't wish\nupon each other.\nKnowing this, you may feel a slight sorrow\nfor those who try but fail,\nwho don't quite understand,\nwho are a bit on their own,\nand who don't receive sufficient support\nin the right beliefs.\nThey can be lovable failures.\nThis awareness makes it hard to hate people\nand makes our memories of lost ones mournful.\nWe wish we could have supported them more.",
-    "coreMessage": "Belief in universal human evil and the unsaved's dark fate inspires sorrow and compassion for unsupported people who fail, rather than hatred.",
+    "text": "The unsaved will face a dark destiny\nthat most of us wouldn't wish\nupon each other.\nKnowing this, you may feel sorrow\nfor those we care about who try but fail,\nwho don't quite understand,\nwho are a bit on their own,\nand who don't receive sufficient support\nin the right beliefs.\nThey can be lovable failures.\nThis awareness makes it hard to hate people\nand makes our memories of lost ones mournful.\nWe wish we could have supported them more.",
+    "coreMessage": "Belief in the unsaved's dark fate inspires sorrow and compassion for loved ones who struggle without sufficient spiritual support, softening hatred and deepening regret over those lost.",
     "translations": {
-      "danish": "Der er forholdsvis få mennesker, der er rent onde,\nmen alle mennesker er onde.\nDe ufrelste står over for en mørk skæbne,\nsom de fleste af os ikke ville ønske\nfor hinanden.\nNår man ved det, kan man føle en smule sorg\nover dem, der prøver, men fejler,\nsom ikke helt forstår,\nsom står lidt alene,\nog som ikke får tilstrækkelig støtte\ni den rette tro.\nDe kan være elskelige fiaskoer.\nDenne indsigt gør det svært at hade mennesker\nog gør vores minder om dem, vi har mistet, sørgmodige.\nVi ville ønske, vi kunne have støttet dem mere."
+      "danish": "De ufrelste står over for en mørk skæbne,\nsom de fleste af os ikke ville ønske\nfor hinanden.\nNår man ved det, kan man føle en sorg\nover dem, vi holder af, som prøver, men fejler,\nsom ikke helt forstår,\nsom står lidt alene,\nog som ikke får tilstrækkelig støtte\ni den rette tro.\nDe kan være elskelige fiaskoer.\nDenne indsigt gør det svært at hade mennesker\nog gør vores minder om dem, vi har mistet, sørgmodige.\nVi ville ønske, vi kunne have støttet dem mere."
     }
   },
   {
@@ -10899,10 +10889,10 @@
     "id": "text-1082",
     "groupId": "generosity-and-gratitude",
     "date": "2024-11-22T09:05:41.000Z",
-    "text": "Don't give out of generosity\nto someone who feels entitled to it.",
-    "coreMessage": "Do not offer generosity to someone who treats it as an entitlement.",
+    "text": "Those who feel entitled to generosity take away the desire to give it and will not get to enjoy it.",
+    "coreMessage": "A sense of entitlement to generosity discourages others from giving and prevents the entitled person from benefiting from it.",
     "translations": {
-      "danish": "Vær ikke gavmild over for en, der mener at have krav på det."
+      "danish": "Den, der mener at have krav på gavmildhed, fjerner lysten til den og kommer ikke til at nyde den."
     }
   },
   {
@@ -11029,10 +11019,10 @@
     "id": "text-1095",
     "groupId": "generosity-and-gratitude",
     "date": "2024-11-01T19:25:18.000Z",
-    "text": "A woman who did her fair share of work\nand never made much money,\nbut who will gladly use most\nof what little she has\nto add sparkle and improve the lives\nof her grandchildren;\nI will gladly pay any bill\nto support her initiatives.",
-    "coreMessage": "The author would gladly fund a hardworking, modest-income grandmother whose generosity enriches her grandchildren's lives.",
+    "text": "A woman who has done her fair share of work and never earned much money, but who gladly spends most of what little she has to bring sparkle and joy into her grandchildren's lives, will likely find others happy to pay a bill to support her.",
+    "coreMessage": "A hardworking grandmother who generously uses her limited means to bring joy to her grandchildren is likely to inspire others to offer financial support.",
     "translations": {
-      "danish": "En kvinde, der har ydet sin rimelige del af arbejdet og aldrig tjent mange penge, men som gerne bruger det meste af det lille, hun har, på at bringe glans og forbedre sine børnebørns liv - jeg betaler gerne enhver regning for at støtte hendes initiativer."
+      "danish": "En kvinde, der har ydet sin rimelige del af arbejdet og aldrig tjent mange penge, men som gerne bruger det meste af den smule, hun har, på at bringe glans og glæde ind i sine børnebørns liv, vil der sikkert være andre, som gerne betaler en regning for at støtte."
     }
   },
   {
@@ -11223,7 +11213,7 @@
   },
   {
     "id": "text-1114",
-    "groupId": "stubbornness-and-condemnation",
+    "groupId": "gods-and-mans-teachings",
     "date": "2024-09-30T14:30:07.000Z",
     "text": "Many old and accomplished people\nare still spiritual infants\nwhen it comes to their relationship with God.\nThey have no idea what awaits them,\nin fact, they don't care much.\nThey are not fully believers at heart\nand have never trusted His guidance\nor devoted themselves to Him.",
     "coreMessage": "Age and worldly accomplishment can coexist with spiritual infancy when people have never truly trusted, followed, or devoted themselves to God.",
@@ -11457,7 +11447,7 @@
   },
   {
     "id": "text-1137",
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "the-evil-within",
     "date": "2024-09-03T14:08:40.000Z",
     "text": "There is no right to homosexuality,\ntranssexuality, or any form of sexual impurity\nin the Kingdom of God.\nWe were never promised\nthat life would be without challenges.\nWhen our imperfections put us to the test,\nit is time to shine through the mud\nand prove our worth.",
     "coreMessage": "The author denies divine sanction for homosexuality, transsexuality, and perceived sexual impurity, presenting resistance to such imperfections as a test of spiritual worth.",
@@ -12051,7 +12041,7 @@
   },
   {
     "id": "text-1196",
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "priority-of-relationships",
     "date": "2024-05-17T09:31:31.000Z",
     "text": "In today’s Western society,\na daughter can choose to do\nwhat she wants.\nHowever, from God’s perspective,\nshe should still follow the rules\nset forth by her father.",
     "coreMessage": "Despite Western freedom of personal choice, the author maintains that God expects a daughter to obey her father's rules.",
@@ -12847,7 +12837,7 @@
   },
   {
     "id": "text-1275",
-    "groupId": "fulfillment-in-gods-purpose",
+    "groupId": "generosity-and-gratitude",
     "date": "2023-12-24T11:11:26.000Z",
     "text": "I have little will to change the course of events.  \nI simply observe and infer.\nI don't get attached to outcomes. \nI am aware what needs to happen. \nI put my effort in small things\nthat have a big impact. \nI keep all likely outcomes equally good,\nso things can only go well.",
     "coreMessage": "The speaker avoids attachment to outcomes, observes what is needed, and makes small, consequential interventions so all likely outcomes remain acceptable.",
@@ -12989,10 +12979,10 @@
     "id": "text-1289",
     "groupId": "generosity-and-gratitude",
     "date": "2023-11-17T12:29:16.000Z",
-    "text": "If you don't give due appreciation \nof someone's service, \nsomething worse will take its place.",
-    "coreMessage": "Failing to appreciate someone's service leads to its replacement by something worse.",
+    "text": "If you don't show someone the appreciation\ntheir efforts deserve,\nsomething worse will take their place.",
+    "coreMessage": "Failing to give people the recognition their efforts deserve leads to something worse taking their place.",
     "translations": {
-      "danish": "Viser du ikke nogen den anerkendelse, deres indsats fortjener, vil noget værre tage dens plads."
+      "danish": "Viser du ikke nogen den anerkendelse, deres indsats fortjener, vil noget værre tage deres plads."
     }
   },
   {
@@ -13311,10 +13301,10 @@
     "id": "text-1321",
     "groupId": "friendship-and-chosen-connection",
     "date": "2023-10-06T11:43:35.000Z",
-    "text": "I was a weak little kid with a single mom in a poor neighborhood. There was a dominant, tall, good looking young man, the best in many things, a top G, who liked me as if he somehow needed me. His life ended under unfortunate circumstances after I moved. I shall not fail anymore.",
-    "coreMessage": "Remembering a gifted young friend who died after they parted, the speaker connects childhood vulnerability and lost friendship to a resolve not to fail again.",
+    "text": "When I was a weak little boy with a single mother in a poor neighborhood, there was a strong, tall, handsome young man who was good at many things and who liked me as if he somehow needed me. His life ended under tragic circumstances after I had moved from the city to a suburb with my mother. I wish I could have been there for him.",
+    "coreMessage": "The speaker remembers a capable young friend from a poor childhood neighborhood whose life ended tragically after the speaker moved away, and wishes he could have been there for him.",
     "translations": {
-      "danish": "Jeg var en svag lille dreng med en enlig mor\ni et fattigt kvarter.\nDer var en dominerende, høj og flot ung mand,\nder var dygtig til mange ting – en alfahan –\nsom kunne lide mig, som om han på en eller anden måde\nhavde brug for mig.\nHans liv endte under tragiske omstændigheder,\nefter at jeg var flyttet.\nJeg vil ikke fejle mere."
+      "danish": "Da jeg var en svag lille dreng med en enlig mor\ni et fattigt kvarter, var der en\nstærk, høj og flot ung mand,\nder var dygtig til mange ting,\nog som kunne lide mig, som om han på en eller anden måde\nhavde brug for mig.\nHans liv endte under tragiske omstændigheder,\nefter at jeg var flyttet fra storbyen til en forstad med min mor.\nJeg ville ønske, jeg kunne have været der for ham."
     }
   },
   {
@@ -13770,17 +13760,17 @@
     "text": "If you go through the backdoors to someones mind and heart, it doesn't become easier to use the front door.",
     "coreMessage": "Indirect access to someone's thoughts and feelings does not make an open, direct approach easier.",
     "translations": {
-      "danish": "Hvis du går ind ad bagdørene\ntil nogens sind og hjerte,\nbliver det ikke lettere at bruge hoveddøren."
+      "danish": "Går du ind ad bagdørene\ntil nogens sind og hjerte,\nbliver det ikke lettere at bruge hoveddøren."
     }
   },
   {
     "id": "text-1367",
     "groupId": "friendship-and-chosen-connection",
     "date": "2023-08-28T17:05:38.000Z",
-    "text": "Why did I use the backdoors\nto your mind and heart.\nWas I too busy with my own trajectory.\nWas I not willing to commit.\nWe had our moments together.\nYou know it. I know it.\nAre our souls not befriended.\nOne day, I will be on your front door\n- forgive the tears.",
-    "coreMessage": "Regretting indirect emotional connection and possible unwillingness to commit, the speaker affirms a shared soul-friendship and promises a future direct, tearful approach.",
+    "text": "Why did I use the backdoors\nto your mind and heart?\nWas I too busy with my own trajectory?\nWas I not willing to engage enough?\nWe had our moments together.\nYou know it. I know it.\nHave our souls not become friends?\nOne day, I may stand at your front door.\nForgive the tears there.",
+    "coreMessage": "Reflecting on indirect emotional connection and possibly insufficient engagement, the speaker affirms a shared soul-friendship and imagines a possible future direct, tearful approach.",
     "translations": {
-      "danish": "Hvorfor gik jeg ad bagdørene\ntil dit sind og dit hjerte?\nVar jeg for optaget af min egen vej?\nVar jeg ikke villig til at binde mig?\nVi havde vores øjeblikke sammen.\nDet ved du. Det ved jeg.\nEr vores sjæle da ikke blevet venner?\nEn dag vil jeg stå ved din hoveddør –\ntilgiv tårerne."
+      "danish": "Hvorfor gik jeg ad bagdørene\ntil dit sind og dit hjerte?\nVar jeg for optaget af min egen vej?\nVar jeg ikke villig til at engagere mig nok?\nVi havde vores øjeblikke sammen.\nDet ved du. Det ved jeg.\nEr vores sjæle da ikke blevet venner?\nEn dag står jeg måske ved din hoveddør.\nTilgiv tårerne dér."
     }
   },
   {
@@ -13932,6 +13922,26 @@
     "coreMessage": "Physical beauty does not guarantee being allowed to step forward when character is poor, whereas beautiful character is widely considered worthy of doing so.",
     "translations": {
       "english": "It is easy to find places where a beautiful woman of poor character is not allowed to step forward, but difficult to find places where a beautiful character is not considered worthy of doing so."
+    }
+  },
+  {
+    "id": "text-1383",
+    "groupId": "generosity-and-gratitude",
+    "date": "2026-12-16T00:00:00.000Z",
+    "text": "We often receive generosity we don't need from people we never asked. People don't give what we need, but what they like to give.",
+    "coreMessage": "Generosity often reflects what the giver enjoys giving rather than what the recipient needs or has asked for.",
+    "translations": {
+      "danish": "Vi modtager ofte gavmildhed, vi ikke har brug for, fra mennesker, vi aldrig har bedt om noget. Folk giver ikke det, vi har brug for, men det, de selv har lyst til at give."
+    }
+  },
+  {
+    "id": "text-1384",
+    "groupId": "the-evil-within",
+    "date": "2026-12-16T00:00:00.000Z",
+    "text": "Alle mennesker er onde, men forholdsvis få er rent onde.",
+    "coreMessage": "The author distinguishes universal human evil from the comparatively rare condition of being purely evil.",
+    "translations": {
+      "english": "All people are evil, but relatively few are purely evil."
     }
   }
 ]

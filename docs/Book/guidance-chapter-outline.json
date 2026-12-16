@@ -126,7 +126,7 @@
         "id": "folly-and-entertainment",
         "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
         "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention.",
-        "textCount": 35
+        "textCount": 36
       },
       {
         "id": "fresh-perspectives-and-change",
@@ -138,7 +138,7 @@
         "id": "friendship-and-chosen-connection",
         "summary": "Friendship and chosen companionship built through attention, shared time, affinity, and freely maintained connection.",
         "boundary": "Focus on chosen friendship and companionship. Use priority-of-relationships for family, partnership, and caregiving responsibilities.",
-        "textCount": 19
+        "textCount": 18
       },
       {
         "id": "fulfillment-in-gods-purpose",
@@ -150,7 +150,7 @@
         "id": "generosity-and-gratitude",
         "summary": "Give time, resources, thanks, encouragement, and recognition in ways that express care and strengthen goodwill.",
         "boundary": "Focus on giving and appreciation. Use mercy-and-justice for forgiveness or fairness in response to wrongdoing.",
-        "textCount": 13
+        "textCount": 27
       },
       {
         "id": "gentle-and-harsh-words",
@@ -219,7 +219,7 @@
         "id": "gods-and-mans-teachings",
         "summary": "Contrast divine wisdom and religious formation with human teaching, social conventions, and other sources of knowledge or ethics.",
         "boundary": "Focus on the source and authority of teaching. Use seeking-and-giving-guidance for the practice of learning from advice, teachers, or experience.",
-        "textCount": 14
+        "textCount": 13
       },
       {
         "id": "gods-recognition-or-mans",
@@ -355,7 +355,7 @@
         "id": "leadership-and-humility",
         "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
         "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions.",
-        "textCount": 20
+        "textCount": 21
       },
       {
         "id": "horse-wisdom",
@@ -468,13 +468,13 @@
         "id": "prioritizing-what-matters",
         "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
         "boundary": "Focus on the importance of what one chooses. Use suitable-burdens-and-capacity for whether a particular workload or demand is manageable.",
-        "textCount": 49
+        "textCount": 46
       },
       {
         "id": "priority-of-relationships",
         "summary": "Treat family, partners, children, and close responsibilities as more important than career, wealth, or convenience.",
         "boundary": "Focus on enduring family obligations and presence. Use husband-and-wife for marriage as an institution and the roles and relationship between a husband and wife; use friendship-and-chosen-connection for freely chosen friendship and companionship.",
-        "textCount": 37
+        "textCount": 38
       },
       {
         "id": "husband-and-wife",
@@ -510,7 +510,7 @@
         "id": "seeking-and-giving-guidance",
         "summary": "Seek, offer, evaluate, and receive advice or teaching; learn from experience, capable people, and one's own inquiry.",
         "boundary": "Focus on learning and guidance. Use uncomfortable-truth for criticism specifically, or clear-and-concise-communication for how a message is expressed.",
-        "textCount": 23
+        "textCount": 34
       },
       {
         "id": "selfish-motives-and-behavior",
@@ -534,13 +534,13 @@
         "id": "strength-from-god",
         "summary": "Understand strength, success, authority, and humility through dependence on God's favor, guidance, or power.",
         "boundary": "Focus on God as the source of strength or success. Use trusting-god-through-uncertainty when the emphasis is confidence in uncertain outcomes.",
-        "textCount": 11
+        "textCount": 17
       },
       {
         "id": "stubbornness-and-condemnation",
         "summary": "Texts about condemnation, resistance to returning to truth, hardened attitudes, and spiritual consequences.",
         "boundary": "The group is conceptually mixed, with some texts on confession or maturity. Check actual members closely; do not use it as a general category for disagreement or disapproval.",
-        "textCount": 15
+        "textCount": 14
       },
       {
         "id": "suitable-burdens-and-capacity",
@@ -552,7 +552,7 @@
         "id": "the-evil-within",
         "summary": "Notice harmful or deceptive evil that is concealed beneath harmless, attractive, or apparently virtuous appearances.",
         "boundary": "Focus on hidden danger or deception in a person, claim, or situation. Use flesh-or-spirit for one's own impulses and inner self-command.",
-        "textCount": 22
+        "textCount": 24
       },
       {
         "id": "the-gift-of-talent",
@@ -564,13 +564,13 @@
         "id": "the-good-and-the-bad-servant",
         "summary": "The conduct and value of a subordinate, assistant, or employee: competence, loyal service, honest judgment, and freedom from empty flattery.",
         "boundary": "Focus on the person serving and the quality of that service. Use leadership-and-humility for the conduct and responsibilities of the leader.",
-        "textCount": 12
+        "textCount": 13
       },
       {
         "id": "the-journey-of-our-life",
         "summary": "The spiritual journey through this life toward God's Kingdom: growing in faith, living faithfully, and becoming ready to be received by God.",
         "boundary": "Use for texts whose central concern is spiritual formation and faithful living directed toward eternal life with God. A general reference to personal development, purpose, or self-improvement is not enough on its own; use perseverance-and-diligence, prioritizing-what-matters, or fulfillment-in-gods-purpose when those themes are central. Use seeking-safety-in-this-world-or-the-next when the focus is the contrast between worldly life and eternal life rather than the spiritual journey toward God.",
-        "textCount": 15
+        "textCount": 16
       },
       {
         "id": "the-people-around-you",
@@ -618,13 +618,13 @@
         "id": "understanding-before-acting",
         "summary": "Observe, investigate, clarify facts, consider alternatives, and understand complexity before committing to a decision or action.",
         "boundary": "Focus on analysis and preparation. Use giving-ideas-time for incubation and uncovering-problems-early for early warnings.",
-        "textCount": 45
+        "textCount": 44
       },
       {
         "id": "understanding-spiritual-reality",
         "summary": "Reflect on spiritual dimensions of reality, the limits of human or academic knowledge, and how faith can shape understanding of life and time.",
         "boundary": "This is a small, varied group. Use it for reflection on spiritual knowledge or realities, not simply because a text mentions God.",
-        "textCount": 24
+        "textCount": 23
       },
       {
         "id": "warmth-and-coldness",
