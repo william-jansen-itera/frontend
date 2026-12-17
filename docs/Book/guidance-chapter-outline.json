@@ -65,19 +65,19 @@
         "id": "choosing-the-right-time",
         "summary": "Wait for or recognize the appropriate moment to speak, act, decide, or bring something forward.",
         "boundary": "Focus on timing and readiness. Use clear-and-concise-communication for wording and brevity, or understanding-before-acting for analysis.",
-        "textCount": 7
+        "textCount": 10
       },
       {
         "id": "clear-and-concise-communication",
         "summary": "Communicate clearly, briefly, relevantly, and within the limits of what one knows.",
         "boundary": "Focus on clarity and economy. Use sincerity-of-speech for authenticity, uncomfortable-truth for receiving difficult truth, and gentle-and-harsh-words for tone.",
-        "textCount": 21
+        "textCount": 19
       },
       {
         "id": "confidence-in-victory",
         "summary": "Prepare, remain composed, and act with resolve in competition or confrontation; several texts also concern self-belief and standing firm.",
         "boundary": "The collection is mixed, including strategic and ideological statements. Compare the actual texts carefully; do not use this as a general group for confidence or perseverance.",
-        "textCount": 21
+        "textCount": 24
       },
       {
         "id": "counsel-and-involvement-in-change",
@@ -126,13 +126,13 @@
         "id": "folly-and-entertainment",
         "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
         "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention.",
-        "textCount": 36
+        "textCount": 37
       },
       {
         "id": "fresh-perspectives-and-change",
         "summary": "Questioning stale assumptions and routines, finding better approaches, and handling the risks and resistance that accompany change.",
         "boundary": "Focus on the need, design, or consequences of change. Use counsel-and-involvement-in-change when participation and buy-in are central.",
-        "textCount": 27
+        "textCount": 29
       },
       {
         "id": "friendship-and-chosen-connection",
@@ -219,7 +219,7 @@
         "id": "gods-and-mans-teachings",
         "summary": "Contrast divine wisdom and religious formation with human teaching, social conventions, and other sources of knowledge or ethics.",
         "boundary": "Focus on the source and authority of teaching. Use seeking-and-giving-guidance for the practice of learning from advice, teachers, or experience.",
-        "textCount": 13
+        "textCount": 14
       },
       {
         "id": "gods-recognition-or-mans",
@@ -355,7 +355,7 @@
         "id": "leadership-and-humility",
         "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
         "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions.",
-        "textCount": 21
+        "textCount": 22
       },
       {
         "id": "horse-wisdom",
@@ -367,7 +367,7 @@
         "id": "mercy-and-justice",
         "summary": "Hold together fairness, accountability, repentance, and mercy when responding to human error or wrongdoing.",
         "boundary": "Mercy does not always mean excusing or ignoring harm. Use grace-and-trust for the prior relationship of trust, and personal-renewal-and-forgiveness for one's own transformation.",
-        "textCount": 38,
+        "textCount": 40,
         "similarityClusters": [
           {
             "id": "mercy-and-justice--human-fallibility-and-forbearance",
@@ -468,7 +468,7 @@
         "id": "prioritizing-what-matters",
         "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
         "boundary": "Focus on the importance of what one chooses. Use suitable-burdens-and-capacity for whether a particular workload or demand is manageable.",
-        "textCount": 46
+        "textCount": 47
       },
       {
         "id": "priority-of-relationships",
@@ -480,13 +480,13 @@
         "id": "husband-and-wife",
         "summary": "Marriage as an institution and the relationship between husband and wife, including the man’s and woman’s roles, commitments, and mutual responsibilities.",
         "boundary": "Use for texts centered on marriage, spousal roles, commitment, trust, intimacy, conflict, or the institution of marriage. Use priority-of-relationships for broader family obligations and caregiving, and friendship-and-chosen-connection for non-marital friendship.",
-        "textCount": 40
+        "textCount": 39
       },
       {
         "id": "dangerous-love",
         "summary": "Warnings about investing love, trust, and resources in a woman who cannot reciprocate genuine love or commitment, including deceptive, transactional, or destructive relationship patterns.",
         "boundary": "Use for texts centered on engaging with or navigating a romantic relationship with a woman unable to offer genuine love or commitment, and the risks of investing affection, trust, or resources in it. Do not use for general marital roles, ordinary relationship expectations, or judgments of women's character without this relationship dynamic.",
-        "textCount": 38
+        "textCount": 39
       },
       {
         "id": "prudence",
@@ -600,7 +600,7 @@
         "id": "trusting-god-through-uncertainty",
         "summary": "Rely on God when plans, justice, safety, or the future are uncertain, while continuing to act faithfully in the present.",
         "boundary": "Focus on the response of trust. Use gods-ways-and-unexpected-meaning when interpreting why events happen, and strength-from-god when emphasizing divine empowerment.",
-        "textCount": 17
+        "textCount": 18
       },
       {
         "id": "uncomfortable-truth",
@@ -618,7 +618,7 @@
         "id": "understanding-before-acting",
         "summary": "Observe, investigate, clarify facts, consider alternatives, and understand complexity before committing to a decision or action.",
         "boundary": "Focus on analysis and preparation. Use giving-ideas-time for incubation and uncovering-problems-early for early warnings.",
-        "textCount": 44
+        "textCount": 36
       },
       {
         "id": "understanding-spiritual-reality",

@@ -935,7 +935,7 @@
     "id": "text-0092",
     "groupId": "understanding-before-acting",
     "date": "2021-03-31T00:00:00.000Z",
-    "text": "Jo flere nemme beslutninger des des flere problemer hobes op og mere uoverkommelig mængden af fortrydelser.",
+    "text": "Jo flere nemme beslutninger, desto flere problemer hober sig op, og desto mere uoverkommelig bliver mængden af fortrydelser.",
     "coreMessage": "Repeatedly taking the easy option allows problems and regrets to accumulate until they become overwhelming.",
     "translations": {
       "english": "The more easy decisions you make, the more problems pile up and the more overwhelming the resulting regrets become."
@@ -1329,10 +1329,10 @@
     "id": "text-0131",
     "groupId": "understanding-before-acting",
     "date": "2020-09-30T00:00:00.000Z",
-    "text": "For at overtage en kompliceret opgave fra en anden må man forstå dennes ofte skæve og dårligt formulerede tankegang.",
+    "text": "For at overtage en kompliceret opgave fra en anden må man forstå den ofte skæve og dårligt formulerede tankegang, der ligger bag.",
     "coreMessage": "Taking over a complicated task requires understanding the previous person's thinking, even when it is unconventional or poorly expressed.",
     "translations": {
-      "english": "To take over a complicated task from someone else, you need to understand their often unusual and poorly expressed way of thinking."
+      "english": "To take over a complicated task from someone else, you need to understand the often unusual and poorly expressed thinking behind it."
     }
   },
   {
@@ -1439,9 +1439,9 @@
   },
   {
     "id": "text-0142",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "leadership-and-humility",
     "date": "2020-06-30T00:00:00.000Z",
-    "text": "Man bør ikke straffe en budbringer. Ligeså lidt bør man forgylde en person, som kommer med godt budskab, hvis hans rolle ikke er afgørende i sagen.",
+    "text": "Man bør ikke straffe en budbringer. Lige så lidt bør man forgylde en person, der kommer med et godt budskab, hvis hans rolle ikke har været afgørende i sagen.",
     "coreMessage": "Do not punish bearers of bad news or excessively reward bearers of good news when they did not determine the outcome.",
     "translations": {
       "english": "You should not punish the messenger. Nor should you lavish praise on someone who brings good news if their role was not essential to the matter."
@@ -1479,7 +1479,7 @@
   },
   {
     "id": "text-0146",
-    "groupId": "understanding-before-acting",
+    "groupId": "gods-and-mans-teachings",
     "date": "2020-05-31T00:00:00.000Z",
     "text": "Hellere tre gode gæt end én nøjagtig vished.",
     "coreMessage": "Several good guesses are preferable to a single precise certainty.",
@@ -1549,7 +1549,7 @@
   },
   {
     "id": "text-0153",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "mercy-and-justice",
     "date": "2020-03-31T00:00:00.000Z",
     "text": "Even til at lytte og forstå hænger ofte sammen med erkendelsen af sine egne begrænsninger.",
     "coreMessage": "Recognizing your own limitations often enables you to listen and understand others better.",
@@ -1759,12 +1759,12 @@
   },
   {
     "id": "text-0174",
-    "groupId": "understanding-before-acting",
+    "groupId": "fresh-perspectives-and-change",
     "date": "2019-12-31T00:00:00.000Z",
-    "text": "Som medarbejder må man være tålmodig, da karriere såvel om arbejdsopgaver uanset egen indsats ofte ikke går, som man har forestillet sig. Tænk hellere på, hvad der vil ske, end hvad du mener, der burde ske. Og ager derefter.",
-    "coreMessage": "Employees should patiently adapt to likely developments rather than expected ideals, since effort alone does not determine career paths or assignments.",
+    "text": "Man må være villig til at gå videre i sin karriere, da den ofte ikke udvikler sig, som man kunne ønske, uanset ens egen indsats. Tænk hellere på, hvad der vil ske, end hvad du mener, der burde ske. Og ager derefter.",
+    "coreMessage": "Be willing to move on in your career and act on likely developments rather than what you believe should happen, since effort alone does not ensure the progress you desire.",
     "translations": {
-      "english": "As an employee, you must be patient, since your career and assignments often do not turn out as you imagined, regardless of your efforts. Think instead about what is likely to happen rather than what you believe should happen, and act accordingly."
+      "english": "You must be willing to move on in your career, as it often does not develop as you might wish, regardless of your own efforts. Think instead about what will happen rather than what you believe should happen. And act accordingly."
     }
   },
   {
@@ -4365,12 +4365,12 @@
   },
   {
     "id": "text-0430",
-    "groupId": "choosing-the-right-time",
+    "groupId": "prioritizing-what-matters",
     "date": "2016-10-31T00:00:00.000Z",
-    "text": "Der er ingen tid at spilde, og der er tid til det hele.",
+    "text": "Der er ingen tid at spilde, men der er tid til det hele.",
     "coreMessage": "There is time for everything, but none of it should be wasted.",
     "translations": {
-      "english": "There is no time to waste, and there is time for everything."
+      "english": "There is no time to waste, but there is time for everything."
     }
   },
   {
@@ -4475,7 +4475,7 @@
   },
   {
     "id": "text-0441",
-    "groupId": "clear-and-concise-communication",
+    "groupId": "folly-and-entertainment",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "En dåre er ekspert i at udtale sig om ting uden at vide noget om dem.",
     "coreMessage": "Confidently speaking about matters one knows nothing about exemplifies foolishness.",
@@ -4557,10 +4557,10 @@
     "id": "text-0449",
     "groupId": "understanding-before-acting",
     "date": "2016-09-30T00:00:00.000Z",
-    "text": "Man må forstå de afgørende enkeltheder i en sag, før man kan sætte sig ud over den. Frihed opnås gennem erkendelse, ikke gennem dum postuleren.",
+    "text": "Man må forstå de afgørende enkeltheder i en sag, før man kan sætte sig ud over den. Frihed opnås gennem erkendelse, ikke postuleren.",
     "coreMessage": "Freedom from a situation requires understanding its decisive details, not merely asserting that you are above it.",
     "translations": {
-      "english": "You must understand the crucial details of a matter before you can rise above it. Freedom comes through understanding, not through foolish assertions."
+      "english": "You must understand the crucial details of a matter before you can rise above it. Freedom comes through understanding, not assertion."
     }
   },
   {
@@ -4637,10 +4637,10 @@
     "id": "text-0457",
     "groupId": "understanding-before-acting",
     "date": "2016-08-31T00:00:00.000Z",
-    "text": "Er man tæt på sin fjende, ved man hvor man har ham.",
-    "coreMessage": "Staying close to an enemy helps you know where you stand with them.",
+    "text": "Er man tæt på sine fjender, ved man, hvor man har dem.",
+    "coreMessage": "Staying close to your enemies helps you know where you stand with them.",
     "translations": {
-      "english": "If you are close to your enemy, you know where you stand with them."
+      "english": "If you are close to your enemies, you know where you stand with them."
     }
   },
   {
@@ -4737,7 +4737,7 @@
   },
   {
     "id": "text-0467",
-    "groupId": "understanding-before-acting",
+    "groupId": "fresh-perspectives-and-change",
     "date": "2016-06-30T00:00:00.000Z",
     "text": "En stor virksomhed kan være sen til at omstille sig og foretage forbedringer. Men når den først har udset sig et mål og har kørt sine ressourcer i stilling, så er ingen bedre til at gennemføre ændringer, som er baseret på de rette teknikker og praksisser og dermed gennemtænkte og holdbare.",
     "coreMessage": "Large companies may adapt slowly, but once goals and resources align, they excel at implementing well-designed, durable changes.",
@@ -4787,7 +4787,7 @@
   },
   {
     "id": "text-0472",
-    "groupId": "understanding-before-acting",
+    "groupId": "confidence-in-victory",
     "date": "2016-06-30T00:00:00.000Z",
     "text": "Ved du ikke at nogen er din fjende, øger det deres chancer for at vinde over dig meget.",
     "coreMessage": "Failing to recognize an enemy substantially increases their chances of defeating you.",
@@ -5653,7 +5653,7 @@
   },
   {
     "id": "text-0557",
-    "groupId": "understanding-before-acting",
+    "groupId": "confidence-in-victory",
     "date": "2015-09-30T00:00:00.000Z",
     "text": "Står man overfor en stor udfordring, giver det bedre overskud til at klare den og færre bekymringer at være forberedt på, hvad man gør i tilfælde af det ikke lykkes.",
     "coreMessage": "Planning how to respond if a major undertaking fails reduces anxiety and frees capacity to meet the challenge.",
@@ -6373,10 +6373,10 @@
     "id": "text-0632",
     "groupId": "understanding-before-acting",
     "date": "2015-01-31T00:00:00.000Z",
-    "text": "En mand kan kun håbe, at han ikke når at ødelægge for meget for sig selv og smide for meget af sit liv ud, inden han møder Gud.",
-    "coreMessage": "The speaker hopes a man encounters God before wasting too much life or causing too much damage to himself.",
+    "text": "Et menneske kan kun håbe, at det ikke når at ødelægge for meget for sig selv og smide for meget af sit liv ud, inden det møder Gud.",
+    "coreMessage": "The speaker hopes a person encounters God before wasting too much life or causing too much damage to themselves.",
     "translations": {
-      "english": "A man can only hope he does not ruin too much for himself and throw too much of his life away before he meets God."
+      "english": "A person can only hope they do not ruin too much for themselves and throw too much of their life away before they meet God."
     }
   },
   {
@@ -6453,7 +6453,7 @@
   },
   {
     "id": "text-0640",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "mercy-and-justice",
     "date": "2014-11-30T00:00:00.000Z",
     "text": "Uanset hvor mange inspirerede tanker, jeg skriver ned, så tænker jeg altid senere: hvor er jeg i grunden uvidende begrænset i min erkendelse. Gud er i sandhed vis.",
     "coreMessage": "Despite writing many inspired thoughts, the speaker repeatedly recognizes personal ignorance and limited understanding beside God's wisdom.",
@@ -7223,10 +7223,10 @@
     "id": "text-0717",
     "groupId": "understanding-before-acting",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Virkeligheden rummer ofte flere aspekter end den løsning, du umiddelbart kan udtænke, tager hensyn til. Vær derfor indstillet på at samle erfaringer inden for det felt, du arbejder på.",
-    "coreMessage": "Initial solutions often overlook aspects of reality, so remain willing to acquire practical experience in your field.",
+    "text": "Virkeligheden rummer ofte flere aspekter, end den løsning, du umiddelbart kan udtænke, tager hensyn til. Vær derfor indstillet på at inddrage erfaringer.",
+    "coreMessage": "Initial solutions often overlook aspects of reality, so remain willing to draw on experience.",
     "translations": {
-      "english": "Reality often contains more aspects than the solution you can immediately devise takes into account. Be prepared to gather experience in your field of work."
+      "english": "Reality often contains more aspects than the solution you can immediately devise takes into account. Be prepared to draw on experience."
     }
   },
   {
@@ -7577,7 +7577,7 @@
     "id": "text-0752",
     "groupId": "understanding-before-acting",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Når du har lavet en god eksekverbar plan så er du over halvvejen mod målet.",
+    "text": "Når du har lavet en god, gennemførlig plan, er du over halvvejs mod målet.",
     "coreMessage": "A sound plan that can actually be executed represents more than half the progress toward a goal.",
     "translations": {
       "english": "Once you have made a sound, executable plan, you are more than halfway to your goal."
@@ -7721,10 +7721,10 @@
     "id": "text-0766",
     "groupId": "clear-and-concise-communication",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Det er bedre at give en positiv tilkendegivelse på en forespørgsel og ændre mening senere, hvis det bliver nødvendigt, end at give en negativ tilkendegivelse og ændre mening senere, hvis det alligevel kan lade sig gøre. Glæden ved et rettidigt svar er større end ved et svar, som har været tilbageholdt. Tag altid de nødvendige forbehold.",
-    "coreMessage": "Favor a timely, qualified positive response over an initial refusal later reversed, while preserving necessary reservations and revising if circumstances require.",
+    "text": "Det er bedre at imødekomme en forespørgsel med de nødvendige forbehold og om nødvendigt ændre mening senere end at afvise den og senere opdage, at det alligevel kan lade sig gøre. Glæden ved et rettidigt svar er større end ved et svar, som har været tilbageholdt.",
+    "coreMessage": "Favor accommodating a request promptly with necessary reservations and revising if needed over refusing and later discovering it was feasible; a timely answer brings greater joy than a withheld one.",
     "translations": {
-      "english": "It is better to respond positively to a request and change your mind later if necessary than to respond negatively and change your mind later if it turns out to be possible after all. The joy of receiving a timely answer is greater than that of an answer that has been withheld. Always make the necessary reservations."
+      "english": "It is better to accommodate a request with the necessary reservations and change your mind later if necessary than to refuse it and later discover that it can be done after all. The joy of receiving a timely answer is greater than that of an answer that has been withheld."
     }
   },
   {
@@ -7865,16 +7865,6 @@
     "coreMessage": "Present only necessary information, helping the recipient relate to the message rather than overwhelming them.",
     "translations": {
       "english": "When presenting something, include only the necessary information. Focus on helping the recipient engage with the message."
-    }
-  },
-  {
-    "id": "text-0782",
-    "groupId": "clear-and-concise-communication",
-    "date": "2011-12-31T00:00:00.000Z",
-    "text": "Respekter folks tid og opmærksomhed og udtryk dig kort og præcist.",
-    "coreMessage": "Respect listeners' limited time and attention by expressing yourself concisely and accurately.",
-    "translations": {
-      "english": "Respect people’s time and attention; express yourself briefly and precisely."
     }
   },
   {
@@ -8085,7 +8075,7 @@
   },
   {
     "id": "text-0803",
-    "groupId": "understanding-before-acting",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2009-12-31T00:00:00.000Z",
     "text": "Forud for en procedure går der mange forsøg og forud for et svar går der mange spørgsmål. Omfanget af en opgave afhænger af andelen af det ukendte.",
     "coreMessage": "Established procedures and answers emerge from repeated attempts and questions; a task's scope depends on how much remains unknown.",
@@ -8095,7 +8085,7 @@
   },
   {
     "id": "text-0804",
-    "groupId": "understanding-before-acting",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2009-12-31T00:00:00.000Z",
     "text": "De fleste effektive praksisser er ikke særligt indviklede. Man skal bare kende dem.",
     "coreMessage": "Effective practices are usually not very complicated; the essential requirement is knowing them.",
@@ -9481,12 +9471,12 @@
   },
   {
     "id": "text-0942",
-    "groupId": "understanding-before-acting",
+    "groupId": "confidence-in-victory",
     "date": "2025-09-09T17:10:18.000Z",
-    "text": "When the blood is pumping\nand the eyes are fixed,\nreflexes sharpen,\nand blows turn deadly.\nBut to catch a fly,\nthe best you can do\nis stay unbothered\nand go about your business.",
-    "coreMessage": "Intense focus can sharpen combat responses, but catching a fly is better served by remaining untroubled and carrying on normally.",
+    "text": "When the blood is pumping\nand the eyes are fixed,\nreflexes sharpen,\nand blows turn deadly.\nBut to catch a fly,\nthe best you can do\nis stay unbothered\nand seemingly mind your own business.",
+    "coreMessage": "Intense focus can sharpen combat responses, but catching a fly is better served by remaining untroubled and appearing to mind your own business.",
     "translations": {
-      "danish": "Når blodet pumper,\nog blikket er fast rettet,\nskærpes reflekserne,\nog slagene bliver dødbringende.\nMen hvis man vil fange en flue,\ner det bedste, man kan gøre,\nat forblive upåvirket\nog passe sit."
+      "danish": "Når blodet pumper,\nog blikket er fast rettet,\nskærpes reflekserne,\nog slagene bliver dødbringende.\nMen vil man fange en flue,\ner det bedste, man kan gøre,\nat forblive upåvirket\nog tilsyneladende passe sig selv."
     }
   },
   {
@@ -9915,7 +9905,7 @@
   },
   {
     "id": "text-0985",
-    "groupId": "choosing-the-right-time",
+    "groupId": "trusting-god-through-uncertainty",
     "date": "2025-05-09T12:03:51.000Z",
     "text": "It's mostly about focusing\non the best you can do now.\nWhen you stay present in the moment,\nyour worries about the future will diminish -\nas will the reasons for worrying.",
     "coreMessage": "Doing your best in the present reduces both anxiety about the future and the practical reasons for that anxiety.",
@@ -11104,7 +11094,7 @@
     "text": "It is better to take advice now,\nlike a cold bucket of water on your head,\nthan to reject it\nand have a bucket of shit dumped on you later.",
     "coreMessage": "Accepting painfully unwelcome advice now is better than rejecting it and facing far more degrading consequences later.",
     "translations": {
-      "danish": "Det er bedre at tage imod rådet nu,\nsom at få en spand koldt vand i hovedet,\nend at afvise det\nog senere få en spand lort hældt ud over sig."
+      "danish": "Det er bedre at tage imod rådet nu,\nsom at få en spand koldt vand i hovedet,\nend at afvise det\nog senere få en spand møg hældt ud over sig."
     }
   },
   {
@@ -11873,10 +11863,10 @@
     "id": "text-1179",
     "groupId": "understanding-before-acting",
     "date": "2024-06-07T15:57:31.000Z",
-    "text": "When not quite prepared,\na success feels more postive,\nand failure less negative.\nWhen well prepared\nit is the other way around -\ndue to expectations.\nI prefer well prepared,\nbecause completing the job\nis more important,\nand it also gives a feeling\nof wanting to nail it.",
-    "coreMessage": "Preparation raises expectations and makes failure sting more, but the author prefers its greater drive and likelihood of getting the job done.",
+    "text": "When not fully prepared,\nsuccess feels more positive,\nand failure less negative.\nWhen well prepared,\nit is the other way around\nbecause of expectations.\nGood preparation, in turn, increases\nthe chance of completing the task\nand creates a desire\nto do it perfectly.",
+    "coreMessage": "Preparation raises expectations, making success feel less positive and failure more negative, but increases the chance of completing the task and the desire to do it perfectly.",
     "translations": {
-      "danish": "Når man ikke er helt forberedt,\nføles en succes mere positiv,\nog et nederlag mindre negativt.\nNår man er godt forberedt,\ner det omvendt –\npå grund af forventningerne.\nJeg foretrækker at være godt forberedt,\nfordi det er vigtigere at fuldføre opgaven,\nog det giver også følelsen af\nat ville gøre det helt perfekt."
+      "danish": "Når man ikke er helt forberedt,\nføles en succes mere positiv,\nog et nederlag mindre negativt.\nNår man er godt forberedt,\ner det omvendt\npå grund af forventningerne.\nGod forberedelse øger til gengæld\nchancen for at fuldføre opgaven\nog giver følelsen af\nat ville gøre det helt perfekt."
     }
   },
   {
@@ -11911,12 +11901,12 @@
   },
   {
     "id": "text-1183",
-    "groupId": "husband-and-wife",
+    "groupId": "dangerous-love",
     "date": "2024-06-02T07:52:03.000Z",
-    "text": "The distrust of a woman,\nwho was let down as a child\nand ended up in a dark place\nafter several unhappy relationships,\nis deeply rooted.\nAlthough she may start over\nand mimic the role of a Christian wife,\nshe will talk back, disagree all day,\nand not submit if it suits her.",
+    "text": "The distrust of a woman,\nwho was let down as a child\nand ended up in a dark place\nafter several unhappy relationships,\nis deeply rooted.\nAlthough she may start over\nand mimic the role of a Christian wife,\nshe will talk back, disagree all day,\nand refuse to submit when it suits her.",
     "coreMessage": "The author argues that childhood betrayal and failed relationships can leave a woman deeply distrustful and resistant to submission despite adopting a Christian wife's outward role.",
     "translations": {
-      "danish": "Mistilliden hos en kvinde,\nder blev svigtet som barn\nog endte et mørkt sted\nefter flere ulykkelige forhold,\ner dybt rodfæstet.\nSelvom hun måske begynder forfra\nog efterligner rollen som kristen hustru,\nvil hun svare igen, være uenig dagen lang\nog nægte at underkaste sig, hvis det passer hende."
+      "danish": "Mistilliden hos en kvinde,\nder blev svigtet som barn\nog endte et mørkt sted\nefter flere ulykkelige forhold,\ner dybt rodfæstet.\nSelvom hun måske begynder forfra\nog efterligner rollen som kristen hustru,\nvil hun svare igen, være uenig dagen lang\nog nægte at underkaste sig, når det passer hende."
     }
   },
   {
@@ -11943,20 +11933,20 @@
     "id": "text-1186",
     "groupId": "husband-and-wife",
     "date": "2024-05-26T13:14:32.000Z",
-    "text": "Women who divorce,\noften state how hard they fought\nand endured in their marriage.\nHowever, they always behaved exactly the same\nand never tried anything new,\nlike toning down defiance, combativeness,\nserving from the heart,\nand being submissive and respectful\nlike God commanded.",
-    "coreMessage": "The author criticizes divorcing women who claim perseverance while, in the author's view, never replacing defiance with the heartfelt service, respect, and submission God commands.",
+    "text": "Women who divorce,\noften state how hard they fought\nand endured in their marriage.\nHowever, they always behaved exactly the same\nand never tried anything new,\nlike toning down defiance, combativeness,\nserving from the heart,\nand being respectful\nlike God commanded.",
+    "coreMessage": "The author criticizes divorcing women who claim perseverance while, in the author's view, never replacing defiance with the heartfelt service and respect God commands.",
     "translations": {
-      "danish": "Kvinder, der bliver skilt,\nfortæller ofte, hvor hårdt de kæmpede\nog holdt ud i deres ægteskab.\nMen de opførte sig altid på præcis samme måde\nog prøvede aldrig noget nyt,\nsåsom at dæmpe trodsigheden og stridslysten,\ntjene af hjertet\nog være underdanige og respektfulde,\nsom Gud befalede."
+      "danish": "Kvinder, der bliver skilt,\nfortæller ofte, hvor hårdt de kæmpede\nog holdt ud i deres ægteskab.\nMen de opførte sig altid på præcis samme måde\nog prøvede aldrig noget nyt,\nsåsom at dæmpe trodsigheden og stridslysten,\ntjene af hjertet\nog være respektfulde,\nsom Gud befalede."
     }
   },
   {
     "id": "text-1187",
     "groupId": "husband-and-wife",
     "date": "2024-05-24T21:45:56.000Z",
-    "text": "This is my revelation - \nthe truth that endures\nafter the refining fire of tribulation:\nThe first half of a good marriage\nis for a husband to love his wife,\nand for her to submit to him.\nThe second half is to help eachother,\nwith him avoiding harshness\nand her avoiding defiance.",
+    "text": "The first half of a good marriage is\nthat the husband loves his wife,\nand she submits to him.\n\nThe second half is that they help each other,\nwith him avoiding harshness,\nand her avoiding defiance.",
     "coreMessage": "A good marriage is presented as mutual help grounded in a husband's love and gentleness and a wife's submission without defiance.",
     "translations": {
-      "danish": "Dette er min åbenbaring –\nsandheden, der består\nefter prøvelsens lutrende ild:\nI første halvdel af et godt ægteskab\nelsker manden sin hustru,\nog hun underordner sig ham.\nI anden halvdel hjælper de hinanden,\nidet han undgår hårdhed,\nog hun undgår trods."
+      "danish": "Den første halvdel af et godt ægteskab er,\nat manden elsker sin hustru,\nog hun underordner sig ham.\n\nDen anden halvdel er, at de hjælper hinanden,\nved at han undgår hårdhed,\nog hun undgår trods."
     }
   },
   {
@@ -12569,10 +12559,10 @@
     "id": "text-1248",
     "groupId": "seeking-and-giving-guidance",
     "date": "2024-02-13T19:51:05.000Z",
-    "text": "I don't care if you are a prime minister,\na new rich or a day laborer.\nEverytime you read my lines\nyour intelligence grows.\nIntelligence is not simple.\nIt takes a lot of input.\nSo keep it going.",
-    "coreMessage": "The speaker claims their writing increases any reader's intelligence, regardless of social status, through continued exposure to varied input.",
+    "text": "It does not matter much whether you are a prime minister,\nnewly rich or a day laborer.\nEvery time you read my lines,\nyour wisdom grows.\nWisdom is not simple.\nIt requires many inputs.\nSo keep going.",
+    "coreMessage": "The speaker claims their writing develops readers' wisdom regardless of social status, emphasizing that wisdom requires many inputs and continued reading.",
     "translations": {
-      "danish": "Jeg er ligeglad med, om du er statsminister,\nnyrig eller daglejer.\nHver gang du læser mine linjer,\nvokser din intelligens.\nIntelligens er ikke noget enkelt.\nDen kræver en masse input.\nSå bliv ved."
+      "danish": "Det betyder ikke meget, om du er statsminister,\nnyrig eller daglejer.\nHver gang du læser mine linjer,\nvokser din klogskab.\nKlogskab er ikke noget enkelt.\nDen kræver mange input.\nSå bliv ved."
     }
   },
   {
@@ -12629,10 +12619,10 @@
     "id": "text-1254",
     "groupId": "husband-and-wife",
     "date": "2024-01-29T19:18:42.000Z",
-    "text": "Approach marriage with the attitude\nthat failure is not an option.\nYou can fail all you want,\nbut you will be staring at the consequences\non a daily basis afterwards.\nBreak the covenant,  \nand someone close to you\nwill not recover from it,\nand you will regret it later.",
+    "text": "Approach marriage with the attitude\nthat failure is not an option.\nYou can fail all you want,\nbut you will be staring at the consequences\non a daily basis afterwards.\nBreak the covenant,  \nand someone close to you\nwill not recover from it,\nand you yourself will also regret it later.",
     "coreMessage": "Treat marriage as a covenant that must endure, because breaking it is portrayed as causing irreversible harm to loved ones and lasting regret.",
     "translations": {
-      "danish": "Gå ind i ægteskabet med den indstilling,\nat fiasko ikke er en mulighed.\nDu kan fejle alt det, du vil,\nmen bagefter må du hver dag se konsekvenserne i øjnene.\nBryder du ægteskabspagten,\nvil en, der står dig nær,\nikke komme sig over det,\nog du vil senere fortryde det."
+      "danish": "Gå ind i ægteskabet med den indstilling,\nat fiasko ikke er en mulighed.\nDu kan fejle alt det, du vil,\nmen bagefter må du hver dag se konsekvenserne i øjnene.\nBryder du ægteskabspagten,\nvil en, der står dig nær,\nikke komme sig over det,\nog du vil også selv senere fortryde det."
     }
   },
   {
@@ -12649,10 +12639,10 @@
     "id": "text-1256",
     "groupId": "husband-and-wife",
     "date": "2024-01-24T16:44:19.000Z",
-    "text": "A high value woman \nwill make your life harder\nby making you push your limits\nand achieve more,\nwhich you will quietly thank her for\n- many times.",
-    "coreMessage": "The author portrays a valuable woman as making life harder by pushing you beyond your limits toward achievements you will repeatedly appreciate.",
+    "text": "A woman with high standards\nwill make your life harder\nby making you push your limits\nand achieve more,\nwhich you will quietly thank her for\n- many times.",
+    "coreMessage": "The author portrays a woman with high standards as making life harder by pushing you beyond your limits toward achievements you will repeatedly appreciate.",
     "translations": {
-      "danish": "En kvinde med høj værdi\nvil gøre dit liv sværere\nved at få dig til at overskride dine grænser\nog opnå mere,\nhvilket du stille vil takke hende for\nmange gange."
+      "danish": "En kvinde med høj standard\nvil gøre dit liv sværere\nved at få dig til at overskride dine grænser\nog opnå mere,\nhvilket du stille vil takke hende for\nmange gange."
     }
   },
   {
@@ -12922,7 +12912,7 @@
     "text": "A competitive and tough woman also has the feminine side, which is soft as silk in every aspect. She can still be a man's place of comfort, a taste of the sweet paradise his heart longs for.",
     "coreMessage": "A woman can be competitive and tough while also offering feminine tenderness, comfort, and the emotional refuge a man longs for.",
     "translations": {
-      "danish": "En konkurrenceminded og hårdfør kvinde\nhar også en feminin side, der er blød som silke\ni enhver henseende.\nHun kan stadig være et sted, hvor en mand finder trøst,\nen smag af det søde paradis,\nsom hans hjerte længes efter."
+      "danish": "En konkurrenceminded og hårdfør kvinde\nhar også en feminin side, der er blød som silke\ni enhver henseende.\nHun kan stadig være det sted, hvor en mand finder trøst,\nen smag af det søde paradis,\nsom hans hjerte længes efter."
     }
   },
   {
@@ -12999,10 +12989,10 @@
     "id": "text-1291",
     "groupId": "husband-and-wife",
     "date": "2023-11-10T09:38:01.000Z",
-    "text": "Even a woman who is an exceptional queen,  \nwill likely hate making decisions \nand will want a man or other athority to make them\nprovided that he is a capable leader.",
-    "coreMessage": "The author claims that even exceptional women generally prefer a capable man or another authority to make decisions for them.",
+    "text": "Even a woman who is an exceptional leading figure\nmay feel burdened by the responsibility of making decisions\nand wish that a man or another authority would make them.",
+    "coreMessage": "Even an exceptional female leading figure may feel burdened by decision-making responsibility and wish to entrust it to a man or another authority.",
     "translations": {
-      "danish": "Selv en kvinde, der er en enestående frontfigur,\nvil sandsynligvis hade at træffe beslutninger\nog ønske, at en mand eller en anden autoritet træffer dem,\nforudsat at han er en dygtig leder."
+      "danish": "Selv en kvinde, der er en enestående frontfigur,\nkan føle sig tynget af ansvaret for at træffe beslutninger\nog ønske, at en mand eller en anden autoritet træffer dem."
     }
   },
   {
@@ -13099,10 +13089,10 @@
     "id": "text-1301",
     "groupId": "husband-and-wife",
     "date": "2023-10-30T11:00:10.000Z",
-    "text": "Women are not just weak and submissive. They are quite the opposite until someone takes leadership. And someone ought to be able to do that, considering the biological differences. If your woman won't submit, she is not marriage material - at least not to you. That's just nature.",
+    "text": "Women are not just weak and submissive. They are quite the opposite until someone takes leadership. And someone ought to be able to do that, considering the natural differences. If your woman won't submit, she is not marriage material, at least not to you.",
     "coreMessage": "The author portrays female submission as contingent on male leadership and argues that a woman unwilling to submit is unsuitable for marriage to that man.",
     "translations": {
-      "danish": "Kvinder er ikke bare svage og underdanige.\nDe er tværtimod det modsatte, indtil nogen tager lederskabet.\nOg nogen bør kunne gøre det,\nnår man tager de biologiske forskelle i betragtning.\nHvis din kvinde ikke vil underkaste sig,\ner hun ikke egnet til ægteskab –\ni hvert fald ikke med dig.\nSådan er naturen bare."
+      "danish": "Kvinder er ikke bare svage og underdanige.\nDe er tværtimod det modsatte, indtil nogen tager lederskabet.\nOg nogen bør kunne gøre det,\nnår man tager de naturlige forskelle i betragtning.\nHvis din kvinde ikke vil underkaste sig,\ner hun ikke egnet til ægteskab,\ni hvert fald ikke med dig."
     }
   },
   {
@@ -13241,10 +13231,10 @@
     "id": "text-1315",
     "groupId": "choosing-the-right-time",
     "date": "2023-10-13T12:39:55.000Z",
-    "text": "Learn to manage the negative feelings that surface, if you rest for a day or so longer than it pleases you, in order to hold that energy and better be able to deliver a burst of performance.",
-    "coreMessage": "Tolerate the discomfort of resting slightly longer than you want so you can conserve energy for a stronger burst of performance.",
+    "text": "Learn to manage the negative feelings that surface, if you rest for a day or so longer than it pleases you, in order to hold that energy and better be able to deliver a burst of performance when the time comes.",
+    "coreMessage": "Tolerate the discomfort of resting slightly longer than you want so you can conserve energy for a stronger burst of performance when the time comes.",
     "translations": {
-      "danish": "Lær at håndtere de negative følelser,\nder dukker op, når du hviler en dag eller deromkring\nlængere, end du egentlig har lyst til,\nså du bevarer energien\nog bedre kan yde en kortvarig, intens indsats."
+      "danish": "Lær at håndtere de negative følelser,\nder dukker op, når du hviler en dag eller deromkring\nlængere, end du egentlig har lyst til,\nså du bevarer energien\nog bedre kan yde en kortvarig, intens indsats,\nnår tiden kommer."
     }
   },
   {
@@ -13547,10 +13537,10 @@
     "id": "text-1345",
     "groupId": "seeking-and-giving-guidance",
     "date": "2023-09-11T14:23:16.000Z",
-    "text": "You have to seek me to find me. My words will leave you silent at first and you will keep me a secret. But your heart will bubble and words will come.",
-    "coreMessage": "Those who actively seek the speaker will initially respond silently and privately, before inner excitement develops into words.",
+    "text": "My words will leave you silent at first and you will keep me a secret. But your heart will overflow and words will come.",
+    "coreMessage": "The speaker's words initially evoke silence and secrecy, before an overflowing heart finds expression in words.",
     "translations": {
-      "danish": "Du må opsøge mig for at finde mig.\nMine ord vil først gøre dig tavs,\nog du vil holde mig hemmelig.\nMen dit hjerte vil boble over,\nog ordene vil komme."
+      "danish": "Mine ord vil først gøre dig tavs,\nog du vil holde mig hemmelig.\nMen dit hjerte vil boble over,\nog ordene vil komme."
     }
   },
   {
@@ -13942,6 +13932,16 @@
     "coreMessage": "The author distinguishes universal human evil from the comparatively rare condition of being purely evil.",
     "translations": {
       "english": "All people are evil, but relatively few are purely evil."
+    }
+  },
+  {
+    "id": "text-1385",
+    "groupId": "seeking-and-giving-guidance",
+    "date": "2026-12-17T00:00:00.000Z",
+    "text": "Dette er mine erkendelser,\nsandhederne, der består\nefter prøvelsens lutrende ild.",
+    "coreMessage": "The speaker presents personal insights as truths that endure the refining fire of tribulation.",
+    "translations": {
+      "english": "These are my insights,\nthe truths that endure\nafter the refining fire of tribulation."
     }
   }
 ]
