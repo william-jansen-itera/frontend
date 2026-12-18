@@ -53,7 +53,7 @@
         "id": "appearance-and-reputation",
         "summary": "How a person's conduct, status, discretion, and self-presentation affect how others perceive and treat them.",
         "boundary": "Focus on visibility and others' impressions. Use selfish-motives-and-behavior when the central issue is manipulation or self-interest behind the appearance.",
-        "textCount": 44
+        "textCount": 45
       },
       {
         "id": "balancing-care-for-self-and-others",
@@ -65,7 +65,7 @@
         "id": "choosing-the-right-time",
         "summary": "Wait for or recognize the appropriate moment to speak, act, decide, or bring something forward.",
         "boundary": "Focus on timing and readiness. Use clear-and-concise-communication for wording and brevity, or understanding-before-acting for analysis.",
-        "textCount": 10
+        "textCount": 9
       },
       {
         "id": "clear-and-concise-communication",
@@ -89,7 +89,7 @@
         "id": "encouraging-and-developing-others",
         "summary": "Help people grow through inspiration, self-directed goals, accountability, and expressed confidence in their potential.",
         "boundary": "Use when the focus is encouraging another person's growth and agency. Use leadership-and-humility for leadership character or responsibilities more broadly.",
-        "textCount": 7
+        "textCount": 6
       },
       {
         "id": "exlude-these-texts",
@@ -126,19 +126,19 @@
         "id": "folly-and-entertainment",
         "summary": "Foolishness, laziness, impractical expectations, and forms of amusement or fantasy that distract from useful engagement with reality.",
         "boundary": "This group combines folly and empty or escapist entertainment. Use perseverance-and-diligence for sustained effort, and prioritizing-what-matters for deciding what deserves attention.",
-        "textCount": 37
+        "textCount": 38
       },
       {
         "id": "fresh-perspectives-and-change",
         "summary": "Questioning stale assumptions and routines, finding better approaches, and handling the risks and resistance that accompany change.",
         "boundary": "Focus on the need, design, or consequences of change. Use counsel-and-involvement-in-change when participation and buy-in are central.",
-        "textCount": 29
+        "textCount": 28
       },
       {
         "id": "friendship-and-chosen-connection",
         "summary": "Friendship and chosen companionship built through attention, shared time, affinity, and freely maintained connection.",
         "boundary": "Focus on chosen friendship and companionship. Use priority-of-relationships for family, partnership, and caregiving responsibilities.",
-        "textCount": 18
+        "textCount": 19
       },
       {
         "id": "fulfillment-in-gods-purpose",
@@ -213,19 +213,19 @@
         "id": "giving-ideas-time",
         "summary": "Allow ideas and solutions to develop through time, rest, and incubation instead of forcing premature execution.",
         "boundary": "This is a small group about letting ideas mature. Use understanding-before-acting for broader analysis, investigation, and planning.",
-        "textCount": 5
+        "textCount": 9
       },
       {
         "id": "gods-and-mans-teachings",
         "summary": "Contrast divine wisdom and religious formation with human teaching, social conventions, and other sources of knowledge or ethics.",
         "boundary": "Focus on the source and authority of teaching. Use seeking-and-giving-guidance for the practice of learning from advice, teachers, or experience.",
-        "textCount": 14
+        "textCount": 13
       },
       {
         "id": "gods-recognition-or-mans",
         "summary": "Prioritize God's judgment and truth over human approval, conformity, popularity, or recognition; value independent thought where it serves that aim.",
         "boundary": "Focus on whose approval or standard matters. Use appearance-and-reputation for managing how one is perceived.",
-        "textCount": 25
+        "textCount": 26
       },
       {
         "id": "gods-ways-and-unexpected-meaning",
@@ -325,13 +325,13 @@
         "id": "heaven-or-hell",
         "summary": "Descriptions of Heaven and Hell, their conditions, and the contrast between them.",
         "boundary": "Use when a text describes Heaven or Hell as places or focuses on their nature. Use stubbornness-and-condemnation for specific forms or consequences of condemnation, and the-journey-of-our-life for spiritual formation toward God's Kingdom.",
-        "textCount": 11
+        "textCount": 10
       },
       {
-        "id": "haunted-by-demons",
+        "id": "the-devil-and-his-servants",
         "summary": "Texts explaining how demons operate and offering other descriptions of them.",
         "boundary": "Focus on demons themselves, their nature, methods, and influence. Use the-evil-within for human evil or harmful inner tendencies, stubbornness-and-condemnation for specific forms or consequences of condemnation, and heaven-or-hell for descriptions of those places.",
-        "textCount": 0
+        "textCount": 14
       },
       {
         "id": "a-pure-heart",
@@ -355,7 +355,7 @@
         "id": "leadership-and-humility",
         "summary": "Good leadership depends on sound judgment, earned authority, attention to others, and humility rather than unnecessary pressure or self-importance.",
         "boundary": "Focus on the leader's character and legitimate authority. Use counsel-and-involvement-in-change for how a leader brings others into decisions.",
-        "textCount": 22
+        "textCount": 23
       },
       {
         "id": "horse-wisdom",
@@ -367,7 +367,7 @@
         "id": "mercy-and-justice",
         "summary": "Hold together fairness, accountability, repentance, and mercy when responding to human error or wrongdoing.",
         "boundary": "Mercy does not always mean excusing or ignoring harm. Use grace-and-trust for the prior relationship of trust, and personal-renewal-and-forgiveness for one's own transformation.",
-        "textCount": 40,
+        "textCount": 42,
         "similarityClusters": [
           {
             "id": "mercy-and-justice--human-fallibility-and-forbearance",
@@ -456,7 +456,7 @@
         "id": "perseverance-and-diligence",
         "summary": "Make progress through discipline, steady work, repeated effort, habit formation, and continued development of skill.",
         "boundary": "Focus on persistence and practice. Use growth-through-trials when hardship is chiefly a teacher, and prioritizing-what-matters when choosing where effort belongs.",
-        "textCount": 37
+        "textCount": 38
       },
       {
         "id": "personal-renewal-and-forgiveness",
@@ -510,7 +510,7 @@
         "id": "seeking-and-giving-guidance",
         "summary": "Seek, offer, evaluate, and receive advice or teaching; learn from experience, capable people, and one's own inquiry.",
         "boundary": "Focus on learning and guidance. Use uncomfortable-truth for criticism specifically, or clear-and-concise-communication for how a message is expressed.",
-        "textCount": 34
+        "textCount": 36
       },
       {
         "id": "selfish-motives-and-behavior",
@@ -540,7 +540,7 @@
         "id": "stubbornness-and-condemnation",
         "summary": "Texts about condemnation, resistance to returning to truth, hardened attitudes, and spiritual consequences.",
         "boundary": "The group is conceptually mixed, with some texts on confession or maturity. Check actual members closely; do not use it as a general category for disagreement or disapproval.",
-        "textCount": 14
+        "textCount": 13
       },
       {
         "id": "suitable-burdens-and-capacity",
@@ -558,7 +558,7 @@
         "id": "the-gift-of-talent",
         "summary": "Recognize aptitude and ability, how talent grows through suitable challenges, and how achievement relates to opportunity and starting conditions.",
         "boundary": "Focus on capability and fit. Use perseverance-and-diligence for effort and practice, or suitable-burdens-and-capacity for the demands placed on someone.",
-        "textCount": 17
+        "textCount": 15
       },
       {
         "id": "the-good-and-the-bad-servant",
@@ -612,7 +612,7 @@
         "id": "uncovering-problems-early",
         "summary": "Notice risks, warnings, and small or hidden problems early so they can be understood and addressed before their effects grow.",
         "boundary": "Focus on early detection and timely response. Use addressing-root-causes when the central concern is the underlying cause rather than when the problem is noticed.",
-        "textCount": 11
+        "textCount": 10
       },
       {
         "id": "understanding-before-acting",
@@ -630,7 +630,7 @@
         "id": "warmth-and-coldness",
         "summary": "How emotional warmth, affection, openness, and kindness create connection, while coldness or hostility creates distance.",
         "boundary": "Focus on relational warmth and its effects. Use gentle-and-harsh-words for verbal correction and priority-of-relationships for family obligations.",
-        "textCount": 21
+        "textCount": 20
       }
     ]
   }

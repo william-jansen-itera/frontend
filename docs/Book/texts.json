@@ -661,10 +661,10 @@
     "id": "text-0065",
     "groupId": "rebellious-spirit",
     "date": "2021-09-30T00:00:00.000Z",
-    "text": "Det er på venstrefløjen en mennesketype, som bruger socialisme og humanisme som et påskud for at rane til sig af andre folks ejendom. Det handler ikke om at give til nødstedte og trængende. De kan ikke selv få for mig meget.",
-    "coreMessage": "The author accuses some on the political left of invoking socialism and humanism to take others' property for themselves rather than help the needy.",
+    "text": "På venstrefløjen findes en mennesketype, der bruger oprørske politiske forestillinger som påskud for at tilegne sig andres værdier. For dem handler det ikke om at hjælpe nødstedte og trængende, men om at omstyrte samfundet og omfordele ressourcerne til egen fordel. De kan aldrig selv få nok.",
+    "coreMessage": "The author accuses a type of person on the political left of using rebellious political ideas to appropriate others' assets, overturn society, and redistribute resources for personal gain rather than help those in need.",
     "translations": {
-      "english": "On the political left, there is a type of person who uses socialism and humanism as a pretext to plunder other people’s property. It is not about giving to the needy and destitute. They themselves cannot get much from me."
+      "english": "On the political left, there is a type of person who uses rebellious political ideas as a pretext to appropriate other people's assets. For them, it is not about helping those in distress and in need, but about overturning society and redistributing resources to their own advantage. They can never get enough for themselves."
     }
   },
   {
@@ -751,7 +751,7 @@
   },
   {
     "id": "text-0074",
-    "groupId": "choosing-the-right-time",
+    "groupId": "giving-ideas-time",
     "date": "2021-07-31T00:00:00.000Z",
     "text": "Med tiden vil de relevante ord flyde af sig selv.",
     "coreMessage": "With time, the words appropriate to a situation will come naturally.",
@@ -1005,7 +1005,7 @@
   },
   {
     "id": "text-0099",
-    "groupId": "uncovering-problems-early",
+    "groupId": "understanding-before-acting",
     "date": "2021-01-31T00:00:00.000Z",
     "text": "Ønsk ikke løsninger fra folk, som kun tænker på at løse opgaven, og springer over problemerne undervejs.",
     "coreMessage": "Do not rely on solutions from people focused solely on finishing a task while ignoring problems encountered along the way.",
@@ -1167,7 +1167,7 @@
   },
   {
     "id": "text-0115",
-    "groupId": "the-gift-of-talent",
+    "groupId": "understanding-before-acting",
     "date": "2020-11-30T00:00:00.000Z",
     "text": "Bare fordi nogen kan slippe afsted med at håndtere et ansvar på en ubehjælpelig måde i lang tid, betyder det ikke, at de er selvskrevne mestre.",
     "coreMessage": "Getting away with incompetent handling of responsibilities for years does not make someone an established master of the work.",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "text-0128",
-    "groupId": "stubbornness-and-condemnation",
+    "groupId": "mercy-and-justice",
     "date": "2020-09-30T00:00:00.000Z",
     "text": "Når vi ser på hinanden, kan vi håbe, at der er plads til kærlighed midt i alle fejlene. Fordømmelse passer sig aldrig.",
     "coreMessage": "Human flaws should leave room for love rather than condemnation, which the author considers never appropriate.",
@@ -1367,7 +1367,7 @@
   },
   {
     "id": "text-0135",
-    "groupId": "stubbornness-and-condemnation",
+    "groupId": "friendship-and-chosen-connection",
     "date": "2020-08-31T00:00:00.000Z",
     "text": "En tabt sjæl er en skam og efterlader mange uforløste tanker.",
     "coreMessage": "The loss of a soul is tragic and leaves unresolved thoughts behind.",
@@ -1759,7 +1759,7 @@
   },
   {
     "id": "text-0174",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "the-gift-of-talent",
     "date": "2019-12-31T00:00:00.000Z",
     "text": "Man må være villig til at gå videre i sin karriere, da den ofte ikke udvikler sig, som man kunne ønske, uanset ens egen indsats. Tænk hellere på, hvad der vil ske, end hvad du mener, der burde ske. Og ager derefter.",
     "coreMessage": "Be willing to move on in your career and act on likely developments rather than what you believe should happen, since effort alone does not ensure the progress you desire.",
@@ -2175,7 +2175,7 @@
   },
   {
     "id": "text-0215",
-    "groupId": "stubbornness-and-condemnation",
+    "groupId": "mercy-and-justice",
     "date": "2019-06-30T00:00:00.000Z",
     "text": "Jesus kom ikke for at fordømme, men for at føre os tilbage på sandhedens vej.",
     "coreMessage": "Jesus' purpose was to restore people to truth rather than condemn them.",
@@ -2819,7 +2819,7 @@
     "id": "text-0278",
     "groupId": "uncovering-problems-early",
     "date": "2018-06-30T00:00:00.000Z",
-    "text": "Jo hurtigere du går i rette med en person, des mere uforberedt er personen på at yde modstand.",
+    "text": "Jo hurtigere du går i rette med en person, desto mindre forberedt er personen på at yde modstand.",
     "coreMessage": "Addressing someone's wrongdoing sooner gives them less time to prepare resistance.",
     "translations": {
       "english": "The sooner you take someone to task, the less prepared they are to resist."
@@ -3407,10 +3407,10 @@
     "id": "text-0336",
     "groupId": "uncovering-problems-early",
     "date": "2017-08-31T00:00:00.000Z",
-    "text": "Hellere forberede sig ved at undersøge, hvad der forekommer relevant eller risikabelt først og så tilrettelægge sine \nhandlinger senere, end at følge en specifik plan med begrænset viden. De bedste ideer er sjældent helt forudsigelige.",
-    "coreMessage": "Investigate relevant uncertainties and risks before planning actions rather than committing prematurely with limited knowledge, since the best ideas often emerge unexpectedly.",
+    "text": "Hellere forberede sig ved først at undersøge, hvad der forekommer mest relevant og risikabelt, og derefter tilrettelægge sine handlinger, end at følge en specifik plan med begrænset viden. De bedste ideer er sjældent helt forudsigelige.",
+    "coreMessage": "Investigate what seems most relevant and risky before planning actions rather than committing prematurely with limited knowledge, since the best ideas often emerge unexpectedly.",
     "translations": {
-      "english": "It is better to prepare by first investigating what seems relevant or risky and then planning your actions, rather than following a specific plan based on limited information. The best ideas are rarely entirely predictable."
+      "english": "It is better to prepare by first investigating what seems most relevant and risky and then planning your actions, rather than following a specific plan based on limited knowledge. The best ideas are rarely entirely predictable."
     }
   },
   {
@@ -4161,7 +4161,7 @@
   },
   {
     "id": "text-0410",
-    "groupId": "uncovering-problems-early",
+    "groupId": "understanding-before-acting",
     "date": "2016-11-30T00:00:00.000Z",
     "text": "Den opgave, som ikke er udført med den fornødne viden og grundighed skaber problemer, som kan være skjulte til at begynde med. Kan man ikke gøre noget ordentligt, skal man hellere lade være, for før eller siden viser problemerne sig.",
     "coreMessage": "Work lacking adequate knowledge and care creates initially hidden problems; refrain if you cannot do it properly, because defects eventually emerge.",
@@ -4565,12 +4565,12 @@
   },
   {
     "id": "text-0450",
-    "groupId": "the-gift-of-talent",
+    "groupId": "gods-recognition-or-mans",
     "date": "2016-09-30T00:00:00.000Z",
-    "text": "Spørgsmålet er ikke, hvor meget succes du har, men om det du gjorde var succesfuldt.",
-    "coreMessage": "Judge success by whether your actions achieved their purpose rather than by how successful you appear personally.",
+    "text": "Spørgsmålet er ikke, hvor meget succes du har, men om det, du gjorde, var godt.",
+    "coreMessage": "What matters is whether what you did was good, not how much personal success you have.",
     "translations": {
-      "english": "The question is not how much success you have, but whether what you did succeeded."
+      "english": "The question is not how much success you have, but whether what you did was good."
     }
   },
   {
@@ -5335,7 +5335,7 @@
   },
   {
     "id": "text-0526",
-    "groupId": "uncovering-problems-early",
+    "groupId": "appearance-and-reputation",
     "date": "2016-01-31T00:00:00.000Z",
     "text": "Den, som hverken udstiller sine fejl i sin stræben efter at finde problemers rødder eller dækker over problemer og lader dem ligge for at undgå at få sine fejl udstillet, handler kløgtigt. Den, som gør sit yderste for at bevare sin saglighed uden at kompromittere sit omdømme, vinder i begge henseender.",
     "coreMessage": "Investigate root causes objectively without unnecessarily exposing your mistakes or concealing problems to protect your reputation.",
@@ -6107,7 +6107,7 @@
   },
   {
     "id": "text-0601",
-    "groupId": "warmth-and-coldness",
+    "groupId": "leadership-and-humility",
     "date": "2015-05-31T00:00:00.000Z",
     "text": "Den træner og vejleder som er godmodig, glad og dygtig opnår stor beundring af sin elev.",
     "coreMessage": "A mentor's combination of competence, cheerfulness, and good nature inspires strong admiration in students.",
@@ -6191,10 +6191,10 @@
     "id": "text-0610",
     "groupId": "heaven-or-hell",
     "date": "2015-04-30T00:00:00.000Z",
-    "text": "Det er ret simpelt. Du er fuldkommen magtesløs, når din sidste tid kommer. Som en, der intet har, og som mangler alt. Åbnede man sit hjerte for Jesus og var kærlig mod sin næste, så kommer man i sikkerhed. Så har man velbehag hos Gud. Gjorde man det ikke, så får man at føle, hvad det vil sige. Det, man ikke forstod, kommer man til at forstå fuldt ud. Den smerte, man overlod andre til, får man at mærke på sin egen krop. Det man trænger til, skal man ikke få. Det, man beder om, skal ikke blive hørt. Der, hvor man håber at blive modtaget med kærlighed, får man ikke adgang. Der vil være som en ørkesløs evighed til erkendelse. På dette sted  der være jammer og gråd og fortrydelse, indtil alle de troløse til sidst skal kastes i den evige ild.",
+    "text": "Vi er magtesløse, når vores sidste tid kommer. Som en, der intet har, og som mangler alt.\n\nÅbnede man sit hjerte for Jesus og var kærlig mod sin næste, kommer man i sikkerhed. Så har man velbehag hos Gud.\n\nGjorde man det ikke, så får man at føle, hvad det vil sige. Det, man ikke forstod, kommer man til at forstå fuldt ud.\n\nDen smerte, man overlod andre til, får man at mærke på sin egen krop. Det, man trænger til, skal man ikke få. Det, man beder om, skal ikke blive hørt.\n\nDer, hvor man håber at blive modtaget med kærlighed, får man ikke adgang.\n\nDer vil være en ørkesløs evighed til erkendelse. På dette sted vil der være jammer og gråd og fortrydelse, indtil de troløse til sidst skal kastes i den evige ild.",
     "coreMessage": "At death, love for Jesus and one's neighbor brings safety, while faithlessness brings abandonment, firsthand knowledge of others' suffering, remorse, and eventual eternal fire.",
     "translations": {
-      "english": "It is quite simple. You are completely powerless when your final hour comes, like someone who has nothing and lacks everything. If you open your heart to Jesus and are loving toward your neighbor, you will be safe. Then you will be pleasing to God. If you do not, you will learn what that means. What you did not understand, you will come to understand fully. The pain you left others to bear, you will feel in your own body. What you need, you will not receive. What you ask for will not be heard. Where you hope to be welcomed with love, you will not be admitted. There will be a bleak eternity of realization. In that place there will be wailing, weeping, and regret, until all the faithless are finally cast into the eternal fire."
+      "english": "We are powerless when our final hour comes. Like someone who has nothing and lacks everything.\n\nIf you opened your heart to Jesus and were loving toward your neighbor, you will be safe. Then you will be pleasing to God.\n\nIf you did not, you will learn what that means. What you did not understand, you will come to understand fully.\n\nThe pain you left others to bear, you will feel in your own body. What you need, you will not receive. What you ask for will not be heard.\n\nWhere you hope to be welcomed with love, you will not be admitted.\n\nThere will be a bleak eternity of realization. In that place there will be wailing, weeping, and regret, until the faithless are finally cast into the eternal fire."
     }
   },
   {
@@ -7091,10 +7091,10 @@
     "id": "text-0704",
     "groupId": "the-gift-of-talent",
     "date": "2012-12-31T00:00:00.000Z",
-    "text": "Som ung medarbejder skal man være indstillet på at opnå succeser, som man kan forhandle med for at forbedre sine betingelser, for de fleste ældre kolleger giver ikke noget fra sig frivilligt.",
-    "coreMessage": "Young employees should build achievements that provide negotiating leverage, since the author expects most older colleagues to resist voluntarily relinquishing advantages.",
+    "text": "Som ung medarbejder må man skabe resultater, der kan bruges til at forhandle bedre vilkår, for anciennitet giver ofte etablerede kolleger fordele, som der nødigt ændres på.",
+    "coreMessage": "Young employees need results that provide leverage to negotiate better terms, since seniority often gives established colleagues advantages that are resistant to change.",
     "translations": {
-      "english": "As a young employee, you should be prepared to achieve successes that you can use as leverage to negotiate better terms, because most older colleagues will not give anything up voluntarily."
+      "english": "As a young employee, you need to produce results that can be used to negotiate better terms, because seniority often gives established colleagues advantages that there is reluctance to change."
     }
   },
   {
@@ -7141,7 +7141,7 @@
   },
   {
     "id": "text-0709",
-    "groupId": "understanding-before-acting",
+    "groupId": "giving-ideas-time",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Overvej en handling indtil du føler dig overbevist.",
     "coreMessage": "Continue considering an action until you feel convinced about taking it.",
@@ -7203,10 +7203,10 @@
     "id": "text-0715",
     "groupId": "uncovering-problems-early",
     "date": "2011-12-31T00:00:00.000Z",
-    "text": "Opgaver, man ikke kender løsningen på, føles større end de er. Vent derfor ikke med at begynde på opgaver, for at du ikke skal ængtes over opgaver, som nemt lader sig løse, og din byrde ikke skal føles tungere, end den er.",
-    "coreMessage": "Begin unfamiliar tasks promptly, because not knowing the solution exaggerates their apparent difficulty and creates needless anxiety.",
+    "text": "Opgaver, man er usikker på løsningen af, føles større, end de er. Vent derfor ikke med at begynde på dem, så du ikke ængstes over noget, der lader sig løse, og din byrde ikke føles tungere, end den er.",
+    "coreMessage": "Uncertainty about how to solve tasks makes them feel larger than they are; start promptly to avoid anxiety over solvable problems and an exaggerated sense of burden.",
     "translations": {
-      "english": "Tasks whose solutions are unknown feel bigger than they are. Do not put off starting, or you may become anxious about tasks that are easily solved and make your burden feel heavier than it is."
+      "english": "Tasks you are unsure how to solve feel bigger than they are. Do not put off starting them, so you do not become anxious about something that can be solved and your burden does not feel heavier than it is."
     }
   },
   {
@@ -7467,16 +7467,6 @@
     "coreMessage": "Listening to criticism and early suspicions helps detect problems sooner and limit their consequences.",
     "translations": {
       "english": "The sooner a problem is noticed, the smaller its effects will be. Listen to critical voices and people who sense trouble, and address problems early."
-    }
-  },
-  {
-    "id": "text-0742",
-    "groupId": "understanding-before-acting",
-    "date": "2011-12-31T00:00:00.000Z",
-    "text": "Overvej en handling indtil du føler dig overbevist.",
-    "coreMessage": "Think through a proposed action until you feel persuaded that you should take it.",
-    "translations": {
-      "english": "Think an action through until you feel convinced."
     }
   },
   {
@@ -7758,16 +7748,6 @@
     }
   },
   {
-    "id": "text-0770",
-    "groupId": "understanding-before-acting",
-    "date": "2011-12-31T00:00:00.000Z",
-    "text": "Overvej en handling indtil du føler dig overbevist.",
-    "coreMessage": "Do not stop deliberating over an action until you feel convinced.",
-    "translations": {
-      "english": "Think an action through until you feel convinced."
-    }
-  },
-  {
     "id": "text-0771",
     "groupId": "prioritizing-what-matters",
     "date": "2011-12-31T00:00:00.000Z",
@@ -7809,7 +7789,7 @@
   },
   {
     "id": "text-0776",
-    "groupId": "understanding-before-acting",
+    "groupId": "giving-ideas-time",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Man kan somme tider komme længere med en opgave ved at holde tænkepause. Løsninger som er gennemtænkte lader sig hurtigere udføre og giver færre fejltrin.",
     "coreMessage": "Pausing to think can accelerate progress because well-considered solutions execute faster and produce fewer mistakes.",
@@ -8227,7 +8207,7 @@
   },
   {
     "id": "text-0818",
-    "groupId": "the-gift-of-talent",
+    "groupId": "perseverance-and-diligence",
     "date": "2006-12-31T00:00:00.000Z",
     "text": "Intet livsmål kan opnås uden at det kræver vedholdenhed i udvikling af færdigheder.",
     "coreMessage": "Achieving life goals requires sustained commitment to developing the necessary skills.",
@@ -8569,10 +8549,10 @@
     "id": "text-0852",
     "groupId": "warmth-and-coldness",
     "date": "2026-04-25T22:19:20.000Z",
-    "text": "There is no excitement, however thrilling,\nno achievement, however grand,\nthat will satisfy your soul\nlike a simple moment of love —\nfor your companion or someone\nyou just met today.\nOnly these moments prepare you,\nwith enough fulfillment and reward,\nto enter death without fear.\n\nLove is always the beginning\nof something new and wonderful.\nAnd when it is carried through death,\nsomething even more lush and beautiful,\nblossoms from it,\nsomething death cannot contain.\nFor as fear of God is the beginning of wisdom,\nlove is the beginning of life.",
-    "coreMessage": "Love fulfills the soul beyond achievement, prepares it to meet death fearlessly, and begins a life whose beauty can blossom beyond death.",
+    "text": "Love is always the beginning\nof something new and wonderful.\nAnd when it is carried through death,\nsomething even more lush and beautiful,\nblossoms from it,\nsomething death cannot contain.\nFor as fear of God is the beginning of wisdom,\nlove is the beginning of life.",
+    "coreMessage": "Love is the beginning of life and of new beauty that can blossom beyond death, just as fear of God is the beginning of wisdom.",
     "translations": {
-      "danish": "Ingen spænding, hvor stor den end er, og ingen bedrift, hvor storslået den end er, kan tilfredsstille din sjæl som et enkelt øjeblik af kærlighed - til din ledsager eller en, du lige har mødt i dag.\nKun sådanne øjeblikke giver dig en følelse af fylde og belønning, der gør dig klar til at møde døden uden frygt.\n\nKærlighed er altid begyndelsen\npå noget nyt og vidunderligt.\nOg når den bæres med gennem døden,\nspirer der noget endnu frodigere og smukkere frem af den,\nnoget, døden ikke kan rumme.\nFor ligesom gudsfrygt er begyndelsen på visdom,\ner kærlighed begyndelsen på livet."
+      "danish": "Kærlighed er altid begyndelsen\npå noget nyt og vidunderligt.\nOg når den bæres med gennem døden,\nspirer der noget endnu frodigere og smukkere frem af den,\nnoget, døden ikke kan rumme.\nFor ligesom gudsfrygt er begyndelsen på visdom,\ner kærlighed begyndelsen på livet."
     }
   },
   {
@@ -8727,7 +8707,7 @@
   },
   {
     "id": "text-0868",
-    "groupId": "uncovering-problems-early",
+    "groupId": "understanding-before-acting",
     "date": "2026-03-20T13:06:21.000Z",
     "text": "Move fast and you miss the details.\nMove slow and you miss the deadline.\nStart fast by covering the ground first\nand finish slow by devoting careful attention.",
     "coreMessage": "Balance speed and thoroughness by surveying the work quickly at first, then slowing down for careful attention before completion.",
@@ -8959,10 +8939,10 @@
     "id": "text-0891",
     "groupId": "rebellious-spirit",
     "date": "2025-12-08T22:30:18.000Z",
-    "text": "The result of their constant Marxist attack on imaginary oppressors everywhere is that they eventually turn against their own people. This is a phase such tyrants have always gone through. If it seems a bit crazy or a little off, it is worse than you think. By comparison, hard‑working people rarely go mad.",
-    "coreMessage": "The author claims Marxist attacks on imagined oppressors inevitably turn against their own people, reflect worsening tyranny, and contrast with hardworking people's relative stability.",
+    "text": "The result of their constant rebellion\nagainst imaginary oppressors everywhere is\nthat they eventually turn against their own people.",
+    "coreMessage": "Constant rebellion against imaginary oppressors eventually turns against one's own people.",
     "translations": {
-      "danish": "Resultatet af deres konstante marxistiske angreb\npå indbildte undertrykkere overalt er,\nat de til sidst vender sig mod deres egne folk.\nDet er en fase, som den slags tyranner altid har gennemgået.\nHvis det virker en smule vanvittigt eller lidt forkert,\ner det værre, end du tror.\nTil sammenligning bliver hårdtarbejdende mennesker\nsjældent vanvittige."
+      "danish": "Resultatet af deres konstante oprør\nmod indbildte undertrykkere overalt er,\nat de til sidst vender sig mod deres eget folk."
     }
   },
   {
@@ -8979,10 +8959,10 @@
     "id": "text-0893",
     "groupId": "rebellious-spirit",
     "date": "2025-12-06T23:09:07.000Z",
-    "text": "The constant attack on imaginary oppressors in Marxism becomes oppressive when the establishment is filled with such people attacking innocent citizens.",
-    "coreMessage": "The author argues that Marxist opposition to imagined oppressors becomes actual oppression when its adherents gain institutional power and target innocent citizens.",
+    "text": "The attacks on imaginary oppressors\nbecome oppressive themselves when established institutions\ncontain many such people\nwho use their positions to attack ordinary citizens.",
+    "coreMessage": "Attacks on imaginary oppressors become oppressive when many people within established institutions use their positions to attack ordinary citizens.",
     "translations": {
-      "danish": "Marxismens konstante angreb på indbildte undertrykkere\nbliver undertrykkende, når de etablerede institutioner\ner fyldt med den slags mennesker,\nder angriber uskyldige borgere."
+      "danish": "Angrebene på indbildte undertrykkere\nbliver selv undertrykkende, når de etablerede institutioner\nrummer mange af den slags mennesker,\nder benytter deres position til at angribe almindelige borgere."
     }
   },
   {
@@ -8999,10 +8979,10 @@
     "id": "text-0895",
     "groupId": "rebellious-spirit",
     "date": "2025-12-05T15:34:08.000Z",
-    "text": "Outlawing the expression of inconvenient and uncomfortable truths about certain groups in society is Marxist tyranny.",
-    "coreMessage": "The author characterizes banning uncomfortable truths about social groups as Marxist tyranny.",
+    "text": "It is tyranny over opinion when they prohibit people by law from expressing inconvenient and uncomfortable truths about certain groups in society simply because those groups are considered oppressed.",
+    "coreMessage": "The author characterizes legally prohibiting inconvenient and uncomfortable truths about social groups solely because they are considered oppressed as tyranny over opinion.",
     "translations": {
-      "danish": "At forbyde folk at udtrykke ubekvemme og ubehagelige\nsandheder om bestemte grupper i samfundet\ner marxistisk tyranni."
+      "danish": "Det er meningstyranni, når de ved lov forbyder mennesker at udtrykke ubekvemme og ubehagelige sandheder om bestemte grupper i samfundet, blot fordi man anser dem for undertrykte."
     }
   },
   {
@@ -9401,10 +9381,10 @@
     "id": "text-0935",
     "groupId": "rebellious-spirit",
     "date": "2025-09-21T12:06:18.000Z",
-    "text": "If you've ever wondered why you're being attacked from all sides - accused of things you're not truly guilty of, but that are somehow tied to your social position - If you've thought, \"That was totally unnecessary. Why are they coming after me as if I've done something to them?\"   You're not paranoid for feeling unfairly targeted.\n\nThis is classic Marxism, and it's more alive than ever. In this ideology, there are only oppressors and the oppressed, locked in a never-ending struggle to overturn the hierarchy. Where it was once capitalists versus workers, now - under the banner of wokism - a host of identity groups are pitted against one another.\n\nIf you're thinking, \"This is obviously very stupid,\" you're right. It's one-sided, unfair, and chaotic. And if you're asking yourself, \"Where will it end?\" - you're right to wonder. It won't end until identity itself is erased. And that, of course, is impossible. Just say no.",
-    "coreMessage": "The author attributes unfair identity-based accusations to Marxist struggle recast as wokism, argues that its conflict cannot end while identities persist, and urges rejection.",
+    "text": "Have you ever wondered\nwhy you are being attacked from several sides,\naccused of things you are not guilty of,\nbut which are somehow associated\nwith your social position as a white man?\nHave you thought:\n\"That was completely unnecessary. Why are they coming after me,\nas if I had done something to them?\"\nThen you are not necessarily being overly suspicious\nfor feeling unfairly singled out.\nIt is the spirit of rebellion against society at work.\nIt has had many faces,\nsuch as Marxism, feminism, multiculturalism, and woke,\nand is more prominent today than ever,\nas it has gained a foothold\nin society's established structures.\nIn this way of thinking, there are only oppressors and the oppressed,\nlocked in an endless struggle to overturn the hierarchy.\nWhere it was once capitalists versus workers,\na wide range of identity groups are now,\nunder the same banner, designated as oppressed\nand pitted against others.\nIf you think, \"This is clearly very unreasonable,\"\nthat is understandable. Such a way of thinking can become\none-sided, unfair, and chaotic.\nAnd if you ask yourself, \"Where will it end?\"\nyou have good reason to ask.\nFor if people's very identity\nis made the problem,\nhow can the conflict ever end?\nThat way of thinking cannot lead to reconciliation.\nJust say no!",
+    "coreMessage": "The author attributes unfair accusations tied to being a white man to a spirit of rebellion against society, identifies Marxism, feminism, multiculturalism, and woke as its forms, and argues that an identity-based oppressor-versus-oppressed worldview cannot lead to reconciliation and should be rejected.",
     "translations": {
-      "danish": "Hvis du nogensinde har undret dig over,\nhvorfor du bliver angrebet fra alle sider –\nbeskyldt for ting, du ikke reelt er skyldig i,\nmen som på en eller anden måde hænger sammen\nmed din sociale position – hvis du har tænkt: \n»Det var helt unødvendigt. Hvorfor går de efter mig,\nsom om jeg har gjort dem noget?«\nSå er du ikke paranoid, fordi du føler dig uretfærdigt udpeget.\n\nDet er klassisk marxisme, og den er mere levende end nogensinde.\nI denne ideologi findes der kun undertrykkere og de undertrykte,\nlåst fast i en endeløs kamp for at vælte hierarkiet.\nHvor det før var kapitalister mod arbejdere,\nbliver en lang række identitetsgrupper nu –\nunder wokismens banner – sat op mod hinanden.\n\nHvis du tænker: »Det her er tydeligvis meget dumt«,\nhar du ret. Det er ensidigt, uretfærdigt og kaotisk.\nOg hvis du spørger dig selv: »Hvor ender det?« –\nså er det med god grund, du spørger.\nDet ender ikke, før selve identiteten er udslettet.\nOg det er selvfølgelig umuligt. Sig bare nej."
+      "danish": "Har du nogensinde undret dig over,\nhvorfor du bliver angrebet fra flere sider,\nbeskyldt for ting, du ikke er skyldig i,\nmen som på en eller anden måde forbindes\nmed din sociale position som hvid mand?\nHar du tænkt:\n»Det var helt unødvendigt. Hvorfor går de efter mig,\nsom om jeg har gjort dem noget?«\nSå er du ikke nødvendigvis overdrevent mistænksom,\nfordi du føler dig uretfærdigt udpeget.\nDet er den samfundsoprørske ånd, der gør sig gældende.\nDen har haft mange ansigter,\nsåsom marxisme, feminisme, multikulturalisme og woke,\nog er i dag mere fremtrædende end nogensinde,\nefterhånden som den har vundet indpas\ni samfundets etablerede strukturer.\nI denne tankegang findes der kun undertrykkere og undertrykte,\nlåst fast i en endeløs kamp for at vælte hierarkiet.\nHvor det før var kapitalister mod arbejdere,\nbliver en lang række identitetsgrupper nu\nunder samme banner udpeget som undertrykte\nog sat op imod andre.\nTænker du: »Det her er tydeligvis meget urimeligt«,\ner det forståeligt. En sådan tankegang kan blive\nensidig, uretfærdig og kaotisk.\nOg spørger du dig selv: »Hvor ender det?«\nså er det med god grund, du spørger.\nFor hvis selve menneskers identitet\nbliver gjort til problemet,\nhvordan skal konflikten så nogensinde ophøre?\nDen tankegang kan ikke føre til forsoning.\nSig bare nej!"
     }
   },
   {
@@ -9421,10 +9401,10 @@
     "id": "text-0937",
     "groupId": "a-pure-heart",
     "date": "2025-09-16T20:56:30.000Z",
-    "text": "This girl is quite skilled for her age,\nand her talents flow naturally.\nBut it is not her abilities\nthat define her worth -\nit is the way she is.\nIt’s the warmth and kindness,\nthe reaching out and open-heartedness,\nthe way such qualities\nare so often exhibited by a child.\nThat, alone, is enough to enter Heaven.",
+    "text": "There can be grace in hearing a young girl\nsing and play an instrument skillfully\nwhen her abilities come entirely naturally to her.\nBut it is not her abilities\nthat determine her worth.\nIt is who she is.\nIt is the warmth and kindness,\nthe reaching out to others and being openhearted,\nand how such qualities\nare so often expressed in a child.\nThat alone is enough to enter Heaven.",
     "coreMessage": "A child's worth lies in warmth, kindness, and openheartedness rather than talent; those qualities alone are presented as sufficient for entering Heaven.",
     "translations": {
-      "danish": "Denne pige er meget dygtig for sin alder,\nog hendes evner kommer helt naturligt til hende.\nMen det er ikke hendes evner,\nder afgør hendes værd –\ndet er den, hun er.\nDet er varmen og venligheden,\ndet at række ud mod andre og være åbenhjertet,\nog hvordan sådanne egenskaber\nså ofte kommer til udtryk hos et barn.\nDet alene er nok til at komme i Himlen."
+      "danish": "Det kan være yndefuldt at høre en ung pige\nsynge og spille dygtigt på et instrument,\nnår hendes evner kommer helt naturligt til hende.\nMen det er ikke hendes evner,\nder afgør hendes værd.\nDet er den, hun er.\nDet er varmen og venligheden,\ndet at række ud mod andre og være åbenhjertet,\nog hvordan sådanne egenskaber\nså ofte kommer til udtryk hos et barn.\nDet alene er nok til at komme i Himlen."
     }
   },
   {
@@ -9845,7 +9825,7 @@
   },
   {
     "id": "text-0979",
-    "groupId": "heaven-or-hell",
+    "groupId": "stubbornness-and-condemnation",
     "date": "2025-05-26T17:40:06.000Z",
     "text": "The immature believer insists,\n'God would never turn away from me -\nHe is not like that.'\nYet, those who disregard His guidance\nthroughout their lives\nand remain indifferent to their sins\nuntil their death\nwill find themselves lost and abandoned\nin a place of darkness.",
     "coreMessage": "Presuming God's acceptance while ignoring His guidance and remaining indifferent to sin until death leads to abandonment in darkness.",
@@ -10027,10 +10007,10 @@
     "id": "text-0997",
     "groupId": "stubbornness-and-condemnation",
     "date": "2025-04-01T17:38:55.000Z",
-    "text": "If you are not using your talents\nto make the world around you a better place, \nyou will rightfully go up in flames.",
+    "text": "Anyone who does not use their talents to make the world around them a better place will rightfully go up in flames.",
     "coreMessage": "The author declares fiery destruction a deserved consequence of failing to use one's talents to improve the surrounding world.",
     "translations": {
-      "danish": "Hvis du ikke bruger dine talenter til at gøre verden omkring dig til et bedre sted, vil du med rette gå op i flammer."
+      "danish": "Den, som ikke bruger sine talenter til at gøre verden omkring sig til et bedre sted, vil med rette gå op i flammer."
     }
   },
   {
@@ -10329,10 +10309,10 @@
     "id": "text-1027",
     "groupId": "uncovering-problems-early",
     "date": "2025-02-11T14:01:59.000Z",
-    "text": "It is a fairly common risk-reduction strategy\nto delay interfering in a problem\nuntil the problem either resolves itself\nthrough the effort of others,\nloses relevance,\nor until more data and facts emerge,\nmaking the solution more evident.\nHowever, it is not the most effective strategy,\nand some problems won't go away. \nTherefore, avoid relying heavily on this approach,\nwhen aiming to save money\nor when reform is needed.",
-    "coreMessage": "Waiting can reduce uncertainty or let others resolve problems, but the strategy is not most effective and should not dominate cost-saving or reform efforts.",
+    "text": "It is not uncommon to delay intervening in a problem until it either resolves itself through others' efforts, loses its relevance, or more data and facts emerge, making the solution clearer. But some problems do not diminish; they grow. Therefore, do not rely too heavily on this approach when major changes are needed.",
+    "coreMessage": "Delaying intervention may allow a problem to resolve or become clearer, but some problems grow instead of diminishing, so do not rely too heavily on waiting when major changes are needed.",
     "translations": {
-      "danish": "En forholdsvis almindelig strategi til at reducere risiko er at udskyde indgriben i et problem, indtil det enten løser sig selv gennem andres indsats, mister sin relevans, eller indtil der dukker flere data og fakta op, så løsningen bliver tydeligere. Det er dog ikke den mest effektive strategi, og nogle problemer forsvinder ikke. Stol derfor ikke for meget på denne tilgang, når du forsøger at spare penge, eller når der er behov for reformer."
+      "danish": "Det er ikke ualmindeligt at udskyde indgriben i et problem, indtil det enten løser sig selv gennem andres indsats, mister sin relevans, eller der dukker flere data og fakta op, så løsningen bliver tydeligere. Men nogle problemer svinder ikke, men vokser. Stol derfor ikke for meget på denne tilgang, når der er behov for større forandringer."
     }
   },
   {
@@ -10469,10 +10449,10 @@
     "id": "text-1041",
     "groupId": "a-pure-heart",
     "date": "2025-01-16T13:28:59.000Z",
-    "text": "Humans have that love inside of us.\nNo logic or knowledge is involved.\nIt may seem useless,\nbut it's the only thing\nwe are worthless without.",
+    "text": "We humans carry love within us.\nIt is about neither logic nor knowledge.\nIt may seem useless,\nbut without it we are worth nothing.",
     "coreMessage": "Innate human love needs neither logic nor knowledge and, though seemingly impractical, is presented as indispensable to human worth.",
     "translations": {
-      "danish": "Vi mennesker bærer den kærlighed i os.\nDen handler hverken om logik eller viden.\nDen kan synes unyttig,\nmen uden den er vi intet værd."
+      "danish": "Vi mennesker bærer kærligheden i os.\nDen handler hverken om logik eller viden.\nDen kan synes unyttig,\nmen uden den er vi intet værd."
     }
   },
   {
@@ -10647,7 +10627,7 @@
   },
   {
     "id": "text-1059",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-12-19T21:42:13.000Z",
     "text": "Some people do the Devil's work\nby using people's pride and desires\nto lead them to their fall.\nHowever, don't be shocked when you find\nthat aiding him also entails sharing his fate,\nand that it is a temporary thrill,\nsince he is bound for destruction.",
     "coreMessage": "Leading others to ruin through pride and desire serves the Devil, but its brief thrill ends in sharing his destruction.",
@@ -10707,12 +10687,12 @@
   },
   {
     "id": "text-1065",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-12-12T19:48:30.000Z",
-    "text": "The most powerful deception,\nwhich only the top Devil Himself fully masters,\neven though his high demons\nhave powerful supporting doctrines,\nis that love is acceptance of all,\nthat truth is whatever you think is right for you,\nand that progress is rejecting God's design.\nMessages constructed around these pillars of lies\nprove very hard to resist and will seduce many,\neven though if you know it,\nit is exactly what you would expect from someone\nwho tries to topple God.",
-    "coreMessage": "The author identifies unconditional acceptance, personal relativism, and rejecting God's design as the Devil's most seductive deceptions, designed to draw people away from God.",
+    "text": "The most powerful deception,\nwhich only the Devil himself fully masters,\neven though his high-ranking demons\nhave powerful supporting doctrines,\nis that love means accepting everything,\nthat truth is whatever you yourself believe is right,\nand that progress consists in rejecting God's creation.\nMessages built on these lies\nare hard to resist and will seduce many.\nBut if you know this,\nit is exactly what you would expect from someone\nwho is trying to destroy what God loves.",
+    "coreMessage": "The author identifies accepting everything as love, treating personal belief as truth, and rejecting God's creation as seductive lies through which the Devil seeks to destroy what God loves.",
     "translations": {
-      "danish": "Den stærkeste vildledning, som kun Djævelen selv behersker fuldt ud - selv om hans højtstående dæmoner har stærke støttedoktriner - er, at kærlighed er at acceptere alt, at sandheden er, hvad end du selv mener er rigtigt, og at fremskridt består i at forkaste Guds skaberværk. Budskaber bygget på disse løgne er meget svære at modstå og vil forføre mange. Men hvis du ved det, er det præcis, hvad du ville forvente af en, der prøver at vælte Gud."
+      "danish": "Den stærkeste vildledning, som kun Djævelen selv behersker fuldt ud, selv om hans højtstående dæmoner har stærke støttedoktriner, er, at kærlighed er at acceptere alt, at sandheden er, hvad end du selv mener er rigtigt, og at fremskridt består i at forkaste Guds skaberværk. Budskaber bygget på disse løgne er svære at modstå og vil forføre mange. Men hvis du ved det, er det præcis, hvad du ville forvente af en, der prøver at ødelægge det, Gud elsker."
     }
   },
   {
@@ -10737,7 +10717,7 @@
   },
   {
     "id": "text-1068",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-12-09T13:10:09.000Z",
     "text": "The Devil encourages you to do evil\nand loves it when you do so,\neven offering sweet presents.\nHowever, the deeds\nmay not rest well in your mind,\nand your body may catch illness.",
     "coreMessage": "The Devil's encouragement and rewards for evil may be followed by a troubled conscience and physical illness.",
@@ -10809,10 +10789,10 @@
     "id": "text-1075",
     "groupId": "a-pure-heart",
     "date": "2024-11-26T10:59:50.000Z",
-    "text": "A good test of pure-heartedness\nand doing something for the right reason\nis that you don’t feel like you need anyone’s response\nor look for anything in return.\nThis builds your character,\nmaking you consistent to yourself,\nand respectable and easy to follow for others.",
-    "coreMessage": "Acting without needing recognition or return tests purity of motive and builds consistent character that others can respect and follow.",
+    "text": "A good test of pure-heartedness\nand doing something for the right reason\nis that you do not feel the need for others' reactions\nand do not seek anything in return.\nThis strengthens your character,\nso you become true to that side of yourself.",
+    "coreMessage": "Acting without needing others' reactions or anything in return tests purity of motive and strengthens character, helping one become true to that selfless side of oneself.",
     "translations": {
-      "danish": "En god prøve på et rent hjerte\nog på, om man gør noget af den rette grund,\ner, at man ikke føler behov for andres reaktion\nog ikke søger noget til gengæld.\nDet styrker ens karakter,\nså man bliver tro mod sig selv,\nværd at respektere og let for andre at følge."
+      "danish": "En god prøve på et rent hjerte\nog på, om man gør noget af den rette grund,\ner, at man ikke føler behov for andres reaktion\nog ikke søger noget til gengæld.\nDet styrker ens karakter,\nså man bliver tro mod den side af sig selv."
     }
   },
   {
@@ -11081,10 +11061,10 @@
     "id": "text-1102",
     "groupId": "stubbornness-and-condemnation",
     "date": "2024-10-17T19:42:28.000Z",
-    "text": "Spiritual death occurs\nwhen you do something wrong\nand don't even care about it.\nIt's a self-invitation to Hell,\nwhere the sin becomes a curse,\nand demons will teach you\nthe consequences of such indifference.\nNo one can deny you deserve it,\nand no one there will pity you for it.",
-    "coreMessage": "Indifference to one's wrongdoing is portrayed as spiritual death that invites deserved, pitiless punishment in Hell, where demons expose sin's consequences.",
+    "text": "Spiritual death occurs\nwhen one does something wrong\nand chooses to remain unmoved by it.\nIt is a self-invitation to Hell,\nwhere sin becomes a curse,\nand demons will teach one\nthe consequences of such indifference.\nNo one can deny that one deserves it,\nand no one down there will have pity on one.",
+    "coreMessage": "Choosing to remain unmoved by one's wrongdoing is portrayed as spiritual death that invites deserved, pitiless punishment in Hell, where demons expose sin's consequences.",
     "translations": {
-      "danish": "Åndelig død indtræffer,\nnår du gør noget forkert\nog er fuldstændig ligeglad med det.\nDet er en selvinvitation til Helvede,\nhvor synden bliver en forbandelse,\nog dæmoner vil lære dig\nkonsekvenserne af en sådan ligegyldighed.\nIngen kan benægte, at du fortjener det,\nog ingen dernede vil have medlidenhed med dig."
+      "danish": "Åndelig død indtræffer,\nnår man gør noget forkert\nog vælger at forblive uberørt af det.\nDet er en selvinvitation til Helvede,\nhvor synden bliver en forbandelse,\nog dæmoner vil lære én\nkonsekvenserne af en sådan ligegyldighed.\nIngen kan benægte, at man fortjener det,\nog ingen dernede vil have medlidenhed med én."
     }
   },
   {
@@ -11203,7 +11183,7 @@
   },
   {
     "id": "text-1114",
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "stubbornness-and-condemnation",
     "date": "2024-09-30T14:30:07.000Z",
     "text": "Many old and accomplished people\nare still spiritual infants\nwhen it comes to their relationship with God.\nThey have no idea what awaits them,\nin fact, they don't care much.\nThey are not fully believers at heart\nand have never trusted His guidance\nor devoted themselves to Him.",
     "coreMessage": "Age and worldly accomplishment can coexist with spiritual infancy when people have never truly trusted, followed, or devoted themselves to God.",
@@ -11487,7 +11467,7 @@
   },
   {
     "id": "text-1142",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-08-22T09:51:48.000Z",
     "text": "Any object or activity\nthat is abominable to God,\neven mundane things such as tattoos,\nbeauty products,\nand watching television shows,\ngives the Devil legal access\nto have his demons dwell in you.\nAvoid coming into his possession\nby asking yourself:\nIs this compatible with God?",
     "coreMessage": "The author warns that God-abominable objects or activities, including seemingly mundane practices, grant demons access, and urges testing everything for compatibility with God.",
@@ -11507,7 +11487,7 @@
   },
   {
     "id": "text-1144",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-08-16T20:48:30.000Z",
     "text": "Just as no hero\ncould ever save humanity,\nthere is also no evil elite\norchestrating events.\nOnly by winning the hearts of people\ncan you rule over this world.\nSatan has a vast spiritual army,\nand his demonic principalities\nare pulling the strings —\nsuch is the temporal order.",
     "coreMessage": "The author rejects both a human savior and an evil ruling elite, attributing worldly control to Satan's spiritual army operating through people's hearts.",
@@ -11549,15 +11529,15 @@
     "id": "text-1148",
     "groupId": "stubbornness-and-condemnation",
     "date": "2024-08-10T17:46:23.000Z",
-    "text": "Few people are aware\nof the hundreds of sins\nthat can condemn you to Hell\nif left unchecked\nor if you haven’t been delivered from them.\nSo, either know the entire list\nor avoid anything that feels like\nit could be a significant sin.",
+    "text": "Few people are aware\nof the hundreds of sins\nthat can condemn us to Hell\nif they are not brought under control,\nor if we are not delivered from them.\nSo either we must know the entire list\nor else avoid everything\nthat feels as though it could be\na serious sin.",
     "coreMessage": "The author warns that hundreds of unchecked sins can lead to Hell, advising either knowing them all or avoiding anything that could be seriously sinful.",
     "translations": {
-      "danish": "Få mennesker er klar over\nde hundredvis af synder,\nder kan fordømme dig til Helvede,\nhvis de ikke bliver bragt under kontrol,\neller hvis du ikke er blevet befriet fra dem.\nSå enten må du kende hele listen\neller undgå alt,\nder føles, som om det kunne være\nen alvorlig synd."
+      "danish": "Få mennesker er klar over\nde hundredvis af synder,\nder kan fordømme os til Helvede,\nhvis de ikke bliver bragt under kontrol,\neller hvis vi ikke bliver befriet fra dem.\nSå enten må vi kende hele listen\neller også undgå alt,\nder føles, som om det kunne være\nen alvorlig synd."
     }
   },
   {
     "id": "text-1149",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-08-08T03:10:36.000Z",
     "text": "A bad woman has a demon\nfor any evil purpose,\nwhether it’s plotting rebellion\nagainst her husband,\nor corrupting her daughter’s soul.\nHell is more brutal\nthan most people can bear to imagine.\nHowever, those who end up there\nwere also more damaging in life\nthan one might think.",
     "coreMessage": "The author portrays an evil woman's family-directed wrongdoing as demon-assisted and links Hell's extreme brutality with the underestimated harm its inhabitants caused in life.",
@@ -11726,12 +11706,12 @@
     "text": "It is easy to take the blessings and gifts\nthat are possessed from youth for granted,\nto be unsatisfied, or to want more.\nHowever, without building a beautiful character\ntalents will fade with time,\nand only the harsh truth will remain.",
     "coreMessage": "Youthful gifts are easily taken for granted, but without developing good character, fading talents eventually leave an uncomfortable truth exposed.",
     "translations": {
-      "danish": "Det er let at tage de velsignelser og gaver,\nman har haft siden ungdommen, for givet,\nat være utilfreds eller ønske sig mere.\nMen hvis man ikke opbygger en smuk karakter,\nvil talenterne falme med tiden,\nog kun den barske sandhed vil stå tilbage."
+      "danish": "Det er let at tage de velsignelser og gaver,\nman har haft siden ungdommen, for givet,\nat være utilfreds eller ønske sig mere.\nMen opbygger man ikke en smuk karakter,\nvil talenterne falme med tiden,\nog kun den barske sandhed stå tilbage."
     }
   },
   {
     "id": "text-1166",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-07-05T08:39:46.000Z",
     "text": "If you marry a woman with demons,\nyou’ll either need\nthe unlikely skill of casting them out\nand maintaining a blockage of their access,\nor you’ll realize that you’ve just \ngiven your worst enemy\nthe most harmful weapon\nyou possibly could:\npower over the security of your family.",
     "coreMessage": "The author warns that marrying a demon-afflicted woman endangers family security unless one can expel the demons and prevent their return.",
@@ -11741,7 +11721,7 @@
   },
   {
     "id": "text-1167",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-06-27T19:03:41.000Z",
     "text": "Never engage with a demon.\nYou cannot win an argument\nwith a liar\nor prove your worthiness\nto a false accuser.\nAttacking the human vessel,\nthrough which it is working,\nwill  only harm the person.\nA demon must be starved out\nby being ignored\nor cast out in the name of the Lord.",
     "coreMessage": "Do not argue with demons or attack the people they work through; the author advocates ignoring them or expelling them in the Lord's name.",
@@ -11751,7 +11731,7 @@
   },
   {
     "id": "text-1168",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-06-27T18:57:52.000Z",
     "text": "A demon repeatedly tries\nto incite you to fury, wrath or anger,\ndepleting your spirit\nand leading you to act\ninconsistently and emotionally.\nIt may twist the truth\nor bring up your past for humiliation.\nThen it will trap you into problems.\nOnce you’ve been destroyed\nit moves on.",
     "coreMessage": "Demons are portrayed as provoking anger, twisting truth, and exploiting past shame to exhaust people into erratic reactions and destructive problems before abandoning them.",
@@ -11761,7 +11741,7 @@
   },
   {
     "id": "text-1169",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-06-27T11:26:03.000Z",
     "text": "You possess something\nthat a demon will never have:\nthe possibility of salvation.\nConsequently, a demon is a hateful entity\nthat harbors intense jealousy and envy.\nIt will seek to lead you to sin,\nwith the goal of dragging you to Hell,\nwhere it can keep you away\nfrom God's mercy.",
     "coreMessage": "Demons are portrayed as envying humans' possibility of salvation and inducing sin to drag them into Hell beyond God's mercy.",
@@ -11771,7 +11751,7 @@
   },
   {
     "id": "text-1170",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-06-27T09:07:25.000Z",
     "text": "The Devil's minions\nview every lost soul as a win\nand are pleased to find them in Hell.\nBeing aware of their own ultimate demise,\nas they too shall be cast\nin the fiery lake at the bottom,\nthe only pleasure left for them,\nwhile awaiting Judgement,\nlies in the tormenting of souls.",
     "coreMessage": "Knowing their own fiery destruction awaits, the Devil's servants count lost souls as victories and take their remaining pleasure in tormenting them before Judgment.",
@@ -11783,20 +11763,20 @@
     "id": "text-1171",
     "groupId": "heaven-or-hell",
     "date": "2024-06-26T12:43:54.000Z",
-    "text": "While Heaven is a place\nof serene love and companionship,\nwhere you will find\na blessing perfect for you,\nHell is a place of destitution\nthat holds the perfect torment\nfor every sin that dominated your life.",
-    "coreMessage": "Heaven offers personally fitting love, companionship, and blessing, whereas Hell holds destitution and torment corresponding to the sins that dominated one's life.",
+    "text": "While Heaven is a place\nof serene love and companionship,\nwhere you will find\na blessing perfect for you,\nHell is a place of destitution\nwith mockery and torment\nprecisely suited to every sin that dominated your life.",
+    "coreMessage": "Heaven offers personally fitting love, companionship, and blessing, whereas Hell holds destitution, mockery, and torment corresponding to the sins that dominated one's life.",
     "translations": {
-      "danish": "Mens Himlen er et sted med fredfyldt kærlighed og fællesskab, hvor du vil finde en velsignelse, der passer perfekt til dig, er Helvede et sted præget af armod, med en pine, der passer præcist til hver synd, der dominerede dit liv."
+      "danish": "Mens Himlen er et sted med fredfyldt kærlighed og fællesskab, hvor du vil finde en velsignelse, der passer perfekt til dig, er Helvede et sted præget af armod, med hån og pine, der passer præcist til hver synd, der dominerede dit liv."
     }
   },
   {
     "id": "text-1172",
     "groupId": "heaven-or-hell",
     "date": "2024-06-26T12:39:30.000Z",
-    "text": "The strongest evidence\nof His greatness\nlies in the experience of existence\nwhere He is entirely absent.\nIn such a place,\ndevoid of His spirit and provision,\nindividuals who have chosen sin over Him\nfind themselves alone,\nalongside other evil entities\nwho have also rejected Him.",
-    "coreMessage": "God's greatness is starkly revealed by existence without Him, where those choosing sin lose His spirit and provision amid isolation and other evil beings.",
+    "text": "The strongest evidence of His greatness\nlies in the experience of an existence\nwhere He is absent.\nIn such a place,\ndevoid of His spirit and care,\nthose who have chosen sin over Him\nstand hopelessly alone and at the mercy of evil beings\nwho have also rejected Him.",
+    "coreMessage": "God's greatness is revealed by existence without Him, where those who chose sin over Him stand hopelessly alone, without His spirit and care, at the mercy of evil beings who also rejected Him.",
     "translations": {
-      "danish": "Det stærkeste bevis på Hans storhed\nligger i oplevelsen af en tilværelse,\nhvor Han er helt fraværende.\nPå et sådant sted,\nder er blottet for Hans ånd og omsorg,\nstår de mennesker, der har valgt synden frem for Ham,\nhelt alene sammen med andre onde væsener,\nsom også har forkastet Ham."
+      "danish": "Det stærkeste bevis på Hans storhed\nligger i oplevelsen af en tilværelse,\nhvor Han er fraværende.\nPå et sådant sted,\nder er blottet for Hans ånd og omsorg,\nstår de mennesker, der har valgt synden frem for Ham,\nhåbløst alene og prisgivet onde væsener,\nder også har forkastet Ham."
     }
   },
   {
@@ -12013,10 +11993,10 @@
     "id": "text-1194",
     "groupId": "rebellious-spirit",
     "date": "2024-05-17T14:02:41.000Z",
-    "text": "If you as a daughter think\nyou can surpass your fathers authority,\nyou also think you can do it\nwith your husband\nand ultimately reject God.",
-    "coreMessage": "The author frames a daughter's rejection of paternal authority as anticipating rejection of her husband's authority and ultimately of God.",
+    "text": "A daughter who believes she can disregard her father's authority may also come to disregard her husband's and ultimately God's authority.",
+    "coreMessage": "The author suggests that a daughter who believes she can disregard her father's authority may also come to disregard her husband's and ultimately God's authority.",
     "translations": {
-      "danish": "Hvis du som datter tror, at du kan overgå din fars autoritet, tror du også, at du kan gøre det samme med din mand og i sidste ende forkaste Gud."
+      "danish": "En datter, der mener at kunne tilsidesætte sin fars autoritet, kan også komme til at tilsidesætte sin mands og i sidste ende Guds autoritet."
     }
   },
   {
@@ -12837,22 +12817,22 @@
   },
   {
     "id": "text-1276",
-    "groupId": "encouraging-and-developing-others",
+    "groupId": "folly-and-entertainment",
     "date": "2023-12-19T19:41:59.000Z",
-    "text": "I have no problem saying to myself, my kids or anyone else, that there are things you cannot have and never will have. The world is not here for your amusement.",
-    "coreMessage": "The author accepts telling both children and adults that some desires will never be fulfilled, because the world does not exist for their amusement.",
+    "text": "Do not be afraid to tell yourself,\nyour children or anyone else\nthat there are things one cannot have\nand will never have.\nThe world does not exist for our pleasure.",
+    "coreMessage": "Do not be afraid to tell yourself or others that some desires will never be fulfilled; the world does not exist for our pleasure.",
     "translations": {
-      "danish": "Jeg har intet problem med at sige til mig selv,\nmine børn eller hvem som helst,\nat der er ting, du ikke kan få\nog aldrig kommer til at få.\nVerden er ikke sat i verden for at more dig."
+      "danish": "Vær ikke bange for at sige til dig selv,\ndine børn eller hvem som helst,\nat der er ting, man ikke kan få\nog aldrig kommer til at få.\nVerden er ikke til for vores fornøjelses skyld."
     }
   },
   {
     "id": "text-1277",
     "groupId": "the-gift-of-talent",
     "date": "2023-12-18T12:56:54.000Z",
-    "text": "Talented people will tend to share their valuable gifts with you and pay you back manyfold, if you show faithfullness and give them what little they rightfully ask of you.",
+    "text": "If you show talented people loyalty\nand give them what little they rightfully ask of you,\nthey will often share their valuable gifts with you\nand repay you many times over.",
     "coreMessage": "Talented people tend to repay faithful support many times over when their modest, rightful requests are met.",
     "translations": {
-      "danish": "Talentfulde mennesker vil ofte dele\nderes værdifulde gaver med dig\nog gengælde dig mangefold,\nhvis du viser dem loyalitet\nog giver dem det lille, de med rette beder dig om."
+      "danish": "Viser du talentfulde mennesker loyalitet\nog giver dem den smule, de med rette beder dig om,\nvil de ofte dele deres værdifulde gaver med dig\nog gengælde dig mangefold."
     }
   },
   {
@@ -12927,7 +12907,7 @@
   },
   {
     "id": "text-1285",
-    "groupId": "haunted-by-demons",
+    "groupId": "the-devil-and-his-servants",
     "date": "2023-11-30T09:36:28.000Z",
     "text": "Not loving is the greatest of all sins. You will be mocked when you are all alone in hell.",
     "coreMessage": "The author calls failure to love the greatest sin and warns that it leads to lonely mockery in Hell.",
@@ -13737,10 +13717,10 @@
     "id": "text-1365",
     "groupId": "warmth-and-coldness",
     "date": "2023-08-29T11:50:04.000Z",
-    "text": "If you wish to disarm someone, use any given opportunity to bond with the person. He would be much more brutal as a stranger.",
+    "text": "If you wish to disarm someone, use any given opportunity to bond with the person. They would be much more brutal as a stranger.",
     "coreMessage": "Build personal bonds whenever possible to soften another person's hostility, since a stranger would be more capable of brutality.",
     "translations": {
-      "danish": "Hvis du ønsker at afvæbne nogen,\nså brug enhver mulighed for at knytte bånd til vedkommende.\nSom fremmed ville han være langt mere brutal."
+      "danish": "Ønsker du at afvæbne nogen,\nså brug enhver mulighed for at knytte bånd til vedkommende.\nSom fremmed ville vedkommende være langt mere brutal."
     }
   },
   {
@@ -13942,6 +13922,46 @@
     "coreMessage": "The speaker presents personal insights as truths that endure the refining fire of tribulation.",
     "translations": {
       "english": "These are my insights,\nthe truths that endure\nafter the refining fire of tribulation."
+    }
+  },
+  {
+    "id": "text-1386",
+    "groupId": "seeking-and-giving-guidance",
+    "date": "2026-12-17T00:00:00.000Z",
+    "text": "Lad dem være dit snydeark.\nDet er der ingen skam i.",
+    "coreMessage": "There is no shame in using the referenced guidance as a cheat sheet.",
+    "translations": {
+      "english": "Let them be your cheat sheet.\nThere is no shame in that."
+    }
+  },
+  {
+    "id": "text-1387",
+    "groupId": "seeking-and-giving-guidance",
+    "date": "2026-12-17T00:00:00.000Z",
+    "text": "Dette er ikke alt,\nhvad du får brug for at vide,\nmen det er et solidt fundament\nfor den videre udfoldelse af din forståelse.",
+    "coreMessage": "The guidance is not exhaustive but provides a solid foundation for developing one's own understanding.",
+    "translations": {
+      "english": "This is not everything\nyou will need to know,\nbut it is a solid foundation\nfor the further unfolding of your understanding."
+    }
+  },
+  {
+    "id": "text-1388",
+    "groupId": "the-devil-and-his-servants",
+    "date": "2026-12-18T00:00:00.000Z",
+    "text": "Djævelen kan skænke mennesker store velsignelser, så længe det tjener hans forehavende, men det giver dem ingen skånsel og mindsker ikke foragten for dem efter døden.",
+    "coreMessage": "The Devil's blessings serve his purposes and offer their recipients neither mercy nor reduced contempt after death.",
+    "translations": {
+      "english": "The Devil can bestow great blessings on people as long as it serves his purposes, but this brings them no mercy and does not lessen the contempt for them after death."
+    }
+  },
+  {
+    "id": "text-1389",
+    "groupId": "the-devil-and-his-servants",
+    "date": "2026-12-18T00:00:00.000Z",
+    "text": "De forfører deres ofre\nog foragter dem bagefter.\nDe frister dem\nog fordømmer dem for at give efter.\n\nDe er magtesløse over for deres egen skæbne,\nmen søger herredømme over andre.\nDe er forbandede,\nmen har magt over de svage.\nDe hævder sig over for andre,\nfordi de ikke kan affinde sig med deres nederlag.\n\nDe kender straffen for deres ondskab,\nmen det gør dem ikke mindre onde.\nJo mere uigenkaldelig deres straf,\ndesto større deres vrede.\nJo mere endegyldig deres fortabelse,\ndesto flere ønsker de at trække med sig ned.\n\nDe er de stærkeste fanger,\nmen også de mest grusomme.\nDe ydmyger andre,\nfordi de ikke kan undslippe deres egen fornedrelse.\nDa de ikke kan undgå deres egen ødelæggelse,\ner det deres lyst at ødelægge andre.\n\nDe, der hjælper dem med at bringe andre til fald,\nbliver ikke selv skånet.\nIngen tjeneste ydet dem\nudløser nogen taknemmelighed.\nDe tager imod din indsats,\nmen påskønner dig ikke.\nDe belønner loyalitet på jorden,\nmen ærer den ikke efter døden.",
+    "coreMessage": "Demons cannot escape their own doom but seek power over others, tempting, humiliating, and destroying their victims while showing neither gratitude nor mercy to those who serve them.",
+    "translations": {
+      "english": "They seduce their victims\nand despise them afterward.\nThey tempt them\nand condemn them for giving in.\n\nThey are powerless over their own fate,\nyet seek dominion over others.\nThey are cursed,\nyet have power over the weak.\nThey assert their superiority over others\nbecause they cannot come to terms with their defeat.\n\nThey know the punishment for their wickedness,\nbut it makes them no less wicked.\nThe more irrevocable their punishment,\nthe greater their anger.\nThe more final their damnation,\nthe more they wish to drag down with them.\n\nThey are the strongest prisoners,\nbut also the cruelest.\nThey humiliate others\nbecause they cannot escape their own degradation.\nSince they cannot avoid their own destruction,\nthey take pleasure in destroying others.\n\nThose who help them bring others down\nare not spared themselves.\nNo service rendered to them\nelicits any gratitude.\nThey accept your efforts,\nbut do not appreciate you.\nThey reward loyalty on earth,\nbut do not honor it after death."
     }
   }
 ]
