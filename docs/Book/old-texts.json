@@ -276,7 +276,7 @@
     "text": "Tåben kan have lige så mange svar som den vise, måske endda flere.",
     "coreMessage": "",
     "translations": {
-      "english": ""
+      "english": "The fool can have just as many answers as the wise, perhaps even more."
     }
   },
   {
@@ -423,7 +423,7 @@
     "id": "text-1433",
     "groupId": "",
     "date": "2005-06-30T00:00:00.000Z",
-    "text": "",
+    "text": "Det er aldrig for sent at bede om forladelse. Stædighed er som tyk luft. En undskyldning er som et friskt pust.",
     "coreMessage": "",
     "translations": {
       "english": ""
@@ -433,10 +433,10 @@
     "id": "text-1434",
     "groupId": "",
     "date": "2005-06-30T00:00:00.000Z",
-    "text": "",
+    "text": "Den vise tåler synden, men tolererer ikke løgnen.\n\nTåben tolererer synden, men tåler ikke sandheden.",
     "coreMessage": "",
     "translations": {
-      "english": ""
+      "english": "The wise can bear sin, yet will not tolerate lies.\n\nThe fool tolerates sin, yet cannot bear the truth."
     }
   },
   {
