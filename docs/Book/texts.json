@@ -1410,13 +1410,11 @@
   },
   {
     "id": "text-0127",
-    "groupId": "growth-through-trials",
+    "groupId": "the-journey-of-our-life",
     "date": "2020-09-30T00:00:00.000Z",
     "text": "Står der noget af ædel og værdig karakter tilbage, når vi er blevet lutret af tilværelsens ild, kommer vi til et nyt hjem. Ellers forsvinder vi som den tørre aske i vinden.",
     "coreTopic": "Spiritual refinement and the afterlife",
     "coreMessage": "Life's refining fire leads to a new home if noble character survives; otherwise, the person is depicted as disappearing like windblown ash.",
-    "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
-    "orderWithinCluster": 2,
     "translations": {
       "english": "If anything noble and worthy remains after we have been purified by the fire of existence, we will come to a new home. Otherwise, we will disappear like dry ashes in the wind."
     }
@@ -2803,7 +2801,7 @@
   },
   {
     "id": "text-0252",
-    "groupId": "uncomfortable-truth",
+    "groupId": "fresh-perspectives-and-change",
     "date": "2018-09-30T00:00:00.000Z",
     "text": "Man hører ofte det man vil høre frem for det, som blev sagt.",
     "coreTopic": "Selective hearing and personal expectations",
@@ -5600,7 +5598,7 @@
   },
   {
     "id": "text-0503",
-    "groupId": "generosity-and-gratitude",
+    "groupId": "grace-and-trust",
     "date": "2016-03-31T00:00:00.000Z",
     "text": "Dem man vil opnå noget hos, må man gøre sig lige med.",
     "coreTopic": "Equal footing when seeking cooperation",
@@ -7068,7 +7066,7 @@
     "coreTopic": "Valuing time and meaningful speech after hardship",
     "coreMessage": "Those who have built a stable life through hardship and care recognize time's scarcity and prefer sincere, wholehearted words to irrelevant talk.",
     "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
-    "orderWithinCluster": 3,
+    "orderWithinCluster": 2,
     "translations": {
       "english": "The person who has undergone severe trials and, through diligence and care, built a solid foundation for life knows that their time is short. They do not waste time listening to irrelevant things, but value pure and wholehearted words."
     }

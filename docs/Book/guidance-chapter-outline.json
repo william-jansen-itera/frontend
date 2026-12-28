@@ -132,7 +132,7 @@
         "id": "fresh-perspectives-and-change",
         "summary": "Questioning stale assumptions and routines, finding better approaches, and handling the risks and resistance that accompany change.",
         "boundary": "Focus on the need, design, or consequences of change. Use counsel-and-involvement-in-change when participation and buy-in are central.",
-        "textCount": 28
+        "textCount": 29
       },
       {
         "id": "friendship-and-chosen-connection",
@@ -150,7 +150,7 @@
         "id": "generosity-and-gratitude",
         "summary": "Give time, resources, thanks, encouragement, and recognition in ways that express care and strengthen goodwill.",
         "boundary": "Focus on giving and appreciation. Use mercy-and-justice for forgiveness or fairness in response to wrongdoing.",
-        "textCount": 27
+        "textCount": 26
       },
       {
         "id": "gentle-and-harsh-words",
@@ -237,7 +237,7 @@
         "id": "grace-and-trust",
         "summary": "Build workable relationships through good faith, trust, loyalty, tolerance, and cooperation across differences.",
         "boundary": "Trust is not blind: some texts qualify it with discernment and evidence. Use mercy-and-justice for forgiveness or accountability after harm.",
-        "textCount": 17,
+        "textCount": 29,
         "similarityClusters": [
           {
             "id": "grace-and-trust--trust-and-warranted-confidence",
@@ -270,7 +270,7 @@
         "id": "growth-through-trials",
         "summary": "Hardship, failure, and demanding experience can teach, deepen character, and reveal capacities that ease would not develop.",
         "boundary": "Focus on what trials teach or form. Use perseverance-and-diligence for the sustained effort itself, or faithful-sufferance-and-reward for spiritual reward.",
-        "textCount": 24,
+        "textCount": 23,
         "similarityClusters": [
           {
             "id": "growth-through-trials--inexperience-and-temptation",
@@ -309,7 +309,7 @@
             "referenceId": "cluster-0014",
             "title": "Trials, character, and endurance",
             "summary": "Life's trials reveal what endures and shape character, priorities, and the course of a life.",
-            "textCount": 3,
+            "textCount": 2,
             "order": 5
           }
         ],
@@ -570,7 +570,7 @@
         "id": "the-journey-of-our-life",
         "summary": "The spiritual journey through this life toward God's Kingdom: growing in faith, living faithfully, and becoming ready to be received by God.",
         "boundary": "Use for texts whose central concern is spiritual formation and faithful living directed toward eternal life with God. A general reference to personal development, purpose, or self-improvement is not enough on its own; use perseverance-and-diligence, prioritizing-what-matters, or fulfillment-in-gods-purpose when those themes are central. Use seeking-safety-in-this-world-or-the-next when the focus is the contrast between worldly life and eternal life rather than the spiritual journey toward God.",
-        "textCount": 16
+        "textCount": 17
       },
       {
         "id": "the-people-around-you",
@@ -606,7 +606,7 @@
         "id": "uncomfortable-truth",
         "summary": "Face, accept, and communicate truth even when it is uncomfortable; honest criticism can support growth while flattery or denial can mislead.",
         "boundary": "Focus on the truth and how people receive it. Use gentle-and-harsh-words for delivery, or sincerity-of-speech for the speaker's authenticity.",
-        "textCount": 18
+        "textCount": 17
       },
       {
         "id": "uncovering-problems-early",
