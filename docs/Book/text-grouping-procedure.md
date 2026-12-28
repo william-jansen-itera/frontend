@@ -22,10 +22,38 @@ Keep the two input files unchanged as archival snapshots; do not maintain parall
 - Keep the original file order, text, dates, spelling, punctuation, and other fields unchanged.
 - In bilingual records, preserve `text` for existing consumers and store only the other language in `translations` (for example, an English original has `translations.danish`); keep that value `null` until the translation is completed, and do not replace or paraphrase the original text.
 
+### Core topics, core messages, and groups
+
+- `coreTopic` identifies the central subject or question: what is this text about? Use it primarily as an index for finding candidate broad groups and related texts.
+- `coreMessage` identifies the actual claim, insight, or relationship: what does this text say about its subject? Use it for comparing meanings, forming similarity clusters, and especially sequencing texts within groups.
+- `groupId` records the text's chosen place in this collection. Neither analytical field is a substitute for this assignment or should be copied automatically from it.
+
+The workflow is **topic -> candidate group -> message comparison -> similarity cluster -> conceptual sequence**. This describes the distinct roles, not a requirement to perform all passes at once. The full texts remain the final authority; read them to confirm group assignments and resolve uncertainty in summaries, conceptual dependencies, nuance, or literary placement.
+
+For example:
+
+```json
+{
+  "coreTopic": "What matters after death",
+  "coreMessage": "After death, what counts is what one has given rather than what one has received."
+}
+```
+
+The topic helps retrieve other texts about lasting value, but giving rather than receiving may connect this text more closely to a generosity text that never mentions death. Conversely, texts sharing an afterlife topic need not express similar messages or belong to the same group.
+
+### Reviewing core topics
+
+- Read each full original and write `coreTopic` as one short, neutral English phrase identifying its central subject or question, not a list of keywords, incidental imagery, or the conclusion expressed by `coreMessage`.
+- Use consistent wording for genuinely equivalent topics without flattening meaningful distinctions. Derive the topic from the individual text, not its current group label.
+- Use topic matches to narrow the search, not to determine membership or order. Search beyond identical labels when messages may be related; different topics can express the same principle, and the same topic can contain unrelated claims.
+- Adding or revising topics is a separate metadata-only pass: change only `coreTopic`, preserving groups, messages, clusters, order, original texts, and translations. Do not invent a topic for an empty source text.
+- Preserve existing topics that are accurate and useful; revise them only for a substantive defect or a change in the original meaning. Verify coverage for all intended nonempty texts and that all other data remains unchanged.
+
 ## 2. Work bottom-up
 
 - Start at the end of the source and find the first ungrouped text while moving upward.
 - Consider the text's meaning and purpose, not just shared keywords.
+- Where available, use `coreTopic` to find candidate groups and related texts, then compare their `coreMessage` values and confirm the fit against the originals. Missing metadata does not prevent grouping; creating it belongs to a separate requested pass.
 - Compare it with existing groups and their representative texts. Choose an existing group when the thematic fit is clear.
 - When assigning a text, also look for closely similar ungrouped texts elsewhere in the source. Assign them to the same group when the fit is clear; do not force borderline texts into it.
 - Make a first pass through the source, assigning only clear matches. When a text is uncertain, leave it unassigned for now, record the uncertainty and continue with the rest of the source rather than stopping to resolve it immediately.
@@ -74,33 +102,35 @@ After each coherent batch of edits:
 
 ## 7. Create similarity clusters and order texts
 
-Do this after the broad thematic group is established. Similarity clusters are optional subgroups within a broad group; they express textual similarity, not chapter structure or a finished narrative.
+Do this after the broad thematic group is established. Clusters are ordering units within a broad group, not chapter structure or a finished narrative. Multi-text clusters express close similarity of meaning. A text without a sufficiently similar companion forms a single-text cluster, so every nonempty text has a place in the group's sequence without forcing unrelated texts together.
 
-1. Read every text in the broad group and identify its core message: the main claim, lesson, or relationship it expresses. A text may touch several topics; distinguish its central point from supporting examples, qualifications, and incidental mentions. Store a concise English statement of this message in `coreMessage` on each reviewed source record, including texts left unclustered. This is reviewable analytical metadata, not a translation or replacement for the original; check it against the full text rather than treating it as authoritative. Cluster texts whose core messages are closely similar, not merely texts that mention the same subject. Also treat directly related contrasts as similar: the same relationship or principle expressed in opposite or inverted directions can belong together.
-2. Assign strongly related texts to provisional similarity clusters according to their core messages. A secondary topic must not outweigh the main point when choosing a cluster, and different examples or secondary topics must not split texts that express essentially the same message. Keep unrelated or borderline texts out rather than forcing a match. Do not change their broad `groupId`.
+1. Read every text in the broad group and identify its core message: the main claim, lesson, or relationship it expresses. A text may touch several topics; distinguish its central point from supporting examples, qualifications, and incidental mentions. Store a concise English statement of this message in `coreMessage` on each reviewed source record, including texts that will form single-text clusters. This is reviewable analytical metadata, not a translation or replacement for the original; check it against the full text rather than treating it as authoritative. Cluster texts whose core messages are closely similar, not merely texts that mention the same subject. Also treat directly related contrasts as similar: the same relationship or principle expressed in opposite or inverted directions can belong together.
+2. Assign strongly related texts to provisional similarity clusters according to their core messages. A secondary topic must not outweigh the main point when choosing a cluster, and different examples or secondary topics must not split texts that express essentially the same message. Keep unrelated or borderline texts out of multi-text clusters rather than forcing a match; give each remaining nonempty text its own single-text cluster. Do not change their broad `groupId`.
 3. Before fixing cluster boundaries, compare each text against the rest of the group, including texts in other provisional clusters. Look for a shared cause-and-effect pattern, consequence, or cycle even when the wording, subject, or scale differs. If closely related texts are split across clusters, merge or adjust the clusters when the underlying meaning warrants it.
 4. Before arranging clusters, identify conceptual prerequisites: which principles must the reader understand or accept for another cluster's message to be understood as intended? Establish foundational principles before their qualifications, limitations, and applications. For example, establish forgiveness in `cluster-0015` before explaining in `cluster-0016` that forgiveness does not mean enabling harm; establish accountability before presenting punishment as mercy. Distinguish prerequisites for understanding from claims that a later statement is logically invalid on its own; do not invent dependencies merely because topics are related.
 5. Arrange clusters with conceptual prerequisites first and similarity second. Where prerequisites allow, keep similar, repeated, or directly contrasting/inverted meanings adjacent. Keep each cluster's texts together; do not interleave unrelated texts. If proposed dependencies conflict or form a cycle, reconsider the supposed prerequisites rather than forcing an arbitrary order.
-6. Only after cluster membership and cluster order are settled, decide the order within each cluster. Apply the same prerequisite-first principle, then keep repetitions, close variations, and meaningfully opposed or inverted formulations next to each other. For example, in `growth-through-trials`, the texts about forgetting God's goodness after restoration and taking gains for granted after overcoming an obstacle are in the same cluster and should be adjacent in its internal order.
+6. Only after cluster membership and cluster order are settled, decide the order within each cluster. Apply the same prerequisite-first principle, then keep repetitions, close variations, and meaningfully opposed or inverted formulations next to each other. For example, in `growth-through-trials`, the texts about forgetting God's goodness after restoration and taking gains for granted after overcoming an obstacle are in the same cluster and should be adjacent in its internal order. A single-text cluster has `orderWithinCluster: 1`; its position among the other clusters follows the same prerequisite-first rules.
 7. Treat both ordering levels as provisional. Prioritize conceptual prerequisites, then similarity, then narrative flow or smooth transitions. Transition smoothing is deferred to a later pass and must not override prerequisites.
 
 ### Reviewing core messages
 
 - Review texts group by group, but write each `coreMessage` from the individual text's central claim rather than from its group label. Use concise English, normally one sentence, preserving decisive conditions, contrasts, and the source's degree of certainty.
+- Unlike `coreTopic`, the message must state what is being asserted, not merely name the subject. Its particular value for sequencing is making principles, qualifications, causes, consequences, and applications explicit enough to compare.
 - Read the whole original, using its translation as an aid. Do not substitute topic lists, automatically extracted opening sentences, or a repeated group-level template for interpretation. Preserve ambiguity where the source does not resolve it.
-- Adding or revising core messages is a metadata-only pass: do not automatically change groups, clusters, or either ordering level. Review existing messages too, and revise them when edits to the source change its meaning.
+- Adding or revising core messages is a metadata-only pass: change only `coreMessage`, preserving topics, groups, clusters, both ordering levels, original texts, and translations. Review existing messages too, but preserve accurate, useful ones; revise only substantive defects, such as a missing decisive contrast or a distorted claim, or when edits to the source change its meaning. Do not invent a message for an empty source text.
 - Verify that every intended record has a nonempty message and that all other source data remains unchanged. Semantic review against the full text is required; complete field coverage alone does not establish accuracy.
 
 ### Ordering texts within a cluster
 
 - Read the full texts, using `coreMessage` as an aid rather than a substitute. Choose the clearest introduction to the cluster's central concept as the opening text; this is not necessarily the shortest text.
+- A core message does not determine position on its own: compare what each text establishes with what another assumes. Shared topics alone establish neither adjacency nor a prerequisite relationship.
 - Identify what each later text assumes the reader already understands. Introduce those concepts before using them as part of a further claim. A prerequisite may already be sufficiently established in an earlier cluster; it need not be introduced again or have its own dedicated text first.
 - Where the meanings support it, build from a principle or definition to its explanation, qualifications, consequences, and concrete applications. This is a reasoning aid, not a fixed template: do not force every cluster into the same sequence or invent logical dependencies between related texts.
 - Establish a positive principle before its limits so that a qualification does not replace the message it qualifies. For example, introduce forgiveness together with commitment to what is right before explaining non-participation in harm and then concrete protective measures.
 - Keep close variants and examples adjacent where prerequisites permit. For example, introduce grace as unearned favor before illustrating the distinction between mercy and justice; establish the role of strength before examples of compassionate responses to aggression.
 - Retain an existing order when it already builds the logic clearly. An internal-ordering pass changes only `orderWithinCluster`, not cluster membership, cluster order, permanent IDs, original texts, translations, or physical source-array order.
 
-Store cluster definitions on the broad group, including an ID, title, summary, text count, and cluster `order`. On each clustered text, store its `similarityClusterId` and `orderWithinCluster`. Use IDs scoped to the broad group and positive, unique integer orders. Leave texts unclustered when no meaningful similarity cluster applies.
+Store cluster definitions on the broad group, including an ID, title, summary, text count, and cluster `order`. On each clustered text, store its `similarityClusterId` and `orderWithinCluster`. Use IDs scoped to the broad group and positive, unique integer orders. Single-text clusters use this same metadata, with a text count of 1; do not introduce a separate ordering scheme for them. Empty source records are excluded from clustering.
 
 Keep the source array order unchanged. When rendering the ordered text, sort clusters by their `order`, then their texts by `orderWithinCluster`.
 
@@ -109,6 +139,7 @@ Keep the source array order unchanged. When rendering the ordered text, sort clu
 After each clustering or ordering pass:
 
 - Parse the source and outline files.
+- Verify that every nonempty text in the group being processed belongs to exactly one cluster, including a single-text cluster where no close companion exists.
 - Verify each clustered text belongs to the intended broad group and references an existing cluster.
 - Confirm each cluster's text count matches its assigned records, and each ordering value is unique and complete within its scope.
 - Check that identified conceptual prerequisites precede the messages that rely on them, both between and within clusters. In particular, ensure a qualification cannot be mistaken for the main principle because its foundation has not yet been established.

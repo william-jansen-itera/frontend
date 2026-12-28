@@ -1,12 +1,13 @@
 [
   {
     "id": "text-1391",
-    "groupId": "",
+    "groupId": "the-evil-within",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Nogle skeptikere lever på en løgn gennem livet, ikke fordi de ønsker, at den skal være sand, men fordi de inderst inde håber, at den bliver modbevist.",
-    "coreMessage": "",
+    "coreTopic": "Skepticism and the desire to be disproved",
+    "coreMessage": "Some skeptics live by a falsehood not because they want it to be true, but because they secretly hope it will be disproved.",
     "translations": {
-      "english": ""
+      "english": "Some skeptics live by a lie all their lives, not because they want it to be true, but because deep down they hope it will be disproved."
     }
   },
   {
@@ -14,476 +15,524 @@
     "groupId": "warmth-and-coldness",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Kærlighed kommer af en ægthed, vi ganske vist kan forsøge at begribe, men som eksisterer på sine egne præmisser. For hvis den var afhængig af vore menneskelige tanker, ville den hurtigt dø ud. Men den kommer fra Gud og slipper aldrig op. Uanset hvor onde vi som mennesker er, gennemstrømmes vi af kærlighed, og vi får vores livsoverskud gennem samværet med alt det, Han har skabt.",
-    "coreMessage": "",
+    "coreTopic": "The source and sustenance of love",
+    "coreMessage": "Love comes from God rather than human thought and remains inexhaustible despite human evil, renewing us through communion with His creation.",
     "translations": {
-      "english": ""
+      "english": "Love springs from an authenticity that we may try to understand, but that exists on its own terms. For if it depended on our human thoughts, it would soon die out. But it comes from God and never runs dry. However evil we may be as human beings, love flows through us, and we draw our vitality from communion with all that He has created."
     }
   },
   {
     "id": "text-1393",
-    "groupId": "Jeg er ingenting i mig selv. Min myndighed er i det, jeg siger.",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
-    "text": "",
-    "coreMessage": "",
+    "text": "Jeg er ingenting i mig selv. Min myndighed er i det, jeg siger.",
+    "coreTopic": "The basis of a speaker's authority",
+    "coreMessage": "The speaker's authority rests in the message, not in the speaker as a person.",
     "translations": {
-      "english": ""
+      "english": "I am nothing in myself. My authority lies in what I say."
     }
   },
   {
     "id": "text-1394",
-    "groupId": "",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Visdommen er som en smuk og ædel kvinde. Hendes kløgt og troskab bringer mange skatte til dit liv. Hun hjælper dig ud af vanskeligheder, vejleder dig og får din møje til at bære frugt.\n\nHun giver dybe og egentlige svar, som man kan have tillid til og hægte sin adfærd op på. Hun ved, hvordan dine handlinger vil virke. Hendes ord går i opfyldelse. Gør ikke hendes sandhed betinget af egennytte eller til genstand for diskussionslyst, og udæsk den ikke på grund af mistillid. Gør den ikke til et magtinstrument ved at manipulere den for at opnå eller fastholde magt. Respekter den, også når den virker gådefuld, eller andre forsøger at tale dig fra den. Forsøg ikke at lave om på den, men hold fast i den af et lidenskabeligt hjerte.\n\nHun holder af at være din trofaste ledsager, men værdsættes hendes sandhed ikke, vil hun trække sig tilbage og overlade dig til at handle som i mørke.\n\nDen, der tiltrækkes af visdommen, søger i virkeligheden sin forbindelse til Gud, til Ham, som står bag det hele, kender dig og kan vise dig vej.\n\nHan, som har den højeste magt, vil hjælpe dig, hvis du holder dig til Ham. Han viger ikke, men befaler over alt.\n\nHan, som elsker dig, giver dig det, du fortjener, og mere til, i trofasthed og barmhjertighed.\n\nHans visdom kan du fæste din lid til. Alt andet er blændværk.",
-    "coreMessage": "",
+    "coreTopic": "Trust in divine wisdom",
+    "coreMessage": "Faithful devotion to God's wisdom brings trustworthy guidance and blessing, whereas subordinating its truth to self-interest or manipulation leaves one without its light.",
     "translations": {
-      "english": ""
+      "english": "Wisdom is like a beautiful and noble woman. Her discernment and faithfulness bring many treasures into your life. She helps you out of difficulties, guides you, and makes your toil bear fruit.\n\nShe gives profound and genuine answers you can trust and live by. She knows what your actions will bring about. Her words come to pass. Do not make her truth depend on self-interest or turn it into an occasion for argument, nor challenge it out of mistrust. Do not make it an instrument of power by manipulating it to gain or retain control. Respect it even when it seems mysterious or others try to dissuade you from it. Do not try to change it, but hold fast to it with a passionate heart.\n\nShe delights in being your faithful companion, but if her truth is not valued, she will withdraw and leave you to act as though in darkness.\n\nThose drawn to wisdom are in truth seeking their connection with God, with Him who stands behind it all, knows you, and can show you the way.\n\nHe who holds supreme power will help you if you remain faithful to Him. He does not yield, but commands all things.\n\nHe who loves you gives you what you deserve, and more besides, in faithfulness and mercy.\n\nIn His wisdom you can place your trust. All else is illusion."
     }
   },
   {
     "id": "text-1395",
-    "groupId": "",
+    "groupId": "the-good-and-the-bad-servant",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "De, som skyr sandheden, gør deres lydighed over for enhver autoritet betinget af egne behov, for sandheden er den højeste autoritet. Ingen kan stole på dem.",
-    "coreMessage": "",
+    "coreTopic": "Truth and the reliability of obedience",
+    "coreMessage": "Those who reject truth, the highest authority, make all obedience conditional on their own needs and are therefore untrustworthy.",
     "translations": {
-      "english": ""
+      "english": "Those who shun the truth make their obedience to any authority conditional on their own needs, for truth is the highest authority. No one can trust them."
     }
   },
   {
     "id": "text-1396",
-    "groupId": "",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Visse sandheder er evigt gyldige, og samlet danner de et fuldkomment hele, der giver den rette vejledning til den, som behøver den.",
-    "coreMessage": "",
+    "coreTopic": "Timeless truth as a source of guidance",
+    "coreMessage": "Certain eternally valid truths together form a perfect whole that provides the right guidance to those who need it.",
     "translations": {
-      "english": ""
+      "english": "Certain truths hold for all eternity, and together they form a perfect whole that offers the right guidance to whoever needs it."
     }
   },
   {
     "id": "text-1397",
-    "groupId": "",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Visdom behøver ikke gengive alle virkelighedens detaljer, men kan bruge billeder til at gøre sandheden lettere at genkende. Billedsproget er de vises sprog.",
-    "coreMessage": "",
+    "coreTopic": "Imagery in the expression of wisdom",
+    "coreMessage": "Wisdom can make truth recognizable through imagery without reproducing every detail of reality.",
     "translations": {
-      "english": ""
+      "english": "Wisdom need not reproduce every detail of reality; it can use imagery to make truth easier to recognize. Imagery is the language of the wise."
     }
   },
   {
     "id": "text-1398",
-    "groupId": "",
+    "groupId": "gods-recognition-or-mans",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Det er til din fordel, når det netop er de åbenlyst ondskabsfulde og lumpne mennesker, der er uenige med dig.",
-    "coreMessage": "",
+    "coreTopic": "The significance of opposition",
+    "coreMessage": "Having openly malicious and dishonorable people oppose you is to your advantage.",
     "translations": {
-      "english": ""
+      "english": "It is to your advantage when it is the openly malicious and dishonorable who disagree with you."
     }
   },
   {
     "id": "text-1399",
-    "groupId": "",
+    "groupId": "generosity-and-gratitude",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Efter døden er det ikke det, man har fået, men det, man har givet, som tæller.",
-    "coreMessage": "",
+    "coreTopic": "What matters after death",
+    "coreMessage": "After death, what counts is what one has given rather than what one has received.",
     "translations": {
-      "english": ""
+      "english": "After death, it is not what you have received but what you have given that counts."
     }
   },
   {
     "id": "text-1400",
-    "groupId": "",
+    "groupId": "confidence-in-victory",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Religion er ikke kun en privat sag. Om du og din nabo tror på næstekærlighed, er en sag mellem jer begge. Det angår hele samfundet.",
-    "coreMessage": "",
+    "coreTopic": "The social significance of religious belief",
+    "coreMessage": "Religion is not merely private because belief in love of one's neighbor affects relationships and society as a whole.",
     "translations": {
-      "english": ""
+      "english": "Religion is not merely a private matter. Whether you and your neighbor believe in love of neighbor concerns you both. It concerns the whole of society."
     }
   },
   {
     "id": "text-1401",
-    "groupId": "",
+    "groupId": "selfish-motives-and-behavior",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, som tager magten ved at sætte noget til for at opnå den og udrette noget, kan få sin sjæl i klemme.\n\nGiver man køb på sine principper og relationer for at få magten, afgiver man noget, der er vigtigere end det, man opnår.\n\nOfrer man sandheden for at vinde folks opbakning, taber man sin integritet.\n\nSå bliver der ikke meget andet tilbage end selvdyrkelse, og man bliver som en mørk tåge, der venter på at blive ført bort med vinden.\n\nMan gengælder nu sin tidligere leflen med ringeagt for de mennesker, man ikke elsker, men nærer et begær om at herske over. Man vredes over, hvor meget man har ofret, og hvor lidt det har opfyldt én.",
-    "coreMessage": "",
+    "coreTopic": "The moral cost of seeking power",
+    "coreMessage": "Gaining power by sacrificing principles, relationships, and truth destroys integrity and can turn ambition into self-worship, contempt for others, and resentment over unfulfilling sacrifices.",
     "translations": {
-      "english": ""
+      "english": "Whoever makes sacrifices to gain power and accomplish something may ensnare their own soul.\n\nIf you compromise your principles and relationships to gain power, you surrender something more important than what you obtain.\n\nIf you sacrifice truth to win people's support, you lose your integrity.\n\nLittle remains then but self-worship, and you become like a dark mist waiting to be carried away by the wind.\n\nYou now repay your earlier pandering with contempt for the people you do not love but long to rule. You resent how much you have sacrificed and how little fulfillment it has brought you."
     }
   },
   {
     "id": "text-1402",
-    "groupId": "",
+    "groupId": "gentle-and-harsh-words",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "I dømmes en dag for alt det, I har sagt. At tale ondt er at begå en forkastelig handling.",
-    "coreMessage": "",
+    "coreTopic": "Accountability for speech",
+    "coreMessage": "Evil speech is itself a culpable act, and people will one day be judged for everything they have said.",
     "translations": {
-      "english": ""
+      "english": "One day you will be judged for everything you have said. To speak evil is to commit a reprehensible act."
     }
   },
   {
     "id": "text-1403",
-    "groupId": "",
+    "groupId": "gods-and-mans-teachings",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Ritualer og leveregler kan virke beskyttende, men Herren sendte Ånden for at den kan tale til os i tankerne i enhver situation.",
-    "coreMessage": "",
+    "coreTopic": "The role of the Spirit in moral guidance",
+    "coreMessage": "Rituals and rules can offer protection, but the Lord sent the Spirit to guide us inwardly in every situation.",
     "translations": {
-      "english": ""
+      "english": "Rituals and rules for living can offer protection, but the Lord sent the Spirit to speak to us in our thoughts in every situation."
     }
   },
   {
     "id": "text-1404",
-    "groupId": "",
+    "groupId": "gods-and-mans-teachings",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Folk uden åndelig dannelse ser hverken alvoren eller meningen i noget. De lever som fjolser og dør som fjolser.\n\nÅndelig udvikling er ikke blot evnen til at tænke, men evnen til at tænke i den rette ånd.",
-    "coreMessage": "",
+    "coreTopic": "Spiritual formation",
+    "coreMessage": "Without spiritual formation, people miss life's seriousness and meaning; spiritual growth requires thinking in the right spirit, not merely being able to think.",
     "translations": {
-      "english": ""
+      "english": "People without spiritual formation see neither the seriousness nor the meaning in anything. They live as fools and die as fools.\n\nSpiritual growth is not merely the ability to think, but the ability to think in the right spirit."
     }
   },
   {
     "id": "text-1405",
-    "groupId": "",
+    "groupId": "gods-and-mans-teachings",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Åndelig udvikling er ikke blot evnen til at tænke, men evnen til at tænke i den rette ånd.",
-    "coreMessage": "",
+    "coreTopic": "Spiritual formation",
+    "coreMessage": "Spiritual growth consists not merely in the ability to think, but in the ability to think in the right spirit.",
     "translations": {
-      "english": ""
+      "english": "Spiritual growth is not merely the ability to think, but the ability to think in the right spirit."
     }
   },
   {
     "id": "text-1406",
-    "groupId": "",
+    "groupId": "gods-and-mans-teachings",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, der har ringe åndelig dannelse, men ønsker at forvalte sig selv, tager hul på sin åndelige bevidsthed.\n\nDen kan flyde over med selviske forestillinger og umodne ideer, der fører til dårlig adfærd, inden den rette forståelse indfinder sig.\n\nDet kan være frustrerende at være vidne til, give anledning til mange ærgrelser og gøre stor skade på familier, når nogen forvalter sig selv uden visdom.",
-    "coreMessage": "",
+    "coreTopic": "Spiritual readiness for self-direction",
+    "coreMessage": "Self-direction without sufficient spiritual formation can unleash selfish, immature ideas that lead to harmful conduct and serious damage to families before wiser understanding develops.",
     "translations": {
-      "english": ""
+      "english": "Those who have little spiritual formation but wish to direct their own lives begin to open up their spiritual awareness.\n\nIt can overflow with selfish notions and immature ideas that lead to poor conduct before sound understanding emerges.\n\nWhen people direct their own lives without wisdom, it can be frustrating to witness, cause much distress, and do great harm to families."
     }
   },
   {
     "id": "text-1407",
-    "groupId": "",
+    "groupId": "gods-and-mans-teachings",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Lad dine ører være åbne for vise ord, for de er kundskab om Gud.",
-    "coreMessage": "",
+    "coreTopic": "The spiritual value of wise counsel",
+    "coreMessage": "Listen receptively to wise words because they convey knowledge of God.",
     "translations": {
-      "english": ""
+      "english": "Open your ears to wise words, for they convey knowledge of God."
     }
   },
   {
     "id": "text-1408",
-    "groupId": "",
+    "groupId": "understanding-spiritual-reality",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, der vil sig selv det godt, må grunde over Guds levende Ånd, som den eksisterer og udøver sin vilje i virkeligheden.",
-    "coreMessage": "",
+    "coreTopic": "The Spirit's activity in reality",
+    "coreMessage": "Seeking one's own good requires reflecting on God's living Spirit as it exists and exercises its will in reality.",
     "translations": {
-      "english": ""
+      "english": "Anyone who seeks their own good must reflect on God's living Spirit as it exists and exercises its will in reality."
     }
   },
   {
     "id": "text-1409",
-    "groupId": "",
+    "groupId": "gentle-and-harsh-words",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Ord er dannelse, karakter og personlighed. Ord er livets træ, såvel som dødens le.",
-    "coreMessage": "",
+    "coreTopic": "The power of words",
+    "coreMessage": "Words embody formation, character, and personality and possess both life-giving and destructive power.",
     "translations": {
-      "english": ""
+      "english": "Words are cultivation, character, and personality. Words are the tree of life as well as the scythe of death."
     }
   },
   {
     "id": "text-1410",
-    "groupId": "",
+    "groupId": "understanding-spiritual-reality",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Falsk tro er at udfylde det, vi ikke forstår, med noget andet. Sand tro er netop at forstå, at der bag det, vi ikke ved og ikke kan rumme, er en Ånd, som vi kan lære at kende for at leve i fred med virkeligheden.\n\nTro bygger ikke på noget, vi selv finder på, men på noget, vi vælger at se. Troen er sandhedens elev.",
-    "coreMessage": "",
+    "coreTopic": "The nature of true faith",
+    "coreMessage": "True faith learns from truth and seeks to know the Spirit beyond the limits of human understanding, finding peace with reality rather than filling gaps with inventions.",
     "translations": {
-      "english": ""
+      "english": "False faith substitutes something else for what we do not understand. True faith is precisely the recognition that behind what we do not know and cannot comprehend, there is a Spirit we can come to know, so that we may live at peace with reality.\n\nFaith is founded not on what we invent, but on what we choose to see. Faith is truth's pupil."
     }
   },
   {
     "id": "text-1411",
-    "groupId": "",
+    "groupId": "understanding-spiritual-reality",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, der lever i Ånden, stråler med livets glans.",
-    "coreMessage": "",
+    "coreTopic": "The vitality of life in the Spirit",
+    "coreMessage": "Living in the Spirit gives a person the radiance of life.",
     "translations": {
-      "english": ""
+      "english": "Whoever lives in the Spirit shines with the radiance of life."
     }
   },
   {
     "id": "text-1412",
-    "groupId": "",
+    "groupId": "understanding-spiritual-reality",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Åndens gerninger bliver ikke altid forstået med det samme, men bliver elskede med tiden.",
-    "coreMessage": "",
+    "coreTopic": "The reception of the Spirit's works",
+    "coreMessage": "The Spirit's deeds are not always understood immediately but come to be loved over time.",
     "translations": {
-      "english": ""
+      "english": "The works of the Spirit are not always understood at once, but come to be loved in time."
     }
   },
   {
     "id": "text-1413",
-    "groupId": "",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Herrens forunderlige ord er sande og virker.",
-    "coreMessage": "",
+    "coreTopic": "The reliability of the Lord's words",
+    "coreMessage": "The Lord's wondrous words are true and effective.",
     "translations": {
-      "english": ""
+      "english": "The Lord's wondrous words are true and effective."
     }
   },
   {
     "id": "text-1414",
-    "groupId": "",
+    "groupId": "understanding-spiritual-reality",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Livet skal ikke måles i blodets omløb, men i Åndens. Dens klarhed giver legemet lys og kroppen kræfter.",
-    "coreMessage": "",
+    "coreTopic": "The spiritual measure of life",
+    "coreMessage": "Life is to be measured by the Spirit rather than blood circulation, for spiritual clarity brings light and strength to the body.",
     "translations": {
-      "english": ""
+      "english": "Life is to be measured not by the circulation of blood, but by that of the Spirit. Its clarity brings light and strength to the body."
     }
   },
   {
     "id": "text-1415",
-    "groupId": "",
+    "groupId": "gods-and-mans-teachings",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Menneskets natur kan ikke fortælle det, hvordan det bør være. Kundskab findes i Guds ord.",
-    "coreMessage": "",
+    "coreTopic": "The source of moral knowledge",
+    "coreMessage": "Knowledge of how humans ought to live comes from God's word, not human nature itself.",
     "translations": {
-      "english": ""
+      "english": "Human nature cannot tell us how we ought to be. Knowledge is found in God's word."
     }
   },
   {
     "id": "text-1416",
-    "groupId": "",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "For den vise er alting mere, end det ser ud til at være. For tåben er intet, som det så ud til, og ingen, som han gerne ville have, de var.",
-    "coreMessage": "",
+    "coreTopic": "Wisdom and the perception of reality",
+    "coreMessage": "The wise perceive depth beyond appearances, whereas fools find reality and other people at odds with their assumptions and wishes.",
     "translations": {
-      "english": ""
+      "english": "To the wise, everything is more than it appears. To the fool, nothing is as it seemed, and no one is as he wished them to be."
     }
   },
   {
     "id": "text-1417",
-    "groupId": "",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den vise har svar, men søger stadig erkendelse. Tåben har kun forestillinger, men forventer allerede bekræftelse.",
-    "coreMessage": "",
+    "coreTopic": "Wisdom and the pursuit of understanding",
+    "coreMessage": "Wisdom continues to seek understanding even when it has answers, whereas folly seeks confirmation of mere assumptions.",
     "translations": {
-      "english": ""
+      "english": "The wise have answers, yet still seek understanding. Fools have only notions, yet already expect confirmation."
     }
   },
   {
     "id": "text-1418",
-    "groupId": "",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Tåben kan have lige så mange svar som den vise, måske endda flere.",
-    "coreMessage": "",
+    "coreTopic": "Answers as a measure of wisdom",
+    "coreMessage": "A fool can have as many answers as the wise, or even more.",
     "translations": {
       "english": "The fool can have just as many answers as the wise, perhaps even more."
     }
   },
   {
     "id": "text-1419",
-    "groupId": "",
+    "groupId": "folly-and-entertainment",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den troløse kan have sunde idealer og høje mål, men gør ikke noget for det. Den dovne går langsomt ved en gevinst og standser ved en hindring.",
-    "coreMessage": "",
+    "coreTopic": "Commitment in the pursuit of goals",
+    "coreMessage": "The unfaithful may hold sound ideals and high aims without acting on them, while the lazy move slowly toward gains and stop at obstacles.",
     "translations": {
-      "english": ""
+      "english": "The unfaithful may have sound ideals and lofty aims, yet do nothing to pursue them. The lazy move slowly toward gain and stop at an obstacle."
     }
   },
   {
     "id": "text-1420",
-    "groupId": "",
+    "groupId": "strength-from-god",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Jo mere du kender til Guds visdom, desto mere forstår du. Jo mere du stoler på Ham, des bedre går det dig.\n\nGud er med den, der har tiltro til Ham i sit hjerte.",
-    "coreMessage": "",
+    "coreTopic": "Trust in divine wisdom",
+    "coreMessage": "Knowing more of God's wisdom deepens understanding, while greater heartfelt trust in Him brings His support and better outcomes.",
     "translations": {
-      "english": ""
+      "english": "The more you know of God's wisdom, the more you understand. The more you trust Him, the better things go for you.\n\nGod is with those who trust Him in their hearts."
     }
   },
   {
     "id": "text-1421",
-    "groupId": "",
+    "groupId": "priority-of-relationships",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Tænk, at du kun er til, fordi dine forældre gjorde, som de gjorde. Deres kærlighed blev til dit liv. Vær taknemmelig for det under, det er.\n\nDen, der indser, hvor meget han skylder sine forældre, ærer og agter dem.",
-    "coreMessage": "",
+    "coreTopic": "Gratitude toward parents",
+    "coreMessage": "Recognizing that one's life arose from one's parents' love inspires gratitude, honor, and respect toward them.",
     "translations": {
-      "english": ""
+      "english": "Consider that you exist only because your parents did what they did. Their love became your life. Be grateful for the wonder of it.\n\nThose who realize how much they owe their parents honor and respect them."
     }
   },
   {
     "id": "text-1422",
-    "groupId": "",
+    "groupId": "priority-of-relationships",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "De forældre, der har svigtet hinanden, deres børn, sig selv og deres tro, har svigtet i alt væsentligt. De kan fortsætte deres jordiske liv, men de er som levende døde: troløse, usammenhængende og flossede i sjælen.",
-    "coreMessage": "",
+    "coreTopic": "Faithfulness in family life",
+    "coreMessage": "Parents who betray each other, their children, themselves, and their faith have failed in life's essentials and remain spiritually broken despite being physically alive.",
     "translations": {
-      "english": ""
+      "english": "Parents who have failed each other, their children, themselves, and their faith have failed in everything that matters. They may go on living their earthly lives, but they are like the living dead: faithless, inwardly fragmented, and frayed in soul."
     }
   },
   {
     "id": "text-1423",
-    "groupId": "",
+    "groupId": "priority-of-relationships",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Det barn, der ser sine forældre lykkes med hinanden, forventer at lykkes i verden.\n\nDet barn, der ser sine forældre svigte hinanden, får ikke store forhåbninger til sin fremtid.",
-    "coreMessage": "",
+    "coreTopic": "Parental relationships and children's hopes",
+    "coreMessage": "Children's expectations for their own future are shaped by whether they see their parents succeed together or betray each other.",
     "translations": {
-      "english": ""
+      "english": "A child who sees their parents succeed together expects to succeed in the world.\n\nA child who sees their parents fail each other holds no great hopes for their own future."
     }
   },
   {
     "id": "text-1424",
-    "groupId": "",
+    "groupId": "leadership-and-humility",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "En overordnet, der kuer og undertrykker, er lige så ond som en underordnet, der er ulydig og oprørsk. Alle er lige for Gud.",
-    "coreMessage": "",
+    "coreTopic": "Moral accountability across hierarchies",
+    "coreMessage": "Oppressive superiors and disobedient, rebellious subordinates are equally culpable before God, regardless of their rank.",
     "translations": {
-      "english": ""
+      "english": "A superior who bullies and oppresses is as evil as a subordinate who is disobedient and rebellious. All are equal before God."
     }
   },
   {
     "id": "text-1425",
-    "groupId": "",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den højeste erkendelse, et frigjort menneske kan opnå, er, at det må underordne sig Gud.",
-    "coreMessage": "",
+    "coreTopic": "Human freedom and submission to God",
+    "coreMessage": "The highest insight available to a liberated person is the need to submit to God.",
     "translations": {
-      "english": ""
+      "english": "The highest insight a liberated person can attain is that they must submit to God."
     }
   },
   {
     "id": "text-1426",
-    "groupId": "",
+    "groupId": "understanding-spiritual-reality",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Man kan ikke tænke sig til visdom. Guds veje er uudgrundelige.",
-    "coreMessage": "",
+    "coreTopic": "The limits of reasoning in seeking wisdom",
+    "coreMessage": "Wisdom cannot be reached through thought alone, for God's ways are beyond human comprehension.",
     "translations": {
-      "english": ""
+      "english": "You cannot think your way to wisdom. God's ways are unfathomable."
     }
   },
   {
     "id": "text-1427",
-    "groupId": "",
+    "groupId": "sincerity-of-speech",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, der lader den hellige Ånd føre ordet, mister ikke herredømmet over sin tale.",
-    "coreMessage": "",
+    "coreTopic": "Self-command in Spirit-led speech",
+    "coreMessage": "Letting the Holy Spirit speak through oneself does not entail losing control of one's speech.",
     "translations": {
-      "english": ""
+      "english": "Those who let the Holy Spirit speak through them do not lose command of their own speech."
     }
   },
   {
     "id": "text-1428",
-    "groupId": "",
+    "groupId": "sincerity-of-speech",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Mennesketanker er ustadige som vinden og upålidelige som skygger.",
-    "coreMessage": "",
+    "coreTopic": "The reliability of human thought",
+    "coreMessage": "Human thoughts are unstable and unreliable.",
     "translations": {
-      "english": ""
+      "english": "Human thoughts are as fickle as the wind and as unreliable as shadows."
     }
   },
   {
     "id": "text-1429",
-    "groupId": "",
+    "groupId": "gods-and-mans-teachings",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, der har fået en god opdragelse, kan føle sig hjemme blandt fremmede, for han har kundskab om Gud.",
-    "coreMessage": "",
+    "coreTopic": "Upbringing and social belonging",
+    "coreMessage": "A good upbringing gives knowledge of God that enables a person to feel at home among strangers.",
     "translations": {
-      "english": ""
+      "english": "Those who have been well brought up can feel at home among strangers, for they have knowledge of God."
     }
   },
   {
     "id": "text-1430",
-    "groupId": "",
+    "groupId": "growth-through-trials",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Man bedømmes mere på det, man har undladt, end på det, man har undgået. Søg ikke fuldkommen retfærdighed.\n\nDet er vigtigere at give noget at elske end at være pletfri.",
-    "coreMessage": "",
+    "coreTopic": "What gives a life moral worth",
+    "coreMessage": "One is judged more by what one failed to do than by what one avoided; contributing something to love matters more than being faultless.",
     "translations": {
-      "english": ""
+      "english": "We are judged more by what we have left undone than by what we have avoided. Do not seek perfect righteousness.\n\nIt is more important to give others something to love than to be without blemish."
     }
   },
   {
     "id": "text-1431",
-    "groupId": "",
+    "groupId": "flesh-or-spirit",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den uretfærdige søger spænding i det, som er kroget og ondt.",
-    "coreMessage": "",
+    "coreTopic": "The attraction of wrongdoing",
+    "coreMessage": "The unrighteous seek excitement in what is crooked and evil.",
     "translations": {
-      "english": ""
+      "english": "The unrighteous seek excitement in what is crooked and evil."
     }
   },
   {
     "id": "text-1432",
-    "groupId": "",
+    "groupId": "stubbornness-and-condemnation",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Gør ikke som dem, der vælger deres løgn og lever efter den.\n\nTåben afæsker sin næste smiger, men søger ikke at forbedre sig. Den dumme gør sig bedre, end han er. Den onde siger, han er et godt menneske. Den lille forklejner den store. Den lovløse bedyrer sin uskyld, men fortsætter sin forbrydelse.",
-    "coreMessage": "",
+    "coreTopic": "Self-deception about moral character",
+    "coreMessage": "Living by a chosen lie replaces honest self-improvement with demands for flattery, false virtue, belittling others, or denial of ongoing wrongdoing.",
     "translations": {
-      "english": ""
+      "english": "Do not be like those who choose their lie and live by it.\n\nThe fool demands flattery from his neighbor but does not seek to improve himself. The stupid man makes himself out to be better than he is. The evil man says he is a good person. The small man belittles the great. The lawless man protests his innocence but persists in his crime."
     }
   },
   {
     "id": "text-1433",
-    "groupId": "",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Det er aldrig for sent at bede om forladelse. Stædighed er som tyk luft. En undskyldning er som et friskt pust.",
-    "coreMessage": "",
+    "coreTopic": "Asking for forgiveness",
+    "coreMessage": "It is never too late to ask forgiveness; an apology relieves the oppressive atmosphere created by stubbornness.",
     "translations": {
-      "english": ""
+      "english": "It is never too late to ask forgiveness. Stubbornness is like stifling air. An apology is like a breath of fresh air."
     }
   },
   {
     "id": "text-1434",
-    "groupId": "",
+    "groupId": "warmth-and-coldness",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den vise tåler synden, men tolererer ikke løgnen.\n\nTåben tolererer synden, men tåler ikke sandheden.",
-    "coreMessage": "",
+    "coreTopic": "Responses to sin and truth",
+    "coreMessage": "The wise bear sin but reject lies, whereas fools tolerate sin but cannot bear truth.",
     "translations": {
       "english": "The wise can bear sin, yet will not tolerate lies.\n\nThe fool tolerates sin, yet cannot bear the truth."
     }
   },
   {
     "id": "text-1435",
-    "groupId": "",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "En tåbe træder rundt i sin synd og gør ondt værre i stedet for at stå ved den.",
-    "coreMessage": "",
+    "coreTopic": "Acknowledgment of sin",
+    "coreMessage": "Instead of acknowledging sin, the fool remains entangled in it and makes matters worse.",
     "translations": {
       "english": "A fool keeps circling around his sin, making matters worse instead of stopping to own up to it."
     }
   },
   {
     "id": "text-1436",
-    "groupId": "",
+    "groupId": "strength-from-god",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Det er svært at kæmpe for en dårlig sag.\n\nModstand fra mennesker er hård, men modstand fra Gud omslutter alt.\n\nSelv en svag, som har retten på sin side, er en umulig modstander.\n\nGå frem med rank ryg, selvom nogle vil anklage dig.\n\nSig frimodigt det, du er forvisset om er rigtigt, selvom der tales ondt om dig.\n\nOg handl efter din tro, selvom du er under angreb.",
-    "coreMessage": "",
+    "coreTopic": "Moral courage under opposition",
+    "coreMessage": "Since divine opposition cannot be overcome and even the weak are unbeatable when right is on their side, remain courageous in faithful speech and action despite human attacks.",
     "translations": {
       "english": "It is difficult to fight for a bad cause.\n\nOpposition from men is hard, but opposition from God pervades everything.\n\nEven the weak, when they have right on their side, are impossible opponents.\n\nWalk with your head held high, even when others accuse you.\n\nSpeak boldly what you are convinced is right, even when others speak ill of you.\n\nAnd act according to your faith, even when you are under attack."
     }
   },
   {
     "id": "text-1437",
-    "groupId": "",
+    "groupId": "gentle-and-harsh-words",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, der er offensiv i en venlig og behersket tone,\n\ngør mere fremstød end den,\n\nder i tilbageholden vrede\n\nholder igen med sin aggression.",
-    "coreMessage": "",
+    "coreTopic": "Assertiveness in disagreement",
+    "coreMessage": "Friendly, composed assertiveness makes more headway than restrained aggression driven by suppressed anger.",
     "translations": {
       "english": "He who is assertive in a friendly and composed tone\n\nmakes greater headway than he\n\nwho, with suppressed anger,\n\nholds back his aggression."
     }
   },
   {
     "id": "text-1438",
-    "groupId": "",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den, der vender om fra sin synd, får ikke sin tillid gjort til skamme, men tiltrækker velsignelser gennem det håb og den velvilje, han vækker omkring sig.",
-    "coreMessage": "Turning away from sin provokes a response and attracts blessings.",
+    "coreTopic": "The effects of repentance",
+    "coreMessage": "Turning away from sin vindicates trust and attracts blessings through the hope and goodwill it awakens in others.",
     "translations": {
       "english": "He who turns away from his sin will not find his trust misplaced, but will attract blessings through the hope and goodwill he stirs around him."
     }
   },
   {
     "id": "text-1439",
-    "groupId": "",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Mennesket får ikke fred gennem sin egen vilje. Dem, der synder og beder om fred, får den ikke. Guds fred kommer af lydighed mod hans befalinger.",
+    "coreTopic": "The source of spiritual peace",
     "coreMessage": "Peace comes not from human will but from obedience to God's commands.",
     "translations": {
       "english": "Man does not attain peace through by his own will. Those who sin and pray for peace do not receive it. God's peace comes from obedience to His commandments."
@@ -491,9 +540,10 @@
   },
   {
     "id": "text-1440",
-    "groupId": "",
+    "groupId": "warmth-and-coldness",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Kærligheden til en anden kommer fra sjælens stille dyb. Den findes under ansigtets maske, bag hjertets mur og i ly for begærets buldren.",
+    "coreTopic": "The inward nature of love",
     "coreMessage": "Love for another comes from the quiet depths of the soul.",
     "translations": {
       "english": "Love for another comes from the quiet depths of the soul. It is found beneath the mask of the face, behind the wall of the heart, and sheltered from the tumult of desire."
@@ -501,59 +551,65 @@
   },
   {
     "id": "text-1441",
-    "groupId": "",
+    "groupId": "faithful-sufferance-and-reward",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Vær ikke stolt af dig selv, men af det, Gud udvirker gennem dig. Glæd dig over, at det tjener til Hans ære, for det bliver din sejrskrans, når Hans dag kommer.\n\nSyndens udfoldelse har sin pris. Den underlægger dig sin vilje, og dens tilfredsstillelser har mørke slagsider.\n\nTroens efterlevelse medfører også afsavn. Den kræver selvfornægtelse, og dens løfter opfyldes kun gennem trofast deltagelse.\n\nMan kan lide både for sin synd og for sin tro i dette liv, men kun den ene lidelse belønnes i det næste.\n\nTroens afsavn og syndens tilfredsstillelser glemmes snart, mens troens værk og syndens følger varer ved.",
-    "coreMessage": "Do not be proud of yourself, but of what God accomplishes through you. Indulging in sin has a price, and living out your faith requires self-denial.",
+    "coreTopic": "The costs and consequences of sin and faith",
+    "coreMessage": "Both sin and faith carry costs, but sin's pleasures and faith's sacrifices soon pass while their consequences endure; only faithful suffering brings eternal reward, and the credit belongs to God working through us.",
     "translations": {
       "english": "Do not be proud of yourself, but of what God accomplishes through you. Rejoice that it serves His glory, for it will become your victor's crown when His day comes.\n\nIndulging in sin comes at a price. It subjects you to its will, and its gratifications have dark consequences.\n\nLiving out your faith also comes at a cost. It demands self-denial, and its promises are fulfilled only through faithful participation.\n\nYou can suffer both for your sin and for your faith in this life, yet only one kind of suffering is rewarded in the next.\n\nThe deprivations of faith and the gratifications of sin are soon forgotten, whereas the work of faith and the consequences of sin endure."
     }
   },
   {
     "id": "text-1442",
-    "groupId": "",
+    "groupId": "faithful-sufferance-and-reward",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Der er ikke meget at takke den for, som kun er glad og godt selskab, når livet er let.\n\nLad ikke almindelige trængsler få magt over dig, for de alene udgør ikke nogen tjeneste og fører i døden uden nogen belønning.",
-    "coreMessage": "Do not be swayed by ordinary troubles, for they alone do not constitute service and lead to death without reward.",
+    "coreTopic": "What makes endurance worthy of reward",
+    "coreMessage": "Being cheerful only in easy times offers little to thank someone for; ordinary hardship alone is neither service nor grounds for reward.",
     "translations": {
       "english": "There is little to thank someone for if they are only cheerful and good company when life is easy.\n\nDo not let ordinary burdens gain power over you, for they alone amount to no service and lead to death without reward."
     }
   },
   {
     "id": "text-1443",
-    "groupId": "",
+    "groupId": "mercy-and-justice",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Uretfærdighed kan opbygge spændinger som i jordens grundvolde. De kan ligge skjult længe, men når de udløses, kan de få jorden til at ryste.",
-    "coreMessage": "",
+    "coreTopic": "The consequences of unresolved injustice",
+    "coreMessage": "Injustice can build up tensions like those deep within the earth, which may lie hidden for a long time but can cause upheaval when released.",
     "translations": {
       "english": "Injustice can build up tensions like those deep within the earth. They may lie hidden for a long time, but when released, they can make the ground tremble."
     }
   },
   {
     "id": "text-1444",
-    "groupId": "",
+    "groupId": "warmth-and-coldness",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Hjertevarme mærkes og gør behovet for forklaringer mindre.",
-    "coreMessage": "",
+    "coreTopic": "Emotional warmth in communication",
+    "coreMessage": "Felt warmth of heart reduces the need for explanations.",
     "translations": {
       "english": "Warmth of heart can be felt and lessens the need for explanations."
     }
   },
   {
     "id": "text-1445",
-    "groupId": "",
+    "groupId": "heaven-or-hell",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Dæmoner udviser stor opfindsomhed i at give enhver synder en grusom modtagelse. Særlig tilfredsstillelse finder de i at gøre synden og dens konsekvenser pinefuldt tydelige for dem, der afviste at erkende deres skyld.",
-    "coreMessage": "Demons take pleasure in making sinners face the consequences of their actions.",
+    "coreTopic": "The punishment of unacknowledged sin",
+    "coreMessage": "Demons devise cruel receptions for sinners and especially delight in making those who denied their guilt painfully confront their sin and its consequences.",
     "translations": {
       "english": "Demons show great ingenuity in giving every sinner a cruel reception. They find particular satisfaction in making their sin and its consequences painfully clear to those who refused to acknowledge their guilt."
     }
   },
   {
     "id": "text-1446",
-    "groupId": "",
+    "groupId": "stubbornness-and-condemnation",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Vrede og selvretfærdighed skaber en forbitret tilværelse.\n\nJo større synden er, desto vanskeligere er den at indrømme. Jo længere tid løgnen fastholdes, desto værre bliver konsekvenserne.\n\nDen, der ikke kan tyde sine egne fejl, mister også sin betydning for andre. Den, der kun efterlader lidt at savne, bliver hurtigere glemt. Og den, der ikke retter op på sin synd, bliver lettere at dømme.",
+    "coreTopic": "The consequences of unacknowledged sin",
     "coreMessage": "Anger and self-righteousness create a bitter existence, and unacknowledged sins lead to worsening consequences and loss of significance.",
     "translations": {
       "english": "Anger and self-righteousness create a bitter existence.\n\nThe greater the sin, the harder it is to admit. The longer the lie is maintained, the worse the consequences.\n\nThose who cannot discern their own faults also lose their significance to others. Those who leave little behind to be missed are forgotten more quickly. And those who do not make amends for their sin are easier to judge."
@@ -561,9 +617,10 @@
   },
   {
     "id": "text-1447",
-    "groupId": "",
+    "groupId": "stubbornness-and-condemnation",
     "date": "2005-06-30T00:00:00.000Z",
     "text": "Den svage og lastefulde, der har allermest brug for barmhjertighed, er ofte den, der spytter urenhed ud af sin mund og forbander andre. Den, hvis liv vidner om, hvor magert, tomt og pinefuldt et liv uden Gud kan være, er ofte den, der taler bespottende og opfordrer til frafald.\n\nSåvel synden som dens konsekvenser er kendsgerninger, men de vil ingenting se. Deres hjerter er forstokkede, deres nakker er stive, og vreden har sat fornuften ud af kraft. De begår selv overtrædelser, men er hårde i deres fordømmelser. De behøver Guds nåde, men er selv ubarmhjertige.\n\nUden at se deres synd og dens konsekvenser i øjnene vil de blive fejet bort som ingenting og vågne op til dom.",
+    "coreTopic": "The consequences of unacknowledged sin",
     "coreMessage": "Those who most need mercy are often the harshest in their judgment of others, and failing to acknowledge one's own sins leads to being swept away by judgment.",
     "translations": {
       "english": "The weak and sinful, who are most in need of mercy, are often the ones who spew filth from their mouths and curse others. Those whose lives testify to how meager, empty, and painful life without God can be are often the ones who speak blasphemously and urge others to abandon their faith.\n\nBoth their sin and its consequences are undeniable, yet they refuse to see. Their hearts are hardened, their necks stiff, and anger has overpowered reason. They commit transgressions themselves, yet are harsh in their judgments. They need God's grace, yet show no mercy themselves.\n\nWithout facing their sin and its consequences, they will be swept away as though they were nothing and awaken to judgment."
@@ -571,32 +628,35 @@
   },
   {
     "id": "text-1448",
-    "groupId": "",
-    "date": "2005-06-30T00:00:00.000Z",
-    "text": "",
-    "coreMessage": "",
+    "groupId": "seeking-and-giving-guidance",
+    "date": "2026-12-28T00:00:00.000Z",
+    "text": "Et klogt menneske, der mangler blot én grundlæggende indsigt i livet, er ikke et vist menneske.",
+    "coreTopic": "The completeness of wisdom",
+    "coreMessage": "Intelligence without fundamental insight into life does not equate to wisdom.",
     "translations": {
-      "english": ""
+      "english": "A smart person who lacks even one fundamental insight into life is not a wise person."
     }
   },
   {
     "id": "text-1449",
-    "groupId": "",
+    "groupId": "husband-and-wife",
     "date": "2005-06-30T00:00:00.000Z",
-    "text": "",
-    "coreMessage": "",
+    "text": "Mænd er fra naturens side tilbøjelige til at være mere opsøgende og jagende, mens kvinder er mere selektive og tryghedssøgende. Men i ægteskabet har deres karakter større betydning end deres natur, for her er det begges lod at finde én egnet partner. At følge naturens ustadige luner kan føre til smertelige svigt og dybe sår.",
+    "coreTopic": "Character and natural impulses in marriage",
+    "coreMessage": "In marriage, character outweighs natural tendencies, and following nature's whims can lead to painful betrayals and deep wounds.",
     "translations": {
-      "english": ""
+      "english": "Men are naturally inclined to be more pursuing and assertive, while women tend to be more selective and seek security. But in marriage, their character matters more than their nature, for both share the responsibility of finding one suitable partner. Following nature's fickle whims can lead to painful betrayals and deep wounds."
     }
   },
   {
     "id": "text-1450",
-    "groupId": "",
+    "groupId": "dangerous-love",
     "date": "2005-06-30T00:00:00.000Z",
-    "text": "",
-    "coreMessage": "",
+    "text": "Et nidkært hjerte har let til vrede og ondskab i stedet for kærlighed. Nærtagenhed og dårlig selvbeherskelse gør lidenskaben ondartet. Et hjerte kan være koldt i sin kærlighed, men brændende i sin selvoptagethed. Ubehagelige ordvekslinger er de tidlige tegn.",
+    "coreTopic": "The corruption of passion",
+    "coreMessage": "Oversensitivity and poor self-control corrupt passion into anger and malice rather than love, with unpleasant exchanges warning of a heart burning with self-absorption rather than affection.",
     "translations": {
-      "english": ""
+      "english": "An overzealous heart easily turns to anger and malice instead of love. Oversensitivity and poor self-control corrupt passion. A heart can be cold in its love but burning in its self-absorption. Unpleasant exchanges are early warning signs."
     }
   },
   {
