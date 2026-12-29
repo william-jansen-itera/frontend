@@ -23,7 +23,7 @@
   },
   {
     "id": "text-0003",
-    "groupId": "folly-and-entertainment",
+    "groupId": "the-world-is-cursed",
     "date": "2022-07-31T00:00:00.000Z",
     "text": "Forbandelsen og det hårde arbejde kan lære den uregerlige om fornuft og den enfoldige om visdom.",
     "coreTopic": "Learning through hardship and work",
@@ -115,7 +115,7 @@
   },
   {
     "id": "text-0011",
-    "groupId": "the-evil-within",
+    "groupId": "selfish-motives-and-behavior",
     "date": "2022-06-30T00:00:00.000Z",
     "text": "Mennesker, som oplever at være utilstrækkelige eller blot får skabt usikkerhed omkring deres evner,\nvil ofte håndtere en situation, hvor de kan gøre deres magt og indflydelse gældende, med så stor ivrighed, at de glemmer andre hensyn.",
     "coreTopic": "Insecurity and the exercise of power",
@@ -299,7 +299,7 @@
   },
   {
     "id": "text-0027",
-    "groupId": "perseverance-and-diligence",
+    "groupId": "flesh-or-spirit",
     "date": "2022-04-30T00:00:00.000Z",
     "text": "Helvede er fyldt til randen med folk, der lod sig styre af onde indskydelser og ikke lige fik taget sig sammen til at gøre det rigtige.",
     "coreTopic": "Moral choices and eternal consequences",
@@ -503,7 +503,7 @@
   },
   {
     "id": "text-0045",
-    "groupId": "gods-recognition-or-mans",
+    "groupId": "counsel-and-involvement-in-change",
     "date": "2022-01-31T00:00:00.000Z",
     "text": "Problemet med at udtænke et system for at måle et menneskes fremmelighed baseret på et lederskabs og en organisations officielle tanker om sig selv og sine behov og visioner er, at folk når det kommer til stykket følger de kriterier, de kender og er tryggest ved, at systemet derfor ikke bliver brugt i praksis til det, der var meningen.",
     "coreTopic": "Organizational systems for assessing progress",
@@ -1259,7 +1259,7 @@
   },
   {
     "id": "text-0113",
-    "groupId": "balancing-care-for-self-and-others",
+    "groupId": "understanding-before-acting",
     "date": "2020-11-30T00:00:00.000Z",
     "text": "Ved du ikke, hvilken pris du skal sætte for dit arbejde, så kræv ikke noget, for så ved du formodentlig endnu ikke nok om det.",
     "coreTopic": "Pricing one's own work",
@@ -1698,7 +1698,7 @@
   },
   {
     "id": "text-0153",
-    "groupId": "mercy-and-justice",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2020-03-31T00:00:00.000Z",
     "text": "Even til at lytte og forstå hænger ofte sammen med erkendelsen af sine egne begrænsninger.",
     "coreTopic": "Listening and recognizing personal limits",
@@ -1720,7 +1720,7 @@
   },
   {
     "id": "text-0155",
-    "groupId": "prioritizing-what-matters",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2020-03-31T00:00:00.000Z",
     "text": "Et liv adskilt fra naturen, fra andre mennesker og fra muligheden for selv at forme sin tilværelse kan let miste sin mening. Hvor mennesker kender og hjælper hinanden og med opfindsomhed og arbejdsomhed skaber deres eget liv, findes noget af den mening, vi søger.",
     "coreTopic": "Meaning through connected and self-directed living",
@@ -1951,7 +1951,7 @@
   },
   {
     "id": "text-0176",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "fresh-perspectives-and-change",
     "date": "2019-12-31T00:00:00.000Z",
     "text": "Et vellykket nybyggeri er ikke som noget andet, men ser ud som om det altid har været der eller hører til der.",
     "coreTopic": "New architecture and a place's character",
@@ -2252,13 +2252,11 @@
   },
   {
     "id": "text-0203",
-    "groupId": "gentle-and-harsh-words",
+    "groupId": "appearance-and-reputation",
     "date": "2019-09-30T00:00:00.000Z",
     "text": "Der lyttes mere til din magt end til din vilje.",
     "coreTopic": "Power and the expression of wishes",
     "coreMessage": "People respond more to the power you hold than to the wishes you express.",
-    "similarityClusterId": "gentle-and-harsh-words--power-and-context",
-    "orderWithinCluster": 2,
     "translations": {
       "english": "People listen more to your power than to your wishes."
     }
@@ -2430,7 +2428,7 @@
   },
   {
     "id": "text-0219",
-    "groupId": "gods-recognition-or-mans",
+    "groupId": "appearance-and-reputation",
     "date": "2019-05-31T00:00:00.000Z",
     "text": "Den, som bryder en tabu, som mange føler sig irriteret af, kan blive berømt for det.",
     "coreTopic": "Public recognition for breaking taboos",
@@ -2579,7 +2577,7 @@
   },
   {
     "id": "text-0232",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "selfish-motives-and-behavior",
     "date": "2019-01-31T00:00:00.000Z",
     "text": "Er alle kandidater til priviligerede poster middelmådige og uden nogen udmærkelse, er der nogen som finder det mest tryg, for så kan de bedre selv vælge kriterierne for forfremmelse og fremme sig selv i stedet for andre.",
     "coreTopic": "Self-interest in promotion criteria",
@@ -2812,7 +2810,7 @@
   },
   {
     "id": "text-0253",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "fresh-perspectives-and-change",
     "date": "2018-09-30T00:00:00.000Z",
     "text": "Man ser ofte det man husker fremfor det, som er nu.",
     "coreTopic": "Memory's influence on present perception",
@@ -2847,7 +2845,7 @@
   },
   {
     "id": "text-0256",
-    "groupId": "perseverance-and-diligence",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2018-08-31T00:00:00.000Z",
     "text": "Der skal mere til end vækst og udvikling for at et menneske kan aflægge sig et dårligt adfærdsmønster.",
     "coreTopic": "Changing ingrained patterns of behavior",
@@ -2858,7 +2856,7 @@
   },
   {
     "id": "text-0257",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "appearance-and-reputation",
     "date": "2018-08-31T00:00:00.000Z",
     "text": "Store organisationer er politiske og styret af relationer. Dem, som tænker karriere først, vil have nemmest ved at stige i anseelse. Præstation, faglighed og problemløsning kommer i anden række.",
     "coreTopic": "Career advancement and organizational politics",
@@ -3091,7 +3089,7 @@
   },
   {
     "id": "text-0278",
-    "groupId": "uncovering-problems-early",
+    "groupId": "choosing-the-right-time",
     "date": "2018-06-30T00:00:00.000Z",
     "text": "Jo hurtigere du går i rette med en person, desto mindre forberedt er personen på at yde modstand.",
     "coreTopic": "The timing of confrontation",
@@ -3146,7 +3144,7 @@
   },
   {
     "id": "text-0283",
-    "groupId": "the-strength-of-love-or-weapons",
+    "groupId": "warmth-and-coldness",
     "date": "2018-06-30T00:00:00.000Z",
     "text": "Det er kærlighed, som holder et menneske gående.",
     "coreTopic": "Love and personal perseverance",
@@ -3181,7 +3179,7 @@
   },
   {
     "id": "text-0286",
-    "groupId": "balancing-care-for-self-and-others",
+    "groupId": "prioritizing-what-matters",
     "date": "2018-05-31T00:00:00.000Z",
     "text": "Vil du gøre noget godt for verden, så begynd med dit eget land.",
     "coreTopic": "Serving one's country and the world",
@@ -3214,7 +3212,7 @@
   },
   {
     "id": "text-0289",
-    "groupId": "knowledge-and-action",
+    "groupId": "growth-through-trials",
     "date": "2018-05-31T00:00:00.000Z",
     "text": "Den, som forpligter sig til et mål uden at vide, om han kan leve op til alle forventninger, vokser med opgaven..",
     "coreTopic": "Growth through challenging commitments",
@@ -3379,7 +3377,7 @@
   },
   {
     "id": "text-0304",
-    "groupId": "priority-of-relationships",
+    "groupId": "gods-ways-and-unexpected-meaning",
     "date": "2018-02-28T00:00:00.000Z",
     "text": "Da den tredje nye sjæl indfandt sig i vores familie, tog det mig tid at vænne mig til hans navn. I starten kunne jeg dårligt nok tage det i min mund. Hans ældre søskende og jeg var helt enige om et andet navn. Men da vi hver især søgte Gud om det, fik vi alle, den ene efter den anden, det samme svar. Så det blev ikke, som vi ville, men som Gud ville. Hans navn blev Daniel.",
     "coreTopic": "Divine guidance in naming a child",
@@ -3414,7 +3412,7 @@
   },
   {
     "id": "text-0307",
-    "groupId": "strength-from-god",
+    "groupId": "gods-and-mans-teachings",
     "date": "2018-01-31T00:00:00.000Z",
     "text": "Den, som taler om noget vigtigt i livet uden at nævne Gud eller hans søn Jesus, leder vild.",
     "coreTopic": "God and Jesus in life's guidance",
@@ -3480,7 +3478,7 @@
   },
   {
     "id": "text-0313",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "appearance-and-reputation",
     "date": "2017-12-31T00:00:00.000Z",
     "text": "Det er svært at sige, om det mest er en relevant indsats, som kan føre til forfremmelse, eller det er underholdning af ideen overfor rette mennesker.",
     "coreTopic": "Work contributions and self-advocacy for promotion",
@@ -3590,7 +3588,7 @@
   },
   {
     "id": "text-0323",
-    "groupId": "the-evil-within",
+    "groupId": "uncomfortable-truth",
     "date": "2017-09-30T00:00:00.000Z",
     "text": "Hellere gøre noget rigtigt på en forkert måde end gøre noget forkert på en rigtig måde.",
     "coreTopic": "Right actions and flawed methods",
@@ -3781,7 +3779,7 @@
   },
   {
     "id": "text-0340",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "the-gift-of-talent",
     "date": "2017-07-31T00:00:00.000Z",
     "text": "Det største problem ved at have en ringe overordnet er, at han har vanskeligt at genkende og påskønne talent. Det er fremmed for ham. Han behandler den dygtige som den mindre dygtige og omvendt, og er tilbøjelig til at mene, at enhver kan yde det samme og kan udskiftes uden videre.",
     "coreTopic": "A supervisor's ability to recognize talent",
@@ -3792,7 +3790,7 @@
   },
   {
     "id": "text-0341",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2017-07-31T00:00:00.000Z",
     "text": "Er der ingen, som er utilfredse, har du måske ikke gjort nok. Har du ikke begået fejl, har du ikke lavet nok.",
     "coreTopic": "Mistakes and criticism in active work",
@@ -3873,7 +3871,7 @@
   },
   {
     "id": "text-0348",
-    "groupId": "confidence-in-victory",
+    "groupId": "gods-recognition-or-mans",
     "date": "2017-05-31T00:00:00.000Z",
     "text": "Den, som gør det moralsk og åndeligt rigtige, er i sandhed stor.",
     "coreTopic": "Moral and spiritual measures of greatness",
@@ -4093,7 +4091,7 @@
   },
   {
     "id": "text-0368",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "leadership-and-humility",
     "date": "2017-03-31T00:00:00.000Z",
     "text": "Jo mere ineffektiv en ledelse, des mere tid til ledelse får man brug for, for at rydde op i sin egen uorden.",
     "coreTopic": "Management inefficiency and corrective work",
@@ -4163,7 +4161,7 @@
   },
   {
     "id": "text-0374",
-    "groupId": "generosity-and-gratitude",
+    "groupId": "grace-and-trust",
     "date": "2017-03-31T00:00:00.000Z",
     "text": "Behandler nogen dig uretfærdigt ved at lægge en ekstra byrde på dine skuldre, er det en mulighed for at være elskværdig.",
     "coreTopic": "Grace under unfair burdens",
@@ -4209,7 +4207,7 @@
   },
   {
     "id": "text-0378",
-    "groupId": "perseverance-and-diligence",
+    "groupId": "flesh-or-spirit",
     "date": "2017-02-28T00:00:00.000Z",
     "text": "Lær at overvinde dine lyster, vaner og din trang. Først derefter kan du tænke klart og udvise god dømmekraft.",
     "coreTopic": "Self-mastery and sound judgment",
@@ -4453,7 +4451,7 @@
   },
   {
     "id": "text-0400",
-    "groupId": "folly-and-entertainment",
+    "groupId": "balancing-care-for-self-and-others",
     "date": "2016-12-31T00:00:00.000Z",
     "text": "Det er ligeså belastende at være tolerant på andres vegne som det er at være gavmild med andres penge.",
     "coreTopic": "Tolerance at other people's expense",
@@ -4545,7 +4543,7 @@
   },
   {
     "id": "text-0408",
-    "groupId": "the-evil-within",
+    "groupId": "prioritizing-what-matters",
     "date": "2016-12-31T00:00:00.000Z",
     "text": "Læg ikke mærke til det onde og uvedkommende, og vær opmærksom på det gode og relevante, for at du ikke skal spilde dine kræfter. Du får brug for dem.",
     "coreTopic": "Directing attention toward worthwhile matters",
@@ -4624,7 +4622,7 @@
   },
   {
     "id": "text-0415",
-    "groupId": "the-evil-within",
+    "groupId": "the-devil-and-his-servants",
     "date": "2016-11-30T00:00:00.000Z",
     "text": "Sætter man sig for at lodde djævelens dybder, bliver man aldrig færdig.",
     "coreTopic": "Exploring the depths of evil",
@@ -4635,7 +4633,7 @@
   },
   {
     "id": "text-0416",
-    "groupId": "the-journey-of-our-life",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2016-11-30T00:00:00.000Z",
     "text": "Unge mennesker tænker på at skabe sig et liv. Nogle vil ikke blot stræbe efter mere ansvar, men også efter et liv i overflod og uafhængiged. Det kan være svært at tiltrække deres opmærksomhed med et budskab om ydmyghed og tjeneste. De vil begynde deres åndelige søgen, når deres ambitioner falder til jorden, deres familie går i opløsning eller der sker andre ulykker, og deres liv udarter sig til noget, de ikke bryder sig om, og virker meningsløst. Herren og vi vil være der og tage imod dem.  De skal bygge sig selv op på et solidt fundament.",
     "coreTopic": "Spiritual searching after disappointed ambitions",
@@ -4756,7 +4754,7 @@
   },
   {
     "id": "text-0427",
-    "groupId": "appearance-and-reputation",
+    "groupId": "selfish-motives-and-behavior",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "En politiker, som vil øge sin magt ved at hæve beskatningen af befolkningen vil ofte lægge ud med at fortælle om alt det godgørende, han vil bruge pengene til. Den falder mange for.",
     "coreTopic": "Political promises about taxation",
@@ -4879,7 +4877,7 @@
   },
   {
     "id": "text-0438",
-    "groupId": "seeking-safety-in-this-world-or-the-next",
+    "groupId": "faithful-sufferance-and-reward",
     "date": "2016-10-31T00:00:00.000Z",
     "text": "En død kan forekomme under kummerlige og grusomme forhold, men giver den mening kan den være til desto større ære. Blandt de mest glorværdige måder at dø på er de 10 apostles henrettelser foruden Herrens egen.",
     "coreTopic": "Meaning and honor in Christian martyrdom",
@@ -5055,7 +5053,7 @@
   },
   {
     "id": "text-0454",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2016-09-30T00:00:00.000Z",
     "text": "For nogle mennesker er nøglen til deres fremtid at finde fred med fortiden.",
     "coreTopic": "Making peace with the past",
@@ -5167,7 +5165,7 @@
   },
   {
     "id": "text-0464",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "confidence-in-victory",
     "date": "2016-07-31T00:00:00.000Z",
     "text": "Åbn en forhandling med noget, der går for langt. Når modparten har sundet sig over chokket vil denne have lavere forventninger og være parat til at give sig mere.",
     "coreTopic": "Opening demands in negotiation",
@@ -5233,7 +5231,7 @@
   },
   {
     "id": "text-0470",
-    "groupId": "the-evil-within",
+    "groupId": "mercy-and-justice",
     "date": "2016-06-30T00:00:00.000Z",
     "text": "Elsk mennesket, ikke synden. Had synden, ikke mennesket. Vi er alle syndere. Derfor skal vi heller ikke fordømme syndere. Men vi bør heller ikke stå skulder ved skulder med nogen, der definerer sig selv ved at praktisere en synd.",
     "coreTopic": "Loving people while opposing sin",
@@ -5365,7 +5363,7 @@
   },
   {
     "id": "text-0482",
-    "groupId": "the-evil-within",
+    "groupId": "grace-and-trust",
     "date": "2016-05-31T00:00:00.000Z",
     "text": "Man skal ikke forskelsbehandle homoseksuelle i samfundslivet, for vi er alle syndere på forskellige måder.",
     "coreTopic": "Equal treatment of gay people",
@@ -5431,7 +5429,7 @@
   },
   {
     "id": "text-0488",
-    "groupId": "balancing-care-for-self-and-others",
+    "groupId": "understanding-before-acting",
     "date": "2016-04-30T00:00:00.000Z",
     "text": "Ingen har eneret på at kende sandheden. Alle udlægninger bedømmes på lige fod.",
     "coreTopic": "Equal consideration of competing truth claims",
@@ -5734,7 +5732,7 @@
   },
   {
     "id": "text-0515",
-    "groupId": "understanding-before-acting",
+    "groupId": "confidence-in-victory",
     "date": "2016-02-29T00:00:00.000Z",
     "text": "Undgå situationer, hvor du ikke vinder uanset, hvordan tingene falder ud.",
     "coreTopic": "Recognizing situations with no favorable outcome",
@@ -5802,7 +5800,7 @@
   },
   {
     "id": "text-0521",
-    "groupId": "clear-and-concise-communication",
+    "groupId": "knowledge-and-action",
     "date": "2016-01-31T00:00:00.000Z",
     "text": "Hvem kan have tillid til at tvivlsomme ord kan føre til effektiv handling.",
     "coreTopic": "Trustworthy speech and effective action",
@@ -5813,7 +5811,7 @@
   },
   {
     "id": "text-0522",
-    "groupId": "priority-of-relationships",
+    "groupId": "encouraging-and-developing-others",
     "date": "2016-01-31T00:00:00.000Z",
     "text": "Det er motiverende for et menneske, når nogle på afstand følger med i dets gøremål.",
     "coreTopic": "Motivation from others' continuing interest",
@@ -5984,7 +5982,7 @@
   },
   {
     "id": "text-0537",
-    "groupId": "the-evil-within",
+    "groupId": "gods-and-mans-teachings",
     "date": "2015-11-30T00:00:00.000Z",
     "text": "Der er ikke noget at forsvare ved homoseksualitet. Mennesket opfandt ikke moral. Det gjorde Gud.",
     "coreTopic": "Homosexuality and divine moral authority",
@@ -5995,7 +5993,7 @@
   },
   {
     "id": "text-0538",
-    "groupId": "mercy-and-justice",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2015-11-30T00:00:00.000Z",
     "text": "Det er vanskeligt at sige om skældud eller skamros er mest nytteløst for et barn. Hvad børn har brug for er forståelse.",
     "coreTopic": "Understanding children beyond scolding and excessive praise",
@@ -6030,7 +6028,7 @@
   },
   {
     "id": "text-0541",
-    "groupId": "leadership-and-humility",
+    "groupId": "understanding-before-acting",
     "date": "2015-11-30T00:00:00.000Z",
     "text": "Alt er alting og ingenting. Hver detalje er gældende. Vis den den opmærksomhed og oprigtig interesse, der skal til for at den kan udspille sig. Men bild dig ikke noget ind.",
     "coreTopic": "Attentiveness to details without unfounded assumptions",
@@ -6217,7 +6215,7 @@
   },
   {
     "id": "text-0558",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "encouraging-and-developing-others",
     "date": "2015-09-30T00:00:00.000Z",
     "text": "Vent med at påtale en fejl hos en anden, indtil du ved om personen allerede selv har set fejlen og tager hånd om den.",
     "coreTopic": "When to point out another's mistake",
@@ -6307,7 +6305,7 @@
   },
   {
     "id": "text-0566",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "encouraging-and-developing-others",
     "date": "2015-08-31T00:00:00.000Z",
     "text": "Bed ikke nogen om noget, som denne selv tilbyder, hvis denne selv får en oplagt mulighed for det.",
     "coreTopic": "Allowing others to offer help unprompted",
@@ -6994,7 +6992,7 @@
   },
   {
     "id": "text-0632",
-    "groupId": "understanding-before-acting",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2015-01-31T00:00:00.000Z",
     "text": "Et menneske kan kun håbe, at det ikke når at ødelægge for meget for sig selv og smide for meget af sit liv ud, inden det møder Gud.",
     "coreTopic": "Life before an encounter with God",
@@ -7049,7 +7047,7 @@
   },
   {
     "id": "text-0637",
-    "groupId": "setting-boundaries",
+    "groupId": "dangerous-love",
     "date": "2014-12-31T00:00:00.000Z",
     "text": "Det er en skam for en pige at forelske sig i en ung mand, som endnu ikke har lært at respektere og værsætte en kvinde og ikke gengælder hendes kærlighed.",
     "coreTopic": "Unrequited love and respect for women",
@@ -7084,7 +7082,7 @@
   },
   {
     "id": "text-0640",
-    "groupId": "mercy-and-justice",
+    "groupId": "strength-from-god",
     "date": "2014-11-30T00:00:00.000Z",
     "text": "Uanset hvor mange inspirerede tanker, jeg skriver ned, så tænker jeg altid senere: hvor er jeg i grunden uvidende begrænset i min erkendelse. Gud er i sandhed vis.",
     "coreTopic": "Human understanding and divine wisdom",
@@ -7354,7 +7352,7 @@
   },
   {
     "id": "text-0664",
-    "groupId": "understanding-before-acting",
+    "groupId": "confidence-in-victory",
     "date": "2014-09-30T00:00:00.000Z",
     "text": "Der er en fordel at forestille sig et par mulige udfald af en situation, og hvordan man vi reagere på dem, inden man giver sig ud i situationen.",
     "coreTopic": "Preparing responses to possible outcomes",
@@ -7497,7 +7495,7 @@
   },
   {
     "id": "text-0678",
-    "groupId": "grace-and-trust",
+    "groupId": "gentle-and-harsh-words",
     "date": "2013-12-31T00:00:00.000Z",
     "text": "Er der noget, som går dig på, og som du må skride ind overfor, så lad ikke din irritation skinne igennem, men bevar høflighed, respekt og venlighed. Om et stykke tid vil sagen måske være glemt, men man vil huske din opførsel.",
     "coreTopic": "Courtesy when addressing irritating problems",
@@ -7761,7 +7759,7 @@
   },
   {
     "id": "text-0702",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "encouraging-and-developing-others",
     "date": "2012-12-31T00:00:00.000Z",
     "text": "Bed ikke nogen om noget, som der er en god sandsynlighed for, at de vil gøre af egen drift, når tiden er moden for dem, for at de ikke skal miste glæden ved det.",
     "coreTopic": "Leaving room for others' initiative",
@@ -7906,7 +7904,7 @@
   },
   {
     "id": "text-0715",
-    "groupId": "uncovering-problems-early",
+    "groupId": "fresh-perspectives-and-change",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Opgaver, man er usikker på løsningen af, føles større, end de er. Vent derfor ikke med at begynde på dem, så du ikke ængstes over noget, der lader sig løse, og din byrde ikke føles tungere, end den er.",
     "coreTopic": "Starting uncertain tasks rather than postponing them",
@@ -7972,7 +7970,7 @@
   },
   {
     "id": "text-0721",
-    "groupId": "the-gift-of-talent",
+    "groupId": "leadership-and-humility",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Den chef, som ikke anerkender en medarbejder nok, fordi han ikke ønsker at være afhængig af personen eller lade sig overstråle, risikerer derved at miste en værdifuld medarbejder.",
     "coreTopic": "Recognition and retention of valuable employees",
@@ -7994,7 +7992,7 @@
   },
   {
     "id": "text-0723",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "leadership-and-humility",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Kristus sagde, at mange af de første skal blive de sidste, og mange af de sidste skal blive de første i Guds rige. Det samme gælder i en gudfrygtig organisation, at den som er sidst ansat eller yngst godt kan være den, som bliver forfremmet først eller får mest i løn. Men er en organisation domineret af menneskepolitik, så vil først og fremmest de gamle i gårde blive hædret og æret, mens nye kræfter vil blive undertrykt og overset.",
     "coreTopic": "Seniority and talent under office politics",
@@ -8049,7 +8047,7 @@
   },
   {
     "id": "text-0728",
-    "groupId": "generosity-and-gratitude",
+    "groupId": "confidence-in-victory",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Sørg for at have flere gode alternativer til rådighed, så du derved vinder uanset udfaldet.",
     "coreTopic": "Keeping several favorable alternatives available",
@@ -8295,7 +8293,7 @@
   },
   {
     "id": "text-0751",
-    "groupId": "counsel-and-involvement-in-change",
+    "groupId": "encouraging-and-developing-others",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Undgå konfrontration ved at holde igen med de rigtige svar, og giv personen en chance for at gøre erkendelsen.",
     "coreTopic": "Allowing others to reach their own understanding",
@@ -8317,7 +8315,7 @@
   },
   {
     "id": "text-0753",
-    "groupId": "understanding-before-acting",
+    "groupId": "prudence",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Et budget sikrer at der er afsat nødvendige ressourcer og opfølgningen på budgettet bidrager til at arbejdet nås inden for budgettet.",
     "coreTopic": "Budgeting and monitoring resources",
@@ -8383,7 +8381,7 @@
   },
   {
     "id": "text-0759",
-    "groupId": "friendship-and-chosen-connection",
+    "groupId": "the-strength-of-love-or-weapons",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Intet knytter folk mere sammen og afgør deres loyalitet end åndeligt fællesskab.",
     "coreTopic": "Spiritual fellowship and loyalty",
@@ -8400,7 +8398,7 @@
     "coreTopic": "Harsh speech across workplace hierarchies",
     "coreMessage": "Harsh speech can damage your future by alienating a boss or emotionally devastate someone under your authority.",
     "similarityClusterId": "gentle-and-harsh-words--power-and-context",
-    "orderWithinCluster": 3,
+    "orderWithinCluster": 2,
     "translations": {
       "english": "Avoid speaking harshly. Speak harshly to a boss, and they may take a dislike to you and change your fate. Speak harshly to a subordinate, and you may crush them."
     }
@@ -8464,7 +8462,7 @@
   },
   {
     "id": "text-0766",
-    "groupId": "clear-and-concise-communication",
+    "groupId": "choosing-the-right-time",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Det er bedre at imødekomme en forespørgsel med de nødvendige forbehold og om nødvendigt ændre mening senere end at afvise den og senere opdage, at det alligevel kan lade sig gøre. Glæden ved et rettidigt svar er større end ved et svar, som har været tilbageholdt.",
     "coreTopic": "Timely responses and conditional agreement to requests",
@@ -8765,7 +8763,7 @@
   },
   {
     "id": "text-0796",
-    "groupId": "uncovering-problems-early",
+    "groupId": "fresh-perspectives-and-change",
     "date": "2009-12-31T00:00:00.000Z",
     "text": "Frygten for det ukendte er som regel overdreven.",
     "coreTopic": "Fear of the unknown",
@@ -8987,7 +8985,7 @@
   },
   {
     "id": "text-0816",
-    "groupId": "balancing-care-for-self-and-others",
+    "groupId": "husband-and-wife",
     "date": "2007-12-31T00:00:00.000Z",
     "text": "Værdsæt en pige og få hende til at føle sig som noget særligt, men ikke mere end at det lige gør hende værdig til at være din kæreste.",
     "coreTopic": "Appreciation and expectations in courtship",
@@ -9088,7 +9086,7 @@
   },
   {
     "id": "text-0825",
-    "groupId": "a-pure-heart",
+    "groupId": "warmth-and-coldness",
     "date": "2026-12-04T13:35:46.000Z",
     "text": "A person with a selfish heart\ncan get far in life\nby pretending to be a nice person.\nWhile this proves\nthat pretending works,\nit proves even more so\nthat being kind works.",
     "coreTopic": "Kindness and its imitation",
@@ -9121,7 +9119,7 @@
   },
   {
     "id": "text-0828",
-    "groupId": "grace-and-trust",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2026-11-20T12:23:25.000Z",
     "text": "If we want to fly high,\nwe can't keep getting stuck\nin the branches.\nFloating toward the top begins\nwhen we stop letting problems\nturn into anger and resentment.\nWe must free ourselves of worry\nto remain open to life;\nuntie our minds from the past\nto attract opportunity;\nand forgive our trespassers\nto allow momentum to build.\nWe can't solve problems\nby getting comfortable\nwhile they still linger.\nBut we can do both.\nWe can't ignore real issues,\nbut we can't let trivial things\nget to us either.\nAscent doesn't come from effort,\nbut from a disciplined mind.",
     "coreTopic": "Mental discipline and moving forward",
@@ -9528,7 +9526,7 @@
   },
   {
     "id": "text-0865",
-    "groupId": "husband-and-wife",
+    "groupId": "flesh-or-spirit",
     "date": "2026-04-01T21:14:42.000Z",
     "text": "Much has been said in spiritual contexts\nthat diminishes women -\nthat they represent chaos or moral weakness,\nthat they can be poisonous or dangerous.\nYet what characterises a Christian person\nis the ability to overcome\nthe evil impulses in their nature\nand to show a transformed heart\nthrough the way they behave.",
     "coreTopic": "Christian character and stereotypes about women",
@@ -9803,7 +9801,7 @@
   },
   {
     "id": "text-0890",
-    "groupId": "priority-of-relationships",
+    "groupId": "leadership-and-humility",
     "date": "2025-12-11T09:46:24.000Z",
     "text": "A being without a master\nis without protection.\nIt may be the best individual,\nbut it will not receive fair treatment.\nThe best one has no chance\nagainst the favorite.\nIts way of life will end\nas soon as changes sweep across the land.\nIt can only hope for a new master\nwho will be a worthy one,\nbecause a fitting master\nwill not fail its protégé.",
     "coreTopic": "Protection through responsible patronage",
@@ -9913,7 +9911,7 @@
   },
   {
     "id": "text-0900",
-    "groupId": "knowledge-and-action",
+    "groupId": "confidence-in-victory",
     "date": "2025-12-01T13:34:35.000Z",
     "text": "The more initiatives\nyou pursue in life,\nthe less it will hurt\nwhen the decisions of others\nrun counter to your hopes.",
     "coreTopic": "Multiple pursuits and resilience to disappointment",
@@ -10111,7 +10109,7 @@
   },
   {
     "id": "text-0918",
-    "groupId": "folly-and-entertainment",
+    "groupId": "balancing-care-for-self-and-others",
     "date": "2025-10-22T20:14:08.000Z",
     "text": "Loving your neighbor doesn’t mean\ntolerating harmful behavior\nfrom random strangers\nthat you’d never accept\nif they were truly your neighbors,\nor that you’d never do yourself -\nsimply because you’re not directly affected.\nThat is nothing more than hypocrisy.",
     "coreTopic": "Neighborly love and tolerating harmful behavior",
@@ -10177,7 +10175,7 @@
   },
   {
     "id": "text-0924",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "the-power-of-thought",
     "date": "2025-10-14T09:26:35.000Z",
     "text": "Solving a technical problem\nis a deliberate thought process.\nGeneral thinking is not.\nIt relies on the full complexity of the self,\ntrusting thoughts to arise on their own.\nIt is a spiritual unfolding.",
     "coreTopic": "Deliberate problem-solving and spontaneous thought",
@@ -10223,7 +10221,7 @@
   },
   {
     "id": "text-0928",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "perseverance-and-diligence",
     "date": "2025-10-04T09:37:06.000Z",
     "text": "Personal development is something\nthat unfolds every day,\nthroughout our lives.\nThat’s why everything we do matters -\neven when its impact \nisn't immediately visible.",
     "coreTopic": "Everyday actions and personal development",
@@ -10401,7 +10399,7 @@
   },
   {
     "id": "text-0944",
-    "groupId": "dangerous-love",
+    "groupId": "husband-and-wife",
     "date": "2025-08-30T21:34:39.000Z",
     "text": "If a woman does not want to be with her husband\nfor the rest of her life - no matter what -\nshe should not be his wife.\nPartners must be on the same team\nand work for each other's lasting good.\nIt is a condemnable act\nto leave the person closest to you\nand most invested in your life.\n\nWhy should a capable and upright man\ninvest time and energy\nin someone he cannot count on,\nwho already has one foot out the door\nand brings stress and drama?\nIt is a self-destructive waste\nthat serves no purpose.\nIt is absurd.\nTo build something with her,\nshe must be loyal.\n\nThis entails understanding\nthat the path to a good life is\nto stand by the man\nshe commits herself to\nand support him all the way.\nMany will not hold fast to this,\nbut it will all be worth it\nin the end.",
     "coreTopic": "Lifelong marital loyalty and mutual commitment",
@@ -10511,7 +10509,7 @@
   },
   {
     "id": "text-0954",
-    "groupId": "the-people-around-you",
+    "groupId": "understanding-spiritual-reality",
     "date": "2025-08-10T12:28:10.000Z",
     "text": "If the thought of a specific person being in Hell\nhurts your soul unbearably,\nif, at a deep instinctive level,\nyour very fibers recoil,\nrefusing to acknowledge it,\nshunning the idea entirely,\nthen they probably aren't.\n\nThey may be a sinner,\nas we all are,\nbut not beyond the reach of hope.\n\nThey must not be confused with those we worry about,\nbut whom we deep down suspect\nare in danger.",
     "coreTopic": "Intuition about a loved one's salvation",
@@ -10867,7 +10865,7 @@
   },
   {
     "id": "text-0986",
-    "groupId": "the-people-around-you",
+    "groupId": "husband-and-wife",
     "date": "2025-05-06T10:15:13.000Z",
     "text": "Christian women tend to express\na slightly less feminine appearance and behavior,\nwhile Christian men exhibit\na more moderate form of masculinity. \nThey recognize that life is about more\nthan simply following one's natural instincts.\nThough their respective preferences remain distinct,\neach individual views their soul\nas the defining aspect of their identity.",
     "coreTopic": "Christian identity and gender expression",
@@ -10900,7 +10898,7 @@
   },
   {
     "id": "text-0989",
-    "groupId": "the-gift-of-talent",
+    "groupId": "perseverance-and-diligence",
     "date": "2025-04-20T07:36:49.000Z",
     "text": "The direction in which you are headed\nis far more indicative of your future\nthan your current state.\nMany seemingly foolish and futile efforts,\nthat are driven by a spark of passion\nhave, in time, led to the development\nof advanced works held in high esteem.",
     "coreTopic": "Direction, passion, and long-term development",
@@ -11023,7 +11021,7 @@
   },
   {
     "id": "text-1000",
-    "groupId": "dangerous-love",
+    "groupId": "the-evil-within",
     "date": "2025-03-31T08:31:15.000Z",
     "text": "A rotten character with no power\nmay seem harmless and even amusing,\nuntil the day they gain leverage over you\nand use the power obtained\nby being close to you to hurt you.\nThat's when you'll wish\nyou had taken the warning signs seriously.",
     "coreTopic": "Character warnings before someone gains power",
@@ -11122,7 +11120,7 @@
   },
   {
     "id": "text-1009",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "gods-ways-and-unexpected-meaning",
     "date": "2025-03-20T14:54:37.000Z",
     "text": "Wounds from your childhood,\ngrowing up in a broken family,\ncan leave behind demonic strongholds.\nIt may take many years of your life\nto struggle and free yourself from this bondage.\nYou may make your own plans\nand resolve firmly in your heart not to let them fail.   \nHowever, such promises may prove empty, \neven after many years of effort.\nGod's will shall prevail.\nChrist is close to the brokenhearted. \nKeep your eyes on Him,\nfor He can wash away your pain.",
     "coreTopic": "Childhood wounds and spiritual healing",
@@ -11298,7 +11296,7 @@
   },
   {
     "id": "text-1025",
-    "groupId": "the-world-is-cursed",
+    "groupId": "growth-through-trials",
     "date": "2025-02-13T21:33:52.000Z",
     "text": "Worldly suffering, although it is a curse,\nis a gift at the same time, \nas it provides our best chance\nto awaken our common sense\nand become worthy of eternity. \nNothing imparts wisdom\nto the ignorant more effectively. \nWe can't run from our mistakes\nor avoid the consequences,\nbut we can gain clarity from them\nand save our souls.",
     "coreTopic": "Suffering, wisdom, and spiritual awakening",
@@ -11311,11 +11309,11 @@
     "id": "text-1026",
     "groupId": "friendship-and-chosen-connection",
     "date": "2025-02-12T21:06:43.000Z",
-    "text": "The unsaved will face a dark destiny\nthat most of us wouldn't wish\nupon each other.\nKnowing this, you may feel sorrow\nfor those we care about who try but fail,\nwho don't quite understand,\nwho are a bit on their own,\nand who don't receive sufficient support\nin the right beliefs.\nThey can be lovable failures.\nThis awareness makes it hard to hate people\nand makes our memories of lost ones mournful.\nWe wish we could have supported them more.",
+    "text": "The unsaved will face a dark destiny\nthat most of us wouldn't wish\nupon each other.\nKnowing this, you may feel sorrow\nfor those we care deeply about who try but fail,\nwho don't quite understand,\nwho are a bit on their own,\nand who don't receive sufficient support\nin the right beliefs.\nThey can be lovable failures.\nThis awareness makes it hard to hate people\nand makes our memories of lost ones mournful.\nWe wish we could have supported them more.",
     "coreTopic": "Compassion and concern for others' salvation",
     "coreMessage": "Belief in the unsaved's dark fate inspires sorrow and compassion for loved ones who struggle without sufficient spiritual support, softening hatred and deepening regret over those lost.",
     "translations": {
-      "danish": "De ufrelste står over for en mørk skæbne,\nsom de fleste af os ikke ville ønske\nfor hinanden.\nNår man ved det, kan man føle en sorg\nover dem, vi holder af, som prøver, men fejler,\nsom ikke helt forstår,\nsom står lidt alene,\nog som ikke får tilstrækkelig støtte\ni den rette tro.\nDe kan være elskelige fiaskoer.\nDenne indsigt gør det svært at hade mennesker\nog gør vores minder om dem, vi har mistet, sørgmodige.\nVi ville ønske, vi kunne have støttet dem mere."
+      "danish": "De ufrelste står over for en mørk skæbne,\nsom de fleste af os ikke ville ønske\nfor hinanden.\nNår man ved det, kan man føle en sorg\nover dem, vi holder meget af, som prøver, men fejler,\nsom ikke helt forstår,\nsom står lidt alene,\nog som ikke får tilstrækkelig støtte\ni den rette tro.\nDe kan være elskelige fiaskoer.\nDenne indsigt gør det svært at hade mennesker\nog gør vores minder om dem, vi har mistet, sørgmodige.\nVi ville ønske, vi kunne have støttet dem mere."
     }
   },
   {
@@ -11430,7 +11428,7 @@
   },
   {
     "id": "text-1037",
-    "groupId": "the-world-is-cursed",
+    "groupId": "mercy-and-justice",
     "date": "2025-01-23T10:01:58.000Z",
     "text": "Revenge is best left to God,\nor rather, to whatever ultimately holds\nthese people in the biggest jail of them all.\nHowever, to the extent that it\nfurthers the good cause,\ntheir defeat should be emphatic,\ntheir power taken away,\nand their evil deeds exposed\nwithout offering any debate,\nuntil their presence is eradicated\nfrom the midst of politics\nand they lack the ability to rise again.\nRetribution has to make sense.",
     "coreTopic": "Retribution and removing harmful political influence",
@@ -11540,7 +11538,7 @@
   },
   {
     "id": "text-1047",
-    "groupId": "dangerous-love",
+    "groupId": "mercy-and-justice",
     "date": "2025-01-09T08:13:40.000Z",
     "text": "If you were treated unjustly\ndue to false allegations and inaccuracies\nthat have had a major negative impact on your life, \nlike cutting you off from seeing close relatives,\nrest assured that no one will escape justice,\nnot even by an inch,\nunless through repentance and the mercy of Christ.\nYou don’t have to sidetrack yourself\nand further endanger your spirit and fate\nin order to achieve revenge.\nIt is much better to stay your best self.",
     "coreTopic": "False accusations, divine justice, and revenge",
@@ -11606,7 +11604,7 @@
   },
   {
     "id": "text-1053",
-    "groupId": "husband-and-wife",
+    "groupId": "dangerous-love",
     "date": "2024-12-23T23:17:58.000Z",
     "text": "A father who is prevented\nfrom properly bonding with and loving his son,\nsay by an over-possessive or interfering wife,\nwill end up with a weak, cowardly,\nerratically emotional, and disloyal person.",
     "coreTopic": "Interference with father-son bonding",
@@ -11837,7 +11835,7 @@
   },
   {
     "id": "text-1074",
-    "groupId": "the-good-and-the-bad-servant",
+    "groupId": "strength-from-god",
     "date": "2024-11-27T10:37:48.000Z",
     "text": "If @elonmusk sends people to Mars\nbut doesn't give glory to God,\nit's similar to having an employee\nwho accomplishes amazing things\nbut refuses to give credit to him or his brand;\nhe would likely fire that person.",
     "coreTopic": "Acknowledging God in space exploration",
@@ -11936,7 +11934,7 @@
   },
   {
     "id": "text-1083",
-    "groupId": "the-journey-of-our-life",
+    "groupId": "prioritizing-what-matters",
     "date": "2024-11-21T21:53:12.000Z",
     "text": "The best version of you\nis not the greedy one\nwho is always fearful and hustling.\nIt is the one who appreciates\nthe precious moments in life,\nstays in a state of love,\nputs it first, and never fails it.\nIt is not about what you achieve\nbut how committed you are\nto your best self.",
     "coreTopic": "Loving presence and one's best self",
@@ -11947,7 +11945,7 @@
   },
   {
     "id": "text-1084",
-    "groupId": "the-world-is-cursed",
+    "groupId": "confidence-in-victory",
     "date": "2024-11-21T21:20:08.000Z",
     "text": "The more evil and depraved ideas\nare allowed in those who rule\nor influence a culture,\nthe more stupidity and indifference\nwill be allowed in those\nwho take over and turn it around.\nThe lesser evil wins.",
     "coreTopic": "Moral compromise and cultural leadership changes",
@@ -12013,7 +12011,7 @@
   },
   {
     "id": "text-1090",
-    "groupId": "leadership-and-humility",
+    "groupId": "prioritizing-what-matters",
     "date": "2024-11-10T19:00:28.000Z",
     "text": "Seeing a clumsy young person,\nwho doesn't know much better\nthan to act on impulse of joy or shyness,\nI bow my head not to intimidate.\nInstead, it moves me to tears.\nNeither power nor possession\ncan stand any comparison\nwith God's free gift of life and love.",
     "coreTopic": "Youthful innocence and reverence for life",
@@ -12158,7 +12156,7 @@
   },
   {
     "id": "text-1103",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "uncomfortable-truth",
     "date": "2024-10-15T12:57:28.000Z",
     "text": "It is better to take advice now,\nlike a cold bucket of water on your head,\nthan to reject it\nand have a bucket of shit dumped on you later.",
     "coreTopic": "Receptiveness to timely advice",
@@ -12283,7 +12281,7 @@
   },
   {
     "id": "text-1114",
-    "groupId": "stubbornness-and-condemnation",
+    "groupId": "the-journey-of-our-life",
     "date": "2024-09-30T14:30:07.000Z",
     "text": "Many old and accomplished people\nare still spiritual infants\nwhen it comes to their relationship with God.\nThey have no idea what awaits them,\nin fact, they don't care much.\nThey are not fully believers at heart\nand have never trusted His guidance\nor devoted themselves to Him.",
     "coreTopic": "Spiritual maturity beyond worldly achievement",
@@ -12316,7 +12314,7 @@
   },
   {
     "id": "text-1117",
-    "groupId": "dangerous-love",
+    "groupId": "a-pure-heart",
     "date": "2024-09-28T19:07:53.000Z",
     "text": "A person incapable of love\nis like a tree incapable of bearing fruit.\nIt will be cast into the fire.\nOnly love lives forever.",
     "coreTopic": "Love and eternal life",
@@ -12371,7 +12369,7 @@
   },
   {
     "id": "text-1122",
-    "groupId": "the-people-around-you",
+    "groupId": "warmth-and-coldness",
     "date": "2024-09-21T07:53:40.000Z",
     "text": "Jesus would go into a group of people\nwith low moral standards\nor into a perilous situation\nand come out with his soul unharmed.\nDo like Him:\nmeet people with warmth and grace\nwhile carrying your principles\nlike the Armor of God.\nReach out with softness\nyet remain invulnerable.",
     "coreTopic": "Warmth without moral compromise",
@@ -12474,7 +12472,7 @@
   },
   {
     "id": "text-1131",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2024-09-13T09:24:44.000Z",
     "text": "Someone who has never felt stuck in life\nis unlikely to take advice from anyone\non achieving greatness.\nMotivation itself is harder to come by\nthan the right preparation and exercise.\nAt some point, everyone will come around.\nHowever, the biggest risk in life\nis being too late.",
     "coreTopic": "Motivation and timely receptiveness to guidance",
@@ -12540,7 +12538,7 @@
   },
   {
     "id": "text-1137",
-    "groupId": "the-evil-within",
+    "groupId": "flesh-or-spirit",
     "date": "2024-09-03T14:08:40.000Z",
     "text": "There is no right to homosexuality,\ntranssexuality, or any form of sexual impurity\nin the Kingdom of God.\nWe were never promised\nthat life would be without challenges.\nWhen our imperfections put us to the test,\nit is time to shine through the mud\nand prove our worth.",
     "coreTopic": "Sexual morality and spiritual trials",
@@ -12786,7 +12784,7 @@
   },
   {
     "id": "text-1159",
-    "groupId": "the-world-is-cursed",
+    "groupId": "prioritizing-what-matters",
     "date": "2024-07-25T12:54:11.000Z",
     "text": "Although earthly life is cursed -\nwith hard work and death being a reality -\nit remains amazing. \nSimply obey God’s commands\nand avoid the sins He dislikes.\nBy doing so, you can enjoy eating,\ndrinking, and spending time with your family,\nas most of life’s provisions are provided.",
     "coreTopic": "Enjoying earthly life in obedience to God",
@@ -12841,7 +12839,7 @@
   },
   {
     "id": "text-1164",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "prioritizing-what-matters",
     "date": "2024-07-11T10:44:01.000Z",
     "text": "It is easy to judge older people\nfor the mistakes they've made\nor to feel clever and imagine better ways.\nHowever, as time goes by,\nproblems will slip out of your hands too\nif you don’t pay enough attention.\nThe things that blow up in your face\nare usually right under your nose.",
     "coreTopic": "Humility about others' mistakes",
@@ -13347,7 +13345,7 @@
   },
   {
     "id": "text-1210",
-    "groupId": "the-strength-of-love-or-weapons",
+    "groupId": "strength-from-god",
     "date": "2024-04-18T11:44:03.000Z",
     "text": "The armies of the devil\nwill vastly outnumber us.\nHowever, like so often before,\nour physical force\nis the least and last of their concerns.\nWars are won by angels,\nnot mere mortals.",
     "coreTopic": "Divine power in spiritual conflict",
@@ -13358,7 +13356,7 @@
   },
   {
     "id": "text-1211",
-    "groupId": "the-strength-of-love-or-weapons",
+    "groupId": "strength-from-god",
     "date": "2024-04-18T11:33:27.000Z",
     "text": "Christianity will conquer your heart,\nnot your land.\nNot due to inherent pacifism\nor disdain for violence, \nbut in the age old recognition\nthat all power comes from God\nand the most potent sword\nis the word of God.",
     "coreTopic": "The power of God's word",
@@ -13448,7 +13446,7 @@
   },
   {
     "id": "text-1219",
-    "groupId": "heaven-or-hell",
+    "groupId": "faithful-sufferance-and-reward",
     "date": "2024-04-09T09:48:18.000Z",
     "text": "You feel a sense of relief.\nThe pain of sacrifice,\nthe sorrow of betrayal,\nthe anger of being attacked,\nthe uncertainty of mixed odds,\nthe exhaustion from difficult decisions -\nit has all passed now.\nAnd you add: Of course I was loyal;\nI always loved Christ as well as you.",
     "coreTopic": "Loyalty through hardship",
@@ -13483,7 +13481,7 @@
   },
   {
     "id": "text-1222",
-    "groupId": "seeking-safety-in-this-world-or-the-next",
+    "groupId": "heaven-or-hell",
     "date": "2024-03-31T18:40:18.000Z",
     "text": "He went on to create\na beautiful garden on earth\nwhere people grow and learn\nto live a life of freedom and love.\nThese people can jump for joy,\nknowing that their faith\nand obedience to his commands\nkeep them safe\nuntil he returns to collect the harvest\nand establish his kingdom.",
     "coreTopic": "Spiritual growth toward God's kingdom",
@@ -13494,7 +13492,7 @@
   },
   {
     "id": "text-1223",
-    "groupId": "seeking-safety-in-this-world-or-the-next",
+    "groupId": "heaven-or-hell",
     "date": "2024-03-31T09:58:16.000Z",
     "text": "As he was about to depart,\nthe crowds yearned and begged\nto accompany him.\nHe assured them\nthat their time would come as well,\nand that he would go ahead\nto prepare a new kingdom.\nThe righteous would return to life\nand be given new bodies\nthat mirrored their spiritual brilliance.",
     "coreTopic": "Resurrection and the promised kingdom",
@@ -13562,7 +13560,7 @@
   },
   {
     "id": "text-1229",
-    "groupId": "the-people-around-you",
+    "groupId": "confidence-in-victory",
     "date": "2024-03-26T09:12:35.000Z",
     "text": "If you want to defeat someone\nwho hates you for no good reason,\nand offering the affirmation,\nthat they feel they need,\nis not reasonable,\nfind out exactly what fuels their animosity,\nand make them hate you even more.\nThen he will inadvertently make mistakes.\nHate is a losing game.",
     "coreTopic": "Hatred as a weakness in conflict",
@@ -13573,7 +13571,7 @@
   },
   {
     "id": "text-1230",
-    "groupId": "selfish-motives-and-behavior",
+    "groupId": "balancing-care-for-self-and-others",
     "date": "2024-03-25T08:46:07.000Z",
     "text": "Love is not the same  as\nwanting to provide benefits\nto any strangers\nyou ever heard of\nthrough other people's means\nwithout making any personal effort.\nThat is just a free round\nof virtue signalling.",
     "coreTopic": "Personal generosity and performed virtue",
@@ -13628,7 +13626,7 @@
   },
   {
     "id": "text-1235",
-    "groupId": "husband-and-wife",
+    "groupId": "dangerous-love",
     "date": "2024-03-13T12:34:31.000Z",
     "text": "Men naturally fight for the honor and prize\nof being the strongest. \nWomen tend to fight for money,\nattention and dominance.",
     "coreTopic": "Gendered motives in competition",
@@ -13749,7 +13747,7 @@
   },
   {
     "id": "text-1246",
-    "groupId": "confidence-in-victory",
+    "groupId": "the-devil-and-his-servants",
     "date": "2024-02-16T18:40:16.000Z",
     "text": "If you have doubts in yourself\nan unclean spirit may come along\nand blow fear into the hole\nin your confidence\nand amplify it,\nuntil it drowns your senses,\nand you put your trust\nin its empty solutions,\nand seek safety in\nthe echoes of its sad memories.\nThat's when you lose out.",
     "coreTopic": "Self-doubt and spiritual vulnerability",
@@ -14068,7 +14066,7 @@
   },
   {
     "id": "text-1275",
-    "groupId": "generosity-and-gratitude",
+    "groupId": "confidence-in-victory",
     "date": "2023-12-24T11:11:26.000Z",
     "text": "I have little will to change the course of events.  \nI simply observe and infer.\nI don't get attached to outcomes. \nI am aware what needs to happen. \nI put my effort in small things\nthat have a big impact. \nI keep all likely outcomes equally good,\nso things can only go well.",
     "coreTopic": "Strategic action without attachment to outcomes",
@@ -14178,7 +14176,7 @@
   },
   {
     "id": "text-1285",
-    "groupId": "the-devil-and-his-servants",
+    "groupId": "stubbornness-and-condemnation",
     "date": "2023-11-30T09:36:28.000Z",
     "text": "Not loving is the greatest of all sins. You will be mocked when you are all alone in hell.",
     "coreTopic": "Lovelessness and spiritual judgment",
@@ -14189,7 +14187,7 @@
   },
   {
     "id": "text-1286",
-    "groupId": "priority-of-relationships",
+    "groupId": "encouraging-and-developing-others",
     "date": "2023-11-30T08:59:39.000Z",
     "text": "If you love someone you will try to prove the devil is wrong about them and support a brighter future for them - not the opposite.",
     "coreTopic": "Supporting a loved one's better future",
@@ -14200,7 +14198,7 @@
   },
   {
     "id": "text-1287",
-    "groupId": "perseverance-and-diligence",
+    "groupId": "confidence-in-victory",
     "date": "2023-11-23T21:14:14.000Z",
     "text": "If you are almost well prepared, you might make it, but the thought of a possible defeat will be an additional distraction. Focus instead on making the most of every minute of the situation, and you might still surprise yourself with a win.",
     "coreTopic": "Present focus amid imperfect preparation",
@@ -14266,7 +14264,7 @@
   },
   {
     "id": "text-1293",
-    "groupId": "dangerous-love",
+    "groupId": "husband-and-wife",
     "date": "2023-11-06T09:49:29.000Z",
     "text": "Women should not by default \nfeel the need to be the best at anything, \neven though there are also exceptional women. \nThat is what men are built for.\nAs a woman you should be satisfied \nwith mostly filling \nan appreciated and necesary role.\nThis makes for a loyal relationship.",
     "coreTopic": "Gender expectations and ambition",
@@ -14543,7 +14541,7 @@
   },
   {
     "id": "text-1318",
-    "groupId": "leadership-and-humility",
+    "groupId": "selfish-motives-and-behavior",
     "date": "2023-10-10T12:03:14.000Z",
     "text": "It may be a blocker for your career if your corporate superior is not commercially busy on his own merits, because he will tend to grab everything he can get his hands on from his subordinates without giving any recognition.",
     "coreTopic": "Career obstacles under exploitative superiors",
@@ -14631,7 +14629,7 @@
   },
   {
     "id": "text-1326",
-    "groupId": "confidence-in-victory",
+    "groupId": "strength-from-god",
     "date": "2023-10-03T09:07:47.000Z",
     "text": "No one can face God without certain death. \nI only saw His legs,  massive supporting structures reaching into the sky, white as porcelain with red and golden decoration. \nI am powerful because what I think is right.  \nThe word of God is a sword. A thought can be a death sentence.",
     "coreTopic": "Divine authority and the power of thought",
@@ -14732,20 +14730,18 @@
   },
   {
     "id": "text-1335",
-    "groupId": "mercy-and-justice",
+    "groupId": "personal-renewal-and-forgiveness",
     "date": "2023-09-26T10:17:53.000Z",
     "text": "Spend a few years to get rich by taking money from other people using deception and omission of information and not providing fair value, and you can spend many years afterwards on a journey of redemption, the certainty of which depends on not holding back anything. Senseless.",
     "coreTopic": "The moral cost of dishonest wealth",
     "coreMessage": "Dishonest enrichment can lead to years of seeking redemption, whose success requires holding nothing back.",
-    "similarityClusterId": "mercy-and-justice--making-amends-for-dishonest-gain",
-    "orderWithinCluster": 2,
     "translations": {
       "danish": "Brug nogle år på at blive rig\nved at tage penge fra andre gennem bedrag,\nved at tilbageholde oplysninger\nog ved ikke at give en rimelig modydelse,\nog du kan bruge mange år bagefter\npå en langstrakt tilgivelsesrejse,\nhvis forløsning afhænger af,\nat du intet holder tilbage.\nMeningsløst."
     }
   },
   {
     "id": "text-1336",
-    "groupId": "growth-through-trials",
+    "groupId": "a-pure-heart",
     "date": "2023-09-25T13:32:52.000Z",
     "text": "A man is never mature beyond grappling with his responsibilities. He is always a child in God's eyes no matter how old and accomplished he is. He needs authoritative support once in a while. Indeed, it is only good to leave this world with a heart like a child.",
     "coreTopic": "Childlike dependence on God",
@@ -14912,7 +14908,7 @@
   },
   {
     "id": "text-1351",
-    "groupId": "dangerous-love",
+    "groupId": "husband-and-wife",
     "date": "2023-09-06T11:10:06.000Z",
     "text": "Women marrying rich don't get a less complicated life having to represent a bigger entity. And they may end up earning every penny if they have demanding wishes.",
     "coreTopic": "The responsibilities of marrying into wealth",
@@ -15044,7 +15040,7 @@
   },
   {
     "id": "text-1363",
-    "groupId": "knowledge-and-action",
+    "groupId": "seeking-and-giving-guidance",
     "date": "2023-08-31T07:52:34.000Z",
     "text": "Many of your best insights appear independent of your thought when you are doing something. Don't be proud. Wisdom makes herself known first. Seek and embrace it. And she will keep close to you every waking hour.",
     "coreTopic": "Receptiveness to spontaneously arising wisdom",
@@ -15122,7 +15118,7 @@
   },
   {
     "id": "text-1370",
-    "groupId": "balancing-care-for-self-and-others",
+    "groupId": "grace-and-trust",
     "date": "2023-08-25T11:42:14.000Z",
     "text": "You will soon wonder why some people don't give you more credit and speak to you more, if you think you figured them out and only want them to serve your own benefit. Allways be sincere and give people the benefit of the doubt.",
     "coreTopic": "Sincerity in understanding and valuing others",
@@ -15199,7 +15195,7 @@
   },
   {
     "id": "text-1377",
-    "groupId": "suitable-burdens-and-capacity",
+    "groupId": "the-devil-and-his-servants",
     "date": "2023-08-21T14:35:50.000Z",
     "text": "God doesn't break anyone except his enemies. Breaking is the devil's style.",
     "coreTopic": "Divine and demonic treatment of people",
@@ -15221,7 +15217,7 @@
   },
   {
     "id": "text-1379",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "uncomfortable-truth",
     "date": "2026-12-12T00:00:00.000Z",
     "text": "Sandheden har ingen pli eller høflighed og tager ikke hensyn til skam og ærgrelse. Den indretter sig i det hele taget ikke efter, hvad du har brug for, at den er. Selv mange års forsøg på at indpasse den i dine betragtninger får den ikke til at give sig en millimeter. Den står ufortrødent frem og blotlægger dine fejl.",
     "coreTopic": "Truth beyond personal wishes",
@@ -15232,7 +15228,7 @@
   },
   {
     "id": "text-1380",
-    "groupId": "balancing-care-for-self-and-others",
+    "groupId": "gentle-and-harsh-words",
     "date": "2026-12-12T00:00:00.000Z",
     "text": "Inden du taler, så overvej, hvordan du skal udlægge dit budskab, så det viser, at du har taget højde for modtagerens forhold.",
     "coreTopic": "Consideration for the recipient in communication",

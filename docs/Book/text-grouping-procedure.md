@@ -41,6 +41,14 @@ For example:
 
 The topic helps retrieve other texts about lasting value, but giving rather than receiving may connect this text more closely to a generosity text that never mentions death. Conversely, texts sharing an afterlife topic need not express similar messages or belong to the same group.
 
+### Collection-specific relationship groups
+
+- Gendered texts usually belong in `husband-and-wife` or `dangerous-love`. Do not move them to a general character, family, or spiritual group merely because their underlying message also fits there.
+- Use `husband-and-wife` for the more idealistic or normative treatment of gender roles, courtship, marriage, commitment, and constructive partnership. Marriage need not be explicitly named. Qualifications about effort, duties, or the consequences of failing an ideal do not automatically make a text a relationship warning.
+- Use `dangerous-love` for warnings about certain types of relationships, partners, or gendered behavior that make involvement harmful, manipulative, one-sided, or unstable. A text need not explicitly describe a romance or an inability to love to serve this warning function.
+- Judge the full text's dominant purpose, not simply whether its tone is positive or negative. Keep closely related gendered texts together when the shared topic warrants it, as with `text-0986` and `text-1449` in `husband-and-wife`.
+- This is a usual placement, not a keyword rule: incidental gender references, generic uses of "man," and unrelated legal or spiritual arguments do not by themselves require either group. Grouping a source claim does not endorse it.
+
 ### Reviewing core topics
 
 - Read each full original and write `coreTopic` as one short, neutral English phrase identifying its central subject or question, not a list of keywords, incidental imagery, or the conclusion expressed by `coreMessage`.
