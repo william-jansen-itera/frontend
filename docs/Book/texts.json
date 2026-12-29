@@ -758,7 +758,7 @@
   },
   {
     "id": "text-0068",
-    "groupId": "choosing-the-right-time",
+    "groupId": "sincerity-of-speech",
     "date": "2021-09-30T00:00:00.000Z",
     "text": "Intet forsvinder fra hukommelsen, bare fordi du ikke altid kan huske det. Det kommer frem, når du skal bruge det.",
     "coreTopic": "Memory and the ability to recall",
@@ -1147,7 +1147,7 @@
   },
   {
     "id": "text-0103",
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "understanding-spiritual-reality",
     "date": "2020-12-31T00:00:00.000Z",
     "text": "Tro har altid virket, før og efter videnskabens indtog. Videnskaben er derimod et forsøg på at underlægge virkeligheden menneskets begrænsede tankekraft. Derfor ser man stadig en større sandhed og rammer mere præcist ved at stå ved sine grundlæggende antagelser og basere sine holdninger på tro. Troen vækker større begejstring og giver os en bedre kontakt til os selv end videnskabens fragmenterede sandhed.",
     "coreTopic": "Faith and scientific understanding",
@@ -1281,7 +1281,7 @@
   },
   {
     "id": "text-0115",
-    "groupId": "understanding-before-acting",
+    "groupId": "leadership-and-humility",
     "date": "2020-11-30T00:00:00.000Z",
     "text": "Bare fordi nogen kan slippe afsted med at håndtere et ansvar på en ubehjælpelig måde i lang tid, betyder det ikke, at de er selvskrevne mestre.",
     "coreTopic": "Experience and demonstrated competence",
@@ -1397,13 +1397,11 @@
   },
   {
     "id": "text-0126",
-    "groupId": "growth-through-trials",
+    "groupId": "the-world-is-cursed",
     "date": "2020-09-30T00:00:00.000Z",
     "text": "Vi er som træernes løv, smukke og fulde af håb i ungdommen. Men vi lever ikke op til håbet. Vi ender med en krank skæbne efter livets prøvelser.",
     "coreTopic": "Youthful hope and life's disappointments",
     "coreMessage": "Human life is likened to leaves: youthful beauty and promise give way to disappointed hopes and a grim fate after life's trials.",
-    "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
-    "orderWithinCluster": 1,
     "translations": {
       "english": "We are like the leaves of trees, beautiful and full of hope in youth. But we do not live up to that hope. We meet a grim fate after life’s trials."
     }
@@ -1498,7 +1496,7 @@
   },
   {
     "id": "text-0135",
-    "groupId": "friendship-and-chosen-connection",
+    "groupId": "heaven-or-hell",
     "date": "2020-08-31T00:00:00.000Z",
     "text": "En tabt sjæl er en skam og efterlader mange uforløste tanker.",
     "coreTopic": "The loss of a soul",
@@ -1621,7 +1619,7 @@
   },
   {
     "id": "text-0146",
-    "groupId": "gods-and-mans-teachings",
+    "groupId": "understanding-spiritual-reality",
     "date": "2020-05-31T00:00:00.000Z",
     "text": "Hellere tre gode gæt end én nøjagtig vished.",
     "coreTopic": "Informed guesses and precise certainty",
@@ -2006,7 +2004,7 @@
   },
   {
     "id": "text-0181",
-    "groupId": "stubbornness-and-condemnation",
+    "groupId": "the-journey-of-our-life",
     "date": "2019-11-30T00:00:00.000Z",
     "text": "Modenhed kan have en høj alder. Læger kan forlænge et ellers forlist liv.",
     "coreTopic": "Maturity and the prolongation of life",
@@ -3825,7 +3823,7 @@
   },
   {
     "id": "text-0344",
-    "groupId": "addressing-root-causes",
+    "groupId": "perseverance-and-diligence",
     "date": "2017-05-31T00:00:00.000Z",
     "text": "Jo ældre en mand er desto mere kan han producere.",
     "coreTopic": "Age and productive capacity",
@@ -4297,7 +4295,7 @@
   },
   {
     "id": "text-0386",
-    "groupId": "the-gift-of-talent",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2017-01-31T00:00:00.000Z",
     "text": "Det er ingen skam for en retskaffen person, at være begejstret over materiel vinding, for det er vanskeligt at opnå retfærdigt.",
     "coreTopic": "Enjoyment of honestly acquired wealth",
@@ -5042,7 +5040,7 @@
   },
   {
     "id": "text-0453",
-    "groupId": "fresh-perspectives-and-change",
+    "groupId": "setting-boundaries",
     "date": "2016-09-30T00:00:00.000Z",
     "text": "Det er ikke altid et spørgsmål om, hvad du forstår i andre, men om hvad andre kan og vil forstå.",
     "coreTopic": "Others' willingness and capacity to understand",
@@ -7064,7 +7062,7 @@
     "coreTopic": "Valuing time and meaningful speech after hardship",
     "coreMessage": "Those who have built a stable life through hardship and care recognize time's scarcity and prefer sincere, wholehearted words to irrelevant talk.",
     "similarityClusterId": "growth-through-trials--trials-character-and-endurance",
-    "orderWithinCluster": 2,
+    "orderWithinCluster": 1,
     "translations": {
       "english": "The person who has undergone severe trials and, through diligence and care, built a solid foundation for life knows that their time is short. They do not waste time listening to irrelevant things, but value pure and wholehearted words."
     }
@@ -7605,7 +7603,7 @@
   },
   {
     "id": "text-0688",
-    "groupId": "leadership-and-humility",
+    "groupId": "selfish-motives-and-behavior",
     "date": "2013-12-31T00:00:00.000Z",
     "text": "En egennyttig arbejdsgiver er interesseret i at en medarbejder er dygtig, stiller moderate lønkrav og kan sættes til opgaver efter, hvor der er behov.",
     "coreTopic": "Employer self-interest and employee expectations",
@@ -8036,7 +8034,7 @@
   },
   {
     "id": "text-0727",
-    "groupId": "trusting-god-through-uncertainty",
+    "groupId": "generosity-and-gratitude",
     "date": "2011-12-31T00:00:00.000Z",
     "text": "Gode ting fører flere ting med sig.",
     "coreTopic": "The wider effects of good things",
@@ -9515,7 +9513,7 @@
   },
   {
     "id": "text-0864",
-    "groupId": "perseverance-and-diligence",
+    "groupId": "prioritizing-what-matters",
     "date": "2026-04-02T22:38:23.000Z",
     "text": "Before you get too excited\nor too disheartened:\nexpectation and indifference\nare equally ill‑judged.\nJust be present.",
     "coreTopic": "Presence without expectation or indifference",
@@ -10509,7 +10507,7 @@
   },
   {
     "id": "text-0954",
-    "groupId": "understanding-spiritual-reality",
+    "groupId": "heaven-or-hell",
     "date": "2025-08-10T12:28:10.000Z",
     "text": "If the thought of a specific person being in Hell\nhurts your soul unbearably,\nif, at a deep instinctive level,\nyour very fibers recoil,\nrefusing to acknowledge it,\nshunning the idea entirely,\nthen they probably aren't.\n\nThey may be a sinner,\nas we all are,\nbut not beyond the reach of hope.\n\nThey must not be confused with those we worry about,\nbut whom we deep down suspect\nare in danger.",
     "coreTopic": "Intuition about a loved one's salvation",
@@ -10854,7 +10852,7 @@
   },
   {
     "id": "text-0985",
-    "groupId": "trusting-god-through-uncertainty",
+    "groupId": "prioritizing-what-matters",
     "date": "2025-05-09T12:03:51.000Z",
     "text": "It's mostly about focusing\non the best you can do now.\nWhen you stay present in the moment,\nyour worries about the future will diminish -\nas will the reasons for worrying.",
     "coreTopic": "Present action and worry about the future",
@@ -11307,7 +11305,7 @@
   },
   {
     "id": "text-1026",
-    "groupId": "friendship-and-chosen-connection",
+    "groupId": "heaven-or-hell",
     "date": "2025-02-12T21:06:43.000Z",
     "text": "The unsaved will face a dark destiny\nthat most of us wouldn't wish\nupon each other.\nKnowing this, you may feel sorrow\nfor those we care deeply about who try but fail,\nwho don't quite understand,\nwho are a bit on their own,\nand who don't receive sufficient support\nin the right beliefs.\nThey can be lovable failures.\nThis awareness makes it hard to hate people\nand makes our memories of lost ones mournful.\nWe wish we could have supported them more.",
     "coreTopic": "Compassion and concern for others' salvation",
@@ -12762,7 +12760,7 @@
   },
   {
     "id": "text-1157",
-    "groupId": "personal-renewal-and-forgiveness",
+    "groupId": "encouraging-and-developing-others",
     "date": "2024-07-25T15:55:44.000Z",
     "text": "If people were aware\nof the consequences of rejecting God,\neveryone would comply.\nHowever, God doesn't desire fools\nroaming around everywhere,\nmaking their decisions\nentirely based on fear.\nInstead, we usually have to\nfigure things out for ourselves\nbased on our own experiences.",
     "coreTopic": "Experience and freely chosen obedience",
@@ -14101,16 +14099,16 @@
     "id": "text-1278",
     "groupId": "confidence-in-victory",
     "date": "2023-12-18T12:56:38.000Z",
-    "text": "Don't worry. Everything will work out fine, if you pay attention and aim your best.",
+    "text": "Don't worry. Everything will work out fine, if you paid attention and aim your best.",
     "coreTopic": "Confidence through attention and effort",
     "coreMessage": "Trust that things will work out if you remain attentive and direct your best efforts toward them.",
     "translations": {
-      "danish": "Bare rolig. Det skal nok gå,\nhvis du er opmærksom og gør dit bedste."
+      "danish": "Bare rolig. Det skal nok gå,\nhvis du har været opmærksom og gør dit bedste."
     }
   },
   {
     "id": "text-1279",
-    "groupId": "knowledge-and-action",
+    "groupId": "prudence",
     "date": "2023-12-11T19:10:48.000Z",
     "text": "Everybody loves to blame the state, \nfarmers, the industry and the matrix\nfor everything that is wrong in the world.\nAnd indeed, they are to blame for many things.\nBut the fact is that your food,\nyour health and even your wealth \nis first and foremost your responsibility.",
     "coreTopic": "Personal responsibility for one's well-being",
@@ -14807,7 +14805,7 @@
   },
   {
     "id": "text-1342",
-    "groupId": "appearance-and-reputation",
+    "groupId": "flesh-or-spirit",
     "date": "2023-09-15T14:57:11.000Z",
     "text": "A lowbred person doesn't appreciate the complexities of cultural and religious standards. He will choose crime or immoral behavior as a shortcut to material wealth until he has no other choice than to self-cultivate.",
     "coreTopic": "Moral formation and material shortcuts",
@@ -14941,7 +14939,7 @@
   },
   {
     "id": "text-1354",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "gods-recognition-or-mans",
     "date": "2023-09-04T15:38:02.000Z",
     "text": "Appearance is for expectations,\nworthiness is for favor.\nMoney is for impressions,\nGod is for power.",
     "coreTopic": "The sources of recognition and power",
@@ -14963,7 +14961,7 @@
   },
   {
     "id": "text-1356",
-    "groupId": "seeking-and-giving-guidance",
+    "groupId": "fulfillment-in-gods-purpose",
     "date": "2023-09-04T14:28:41.000Z",
     "text": "Food is for energy,\ninspiration is for leaps of thought.\nTime is for devotion, \nfaith is for accuracy.\nCold is for performance,\ncalmness is for achieving victory.\nWarmth is for growth and healing,\nlove is for motivation.",
     "coreTopic": "Conditions for human flourishing and performance",

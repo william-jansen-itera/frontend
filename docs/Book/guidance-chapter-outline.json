@@ -46,14 +46,14 @@
       {
         "id": "addressing-root-causes",
         "summary": "Find and address underlying causes rather than symptoms or easy fixes, especially when unresolved causes can make a problem grow.",
-        "boundary": "Use for diagnosis and root-level remedies; use uncovering-problems-early for noticing warnings before problems grow. Membership is mixed: an age-and-productivity assertion remains assigned but does not define the causal theme.",
-        "textCount": 4
+        "boundary": "Use for diagnosis and root-level remedies; use uncovering-problems-early for noticing warnings before problems grow.",
+        "textCount": 3
       },
       {
         "id": "appearance-and-reputation",
         "summary": "How a person's conduct, status, discretion, and self-presentation affect how others perceive and treat them.",
         "boundary": "Focus on visibility and others' impressions; use selfish-motives-and-behavior when manipulation or self-interest is central. Membership is mixed, retaining gendered comparisons and broader character judgments alongside public-image texts. Gendered ideals usually belong in husband-and-wife and warnings about harmful types in dangerous-love; retained exceptions do not redefine those distinctions.",
-        "textCount": 48
+        "textCount": 47
       },
       {
         "id": "balancing-care-for-self-and-others",
@@ -64,8 +64,8 @@
       {
         "id": "choosing-the-right-time",
         "summary": "Wait for or recognize the appropriate moment to speak, act, decide, or bring something forward.",
-        "boundary": "Focus on timing and readiness; use clear-and-concise-communication for wording and brevity, or understanding-before-acting for analysis. Membership is mixed at the edge: a claim about memory returning when needed remains assigned without making memory a general theme.",
-        "textCount": 11
+        "boundary": "Focus on timing and readiness; use clear-and-concise-communication for wording and brevity, or understanding-before-acting for analysis.",
+        "textCount": 10
       },
       {
         "id": "clear-and-concise-communication",
@@ -89,7 +89,7 @@
         "id": "encouraging-and-developing-others",
         "summary": "Support others' growth through affection, attentive listening, practical encouragement, recognition of progress, self-directed goals, accountability, and confidence in their potential.",
         "boundary": "Focus on another person's growth and agency, including space for their own initiative or realization. Use leadership-and-humility for leadership character more broadly, and counsel-and-involvement-in-change for participation in shared decisions rather than individual development.",
-        "textCount": 12
+        "textCount": 13
       },
       {
         "id": "exlude-these-texts",
@@ -120,7 +120,7 @@
         "id": "flesh-or-spirit",
         "summary": "The struggle between bodily impulses, desires, habits, or states of mind and a morally or spiritually directed life.",
         "boundary": "Focus on inner self-command, temptation, and the bodily or emotional conditions affecting judgment; use the-evil-within for concealed evil. Membership is mixed, retaining gendered relationship judgments and personal health testimony alongside self-regulation. Gendered ideals usually belong in husband-and-wife and harmful partner types in dangerous-love; religious and sexual judgments here remain the sources' claims.",
-        "textCount": 56
+        "textCount": 57
       },
       {
         "id": "folly-and-entertainment",
@@ -132,25 +132,25 @@
         "id": "fresh-perspectives-and-change",
         "summary": "Questioning stale assumptions and routines, finding better approaches, and handling the risks and resistance that accompany change.",
         "boundary": "Focus on the need, design, or consequences of change. Use counsel-and-involvement-in-change when participation and buy-in are central.",
-        "textCount": 27
+        "textCount": 26
       },
       {
         "id": "friendship-and-chosen-connection",
         "summary": "Friendship and mutual affection sustained through freely chosen companionship, interest, shared experience, and loyalty beyond success or status, with reflections on connection and loss.",
-        "boundary": "Focus on freely maintained companionship and affection rather than family or caregiving obligations in priority-of-relationships. Membership is mixed at the edges, including spiritual grief and salvation claims rather than friendship alone. Use husband-and-wife for gendered partnership ideals; spiritual fellowship here concerns connection, not religious teaching generally.",
-        "textCount": 18
+        "boundary": "Focus on freely maintained companionship and affection rather than family or caregiving obligations in priority-of-relationships. Use husband-and-wife for gendered partnership ideals; spiritual fellowship here concerns connection, not religious teaching generally.",
+        "textCount": 16
       },
       {
         "id": "fulfillment-in-gods-purpose",
         "summary": "Find meaning through serving God, doing what is right, giving and loving, or pursuing a life and vocation that fit one's authentic interests.",
         "boundary": "Includes meaningful life, vocation, and authentic fit without requiring an explicit divine calling. Use trusting-god-through-uncertainty for reliance amid uncertain outcomes, prioritizing-what-matters for allocating attention, and the-gift-of-talent for aptitude itself.",
-        "textCount": 30
+        "textCount": 32
       },
       {
         "id": "generosity-and-gratitude",
         "summary": "Give time, resources, thanks, encouragement, and recognition in ways that express care and strengthen goodwill, while appreciating what one already has.",
         "boundary": "Include contentment with what one has and gratitude to parents, not only material giving. Use mercy-and-justice for responses to wrongdoing. Membership is mixed: some retained texts concern ease of attainment or gaining a powerful person's favor rather than generosity or gratitude.",
-        "textCount": 23
+        "textCount": 24
       },
       {
         "id": "gentle-and-harsh-words",
@@ -219,13 +219,13 @@
         "id": "gods-and-mans-teachings",
         "summary": "Contrast divine wisdom and religious formation with human teaching, social conventions, and other sources of knowledge or ethics.",
         "boundary": "Focus on the sources, formation, and authority of knowledge or moral standards. Use seeking-and-giving-guidance for advice and learning in practice, and understanding-spiritual-reality for spiritual reality itself. Membership is mixed, including standalone epistemic maxims alongside religious teaching.",
-        "textCount": 15
+        "textCount": 13
       },
       {
         "id": "gods-recognition-or-mans",
         "summary": "Weigh divine judgment, truth, and independent conviction against human approval, conformity, status, and self-chosen standards of success.",
         "boundary": "Includes independent judgment without an explicit religious frame, as well as the texts' preference for God's standards over human ones. Use appearance-and-reputation for managing public impressions, and fulfillment-in-gods-purpose for meaningful life or service rather than whose standard governs.",
-        "textCount": 25
+        "textCount": 26
       },
       {
         "id": "gods-ways-and-unexpected-meaning",
@@ -270,7 +270,7 @@
         "id": "growth-through-trials",
         "summary": "Trials, failure, and demanding experience test character, reshape priorities, and may develop wisdom or capacity, without guaranteeing a better outcome.",
         "boundary": "Focus on what trials teach, test, or form. Use perseverance-and-diligence for sustained effort itself, and faithful-sufferance-and-reward for faithful suffering and spiritual reward.",
-        "textCount": 24,
+        "textCount": 23,
         "similarityClusters": [
           {
             "id": "growth-through-trials--inexperience-and-temptation",
@@ -309,7 +309,7 @@
             "referenceId": "cluster-0014",
             "title": "Trials, character, and endurance",
             "summary": "Life's trials reveal what endures and shape character, priorities, and the course of a life.",
-            "textCount": 2,
+            "textCount": 1,
             "order": 5
           }
         ],
@@ -325,7 +325,7 @@
         "id": "heaven-or-hell",
         "summary": "The texts portray Heaven, Hell, resurrection, and the fate of souls, contrasting hoped-for companionship and restoration with deprivation and torment.",
         "boundary": "Focus on afterlife conditions and anticipated entry, including earthly images of preparation for the Kingdom. Use stubbornness-and-condemnation for hardened resistance and its consequences, the-journey-of-our-life for spiritual formation, and the-devil-and-his-servants when demonic agents themselves are central.",
-        "textCount": 11
+        "textCount": 14
       },
       {
         "id": "the-devil-and-his-servants",
@@ -349,7 +349,7 @@
         "id": "knowledge-and-action",
         "summary": "Translate knowledge, convictions, plans, and words into capable action, while recognizing that initiative and practical experience can precede complete understanding.",
         "boundary": "Focus on lived practice, initiative, and results, rather than merely knowing or saying the right thing. Use understanding-before-acting for preparation and perseverance-and-diligence for sustained effort. Membership also includes a standalone cleaning-and-construction maxim, making the group somewhat mixed.",
-        "textCount": 25
+        "textCount": 24
       },
       {
         "id": "leadership-and-humility",
@@ -455,20 +455,20 @@
       {
         "id": "perseverance-and-diligence",
         "summary": "Make progress through discipline, steady work, repeated effort, habit formation, and continued development of skill.",
-        "boundary": "Focus on persistence, practice, and sustaining useful effort. Use growth-through-trials when hardship is chiefly a teacher, and prioritizing-what-matters when choosing where effort belongs. A retained reflection on simply being present is a thematic outlier rather than a model for further assignments.",
+        "boundary": "Focus on persistence, practice, and sustaining useful effort. Use growth-through-trials when hardship is chiefly a teacher, and prioritizing-what-matters when choosing where effort belongs.",
         "textCount": 36
       },
       {
         "id": "personal-renewal-and-forgiveness",
         "summary": "Recognize wrongdoing, repent, make restitution and seek reconciliation, overcome harmful patterns, and receive forgiveness and personal renewal while the opportunity remains.",
         "boundary": "Focus on self-examination, repentance, healing, and personal change, including reconciliation before death or judgment. Use mercy-and-justice for responses to others' wrongdoing. Use choosing-the-right-time for situational timing and prioritizing-what-matters for allocating time without a renewal focus.",
-        "textCount": 28
+        "textCount": 27
       },
       {
         "id": "prioritizing-what-matters",
         "summary": "Direct time, attention, effort, and resources toward what is meaningful; resist distractions, excess, and goals that do not serve one's values.",
         "boundary": "Focus on the importance of what one chooses; use suitable-burdens-and-capacity for whether a demand is manageable and prudence for practical resource management. Use seeking-safety-in-this-world-or-the-next when worldly and eternal priorities are the central contrast. The current group is broader, also retaining reflections on beauty, patronage, and freedom from fear without an explicit prioritization argument.",
-        "textCount": 52
+        "textCount": 54
       },
       {
         "id": "priority-of-relationships",
@@ -492,7 +492,7 @@
         "id": "prudence",
         "summary": "Use practical care and foresight with money, possessions, investments, household order, and limited resources.",
         "boundary": "Focus on sound practical stewardship, including budgeting, orderly habits, and retaining useful assets. Use prioritizing-what-matters when the issue is values or meaning rather than resource management. The group also contains the source's macroeconomic arguments about money creation and inflation, not just personal prudence.",
-        "textCount": 17
+        "textCount": 18
       },
       {
         "id": "rebellious-spirit",
@@ -509,26 +509,26 @@
       {
         "id": "seeking-and-giving-guidance",
         "summary": "Seek, offer, evaluate, and receive advice or teaching; learn from experience and inquiry, alongside reflections on wisdom's character, authority, and spiritual sources.",
-        "boundary": "Focus on learning, counsel, teaching, and the reception or character of wisdom. Use gods-and-mans-teachings for contrasts between divine and human teaching, and clear-and-concise-communication for expression rather than learning. Some retained members are broader aphorisms about power or motivation rather than guidance.",
-        "textCount": 37
+        "boundary": "Focus on learning, counsel, teaching, and the reception or character of wisdom. Use gods-and-mans-teachings for contrasts between divine and human teaching, and clear-and-concise-communication for expression rather than learning.",
+        "textCount": 35
       },
       {
         "id": "selfish-motives-and-behavior",
         "summary": "Recognize self-serving motives, manipulation, hypocrisy, exploitation, and the misuse of power or moral language for personal advantage.",
         "boundary": "Focus on the motive behind conduct, not merely its public appearance; use appearance-and-reputation for perceptions and presentation. Use balancing-care-for-self-and-others for fair consideration of competing interests rather than exploitative motives. Political and workplace critiques here express source judgments and do not make this a catch-all for disagreement or criticism.",
-        "textCount": 32
+        "textCount": 33
       },
       {
         "id": "setting-boundaries",
         "summary": "Protect one's time, energy, attention, autonomy, and dignity by setting limits, declining unreasonable demands, and choosing what to accept.",
         "boundary": "Focus on asserting or protecting a personal limit, including access, privacy, and responsibility for another person's change. Use suitable-burdens-and-capacity for proportionate demands and balancing-care-for-self-and-others for weighing competing interests. Some retained gendered attraction and courtship material overlaps husband-and-wife or dangerous-love rather than stating a boundary.",
-        "textCount": 22
+        "textCount": 23
       },
       {
         "id": "sincerity-of-speech",
         "summary": "Speak from genuine conviction and truth rather than performing, flattering, or calculating an image for the audience.",
         "boundary": "Focus on authenticity, truthfulness, and trustworthy speech; use clear-and-concise-communication for clarity and uncomfortable-truth for confronting unwelcome truth. The texts also contrast divine words with deception and unreliable human thought. Those retained religious reflections extend beyond a speaker's sincerity without making every spiritual truth a speech topic.",
-        "textCount": 12
+        "textCount": 13
       },
       {
         "id": "strength-from-god",
@@ -540,7 +540,7 @@
         "id": "stubbornness-and-condemnation",
         "summary": "Refusal to acknowledge wrongdoing or return to truth, and the hardening, spiritual stagnation, and condemnation the texts associate with it.",
         "boundary": "Mixed membership includes broader judgments about maturity, skepticism, and condemnation; not every member describes obstinacy. Use personal-renewal-and-forgiveness for acknowledging and changing one's wrongdoing, and heaven-or-hell for the destinations themselves.",
-        "textCount": 13
+        "textCount": 12
       },
       {
         "id": "suitable-burdens-and-capacity",
@@ -558,7 +558,7 @@
         "id": "the-gift-of-talent",
         "summary": "Discover, develop, recognize, and value talent, including the opportunities, character, working relationships, and starting conditions that shape achievement.",
         "boundary": "Focus on distinctive ability and its recognition, not effort alone. Use perseverance-and-diligence for practice and sustained work, or encouraging-and-developing-others for another person's motivation and agency. Current membership also includes adjacent career and material-success reflections.",
-        "textCount": 14
+        "textCount": 13
       },
       {
         "id": "the-good-and-the-bad-servant",
@@ -570,7 +570,7 @@
         "id": "the-journey-of-our-life",
         "summary": "The spiritual journey through this life toward God's Kingdom: growing in faith, living faithfully, and becoming ready to be received by God.",
         "boundary": "Focus on faithful living and spiritual formation directed toward eternal life, not personal development in general. Use heaven-or-hell for destinations and judgment themselves, seeking-safety-in-this-world-or-the-next for worldly versus eternal priorities, and fulfillment-in-gods-purpose for meaningful purpose and service.",
-        "textCount": 16
+        "textCount": 17
       },
       {
         "id": "the-people-around-you",
@@ -594,13 +594,13 @@
         "id": "the-world-is-cursed",
         "summary": "The collection's view of a fallen world, where toil, suffering, freedom, and imperfect institutions expose human failings and can prompt responsibility or spiritual growth.",
         "boundary": "Focus on worldly conditions and the limits of earthly paradise, not any political opinion or personal setback. Use growth-through-trials for character formed through adversity, and seeking-safety-in-this-world-or-the-next for choosing between worldly security and eternal priorities.",
-        "textCount": 16
+        "textCount": 17
       },
       {
         "id": "trusting-god-through-uncertainty",
         "summary": "Trust God through uncertain outcomes, deferred provision, injustice, and loss, while acting faithfully and appreciating what is available in the present.",
         "boundary": "Focus on a trusting stance rather than explaining hidden divine reasons. Use gods-ways-and-unexpected-meaning for interpreting events and strength-from-god for divine empowerment; membership also includes general reassurance and present-mindedness without an explicit reference to God.",
-        "textCount": 18
+        "textCount": 16
       },
       {
         "id": "uncomfortable-truth",
@@ -618,13 +618,13 @@
         "id": "understanding-before-acting",
         "summary": "Observe closely, test interpretations, prepare carefully, and understand relevant details, consequences, and alternatives before deciding, performing, or claiming competence.",
         "boundary": "Focus on the quality of understanding and preparation rather than speed alone. Use uncovering-problems-early for timely warnings, giving-ideas-time for incubation, knowledge-and-action for applying knowledge, and confidence-in-victory for composure and resilience around outcomes.",
-        "textCount": 35
+        "textCount": 34
       },
       {
         "id": "understanding-spiritual-reality",
         "summary": "Explore the collection's accounts of spiritual reality, intuition, faith, time, and the limits of purely physical or rational explanations of life.",
         "boundary": "Focus on what spiritual reality is and how it can be perceived or known, rather than any mention of God. Use gods-ways-and-unexpected-meaning for interpreting events, strength-from-god for divine empowerment, and the-power-of-thought for thought's origins and effects. Membership includes broader reflections on memory, age, and time.",
-        "textCount": 22
+        "textCount": 23
       },
       {
         "id": "warmth-and-coldness",
