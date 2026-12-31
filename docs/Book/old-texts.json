@@ -708,5 +708,16 @@
     "translations": {
       "english": ""
     }
+  },
+  {
+    "id": "text-1457",
+    "groupId": "trusting-god-through-uncertainty",
+    "date": "2005-06-30T00:00:00.000Z",
+    "text": "Den, der handler i tvivlens og frygtens mørke, begår synder. Fare kan blive til vrede, mangel til grådighed og usikkerhed til hovmod. Den, der afklarer sin tro, undgår mange fortrydelser.\n\nDer findes en god og en ond frygt: frygten for at gøre det onde og frygten for at lide ved ikke at gøre det.",
+    "coreTopic": "Faith and moral discernment amid fear",
+    "coreMessage": "Doubt and fear can turn danger, lack, and insecurity into anger, greed, and pride; clarifying one's faith helps prevent regret and distinguish fear of wrongdoing from fear of suffering for refusing it.",
+    "translations": {
+      "english": "One who acts in the darkness of doubt and fear commits sins. Danger can turn into anger, scarcity into greed, and insecurity into pride. One who reaches a clear conviction avoids many regrets.\n\nThere is a good fear and an evil fear: the fear of doing evil and the fear of suffering if one does not."
+    }
   }
 ]
