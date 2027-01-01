@@ -15355,5 +15355,16 @@
     "translations": {
       "danish": "De flittige og ydmyge tager fat på hver eneste del af det problem, der står mellem dem og deres mål, mens de dovne og hovmodige står og diskuterer, hvilken hæder de kan knytte til deres navne."
     }
+  },
+  {
+    "id": "text-1464",
+    "groupId": "clear-and-concise-communication",
+    "date": "2027-01-01T00:00:00.000Z",
+    "text": "Det er en gave, når en tanke ikke blot er rigtig, men også kommer fuldkommen til udtryk.",
+    "coreTopic": "Right thought and perfect expression",
+    "coreMessage": "It is a gift when a thought is not only right but also articulated fully.",
+    "translations": {
+      "english": "It is a gift when a thought is not only right but also fully articulated."
+    }
   }
 ]
