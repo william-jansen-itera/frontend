@@ -829,5 +829,16 @@
     "translations": {
       "english": "For justice to prevail, forgiveness alone should not exempt someone from punishment. But through Christ's sacrifice, punishment can be lifted for those who ask for forgiveness through it."
     }
+  },
+  {
+    "id": "text-1469",
+    "groupId": "generosity-and-gratitude",
+    "date": "2005-06-30T00:00:00.000Z",
+    "text": "En gave fra en, man har velvilje mod, modtages med større taknemmelighed. Er giveren afholdt, bringer den større glæde. Et kys fra én, man holder af, er bekræftende, mens et kys uden nærhed blot skal overstås.",
+    "coreTopic": "Affection and gratitude in receiving gifts and gestures",
+    "coreMessage": "Goodwill toward the giver increases gratitude and affection increases joy; a kiss from someone one cares for is affirming, while a kiss without closeness is merely endured.",
+    "translations": {
+      "english": "A gift from someone we regard with goodwill is received with greater gratitude. When the giver is dear to us, it brings greater joy. A kiss from someone we care for is affirming, while a kiss without closeness is merely something to get through."
+    }
   }
 ]
